@@ -130,7 +130,7 @@ Competitions:
   tha-league-1: ok (resumed: already completed this snapshot) | entities=16 events=120
   tha-league-2: ok (resumed: already completed this snapshot) | entities=18 events=110
   idn-super-league: ok (resumed: already completed this snapshot) | entities=18 events=170
-  qat-stars-league: ok | entities=12 events=58
+  qat-stars-league: ok | entities=12 events=0
   uae-pro-league: ok | entities=14 events=83
   irq-stars-league: ok (resumed: already completed this snapshot) | entities=20 events=150
   jor-pro-league: ok (resumed: already completed this snapshot) | entities=10 events=45
@@ -292,10 +292,7 @@ Wikipedia data validation (results grid vs standings table):
       Haugesund: grid(P21 W15 D1 L5 GF64 GA36) vs standings (P30 W21 D2 L7 GF86 GA51)
       Kongsvinger: grid(P21 W14 D4 L3 GF62 GA33) vs standings (P30 W18 D5 L7 GF84 GA50)
   pol-ekstraklasa: OK | teams=18 matches=141 checked=18 issues=0
-  pol-1-liga: MISMATCH | teams=18 matches=143 checked=18 issues=16
-      Polonia Warsaw: grid(P16 W8 D5 L3 GF27 GA17) vs standings (P15 W7 D5 L3 GF24 GA16)
-      ŁKS Łódź: grid(P16 W8 D5 L3 GF20 GA14) vs standings (P15 W7 D5 L3 GF18 GA13)
-      Lechia Gdańsk: grid(P16 W8 D1 L7 GF28 GA25) vs standings (P15 W8 D1 L6 GF27 GA23)
+  pol-1-liga: OK | teams=18 matches=143 checked=18 issues=0
   isl-besta-deild: MISMATCH | teams=12 matches=121 checked=12 issues=12
       Víkingur Reykjavík: grid(P8 W6 D2 L0 GF24 GA7) vs standings (P22 W16 D5 L1 GF67 GA21)
       Fram: grid(P11 W5 D2 L4 GF27 GA25) vs standings (P22 W13 D6 L3 GF56 GA42)
@@ -321,9 +318,9 @@ Wikipedia data validation (results grid vs standings table):
       Panathinaikos: grid(P12 W11 D0 L1 GF28 GA5) vs standings (P11 W10 D0 L1 GF24 GA5)
       Olympiacos: grid(P12 W9 D2 L1 GF24 GA7) vs standings (P11 W8 D2 L1 GF22 GA7)
       AEK Athens: grid(P11 W8 D2 L1 GF27 GA8) vs standings (P10 W7 D2 L1 GF24 GA6)
-  ukr-premier-league: OK | teams=16 matches=103 checked=16 issues=0
-  ukr-persha: MISMATCH | teams=16 matches=130 checked=16 issues=9
-      Ahrobiznes Volochysk: grid(P16 W9 D3 L4 GF25 GA18) vs standings (P17 W10 D3 L4 GF28 GA18)
+  ukr-premier-league: OK | teams=16 matches=104 checked=16 issues=0
+  ukr-persha: MISMATCH | teams=16 matches=132 checked=16 issues=9
+      Ahrobiznes Volochysk: grid(P17 W10 D3 L4 GF28 GA18) vs standings (P18 W11 D3 L4 GF31 GA18)
       Kulykiv-Bilka: grid(P16 W7 D4 L5 GF32 GA18) vs standings (P17 W8 D4 L5 GF34 GA19)
       Poltava: grid(P17 W7 D4 L6 GF23 GA18) vs standings (P18 W8 D4 L6 GF27 GA18)
   cze-first-league: GRID-LAG (1 round(s) behind) | teams=16 matches=126 checked=16 issues=2
@@ -403,10 +400,7 @@ Wikipedia data validation (results grid vs standings table):
       Šamorín: grid(P15 W11 D3 L1 GF33 GA16) vs standings (P17 W12 D3 L2 GF36 GA20)
       Petržalka: grid(P16 W10 D3 L3 GF24 GA13) vs standings (P17 W11 D3 L3 GF27 GA13)
       Považská Bystrica: grid(P15 W8 D2 L5 GF29 GA24) vs standings (P17 W10 D2 L5 GF34 GA27)
-  blr-premier-league: GRID-LAG (1 round(s) behind) | teams=16 matches=237 checked=16 issues=6
-      Dynamo Brest: grid(P29 W16 D6 L7 GF54 GA30) vs standings (P30 W17 D6 L7 GF55 GA30)
-      Neman Grodno: grid(P29 W16 D4 L9 GF38 GA28) vs standings (P30 W16 D4 L10 GF40 GA31)
-      Gomel: grid(P29 W13 D7 L9 GF43 GA30) vs standings (P30 W14 D7 L9 GF46 GA32)
+  blr-premier-league: OK | teams=16 matches=240 checked=16 issues=0
   alb-superiore: MISMATCH | teams=10 matches=57 checked=10 issues=8
       Egnatia: grid(P11 W8 D0 L3 GF23 GA10) vs standings (P12 W9 D0 L3 GF25 GA11)
       Teuta: grid(P12 W8 D2 L2 GF18 GA6) vs standings (P13 W8 D2 L3 GF18 GA7)
@@ -505,15 +499,15 @@ Wikipedia data validation (results grid vs standings table):
       Nantong Zhiyun: grid(P29 W15 D9 L5 GF39 GA22) vs standings (P30 W16 D9 L5 GF40 GA22)
       Shaanxi Union: grid(P29 W15 D5 L9 GF56 GA29) vs standings (P30 W15 D6 L9 GF57 GA30)
   tha-league-1: OK | teams=16 matches=75 checked=16 issues=0
-  tha-league-2: MISMATCH | teams=18 matches=110 checked=18 issues=11
+  tha-league-2: MISMATCH | teams=18 matches=111 checked=18 issues=11
       Khonkaen United: grid(P7 W6 D1 L0 GF18 GA8) vs standings (P13 W9 D2 L2 GF25 GA12)
+      Muangthong United: grid(P13 W6 D3 L4 GF18 GA15) vs standings (P13 W6 D3 L4 GF17 GA15)
       Phrae United: grid(P12 W6 D3 L3 GF16 GA11) vs standings (P13 W6 D3 L4 GF16 GA14)
-      Muangthong United: grid(P12 W6 D2 L4 GF17 GA14) vs standings (P12 W6 D2 L4 GF16 GA14)
   idn-super-league: MISMATCH | teams=18 matches=87 checked=18 issues=13
       Persija: grid(P10 W8 D0 L2 GF24 GA9) vs standings (P11 W8 D1 L2 GF25 GA10)
       Dewa United Banten: grid(P10 W6 D2 L2 GF17 GA13) vs standings (P11 W7 D2 L2 GF19 GA13)
       Bali United: grid(P10 W6 D1 L3 GF25 GA10) vs standings (P11 W7 D1 L3 GF31 GA11)
-  qat-stars-league: OK | teams=12 matches=58 checked=12 issues=0
+  qat-stars-league: no validation data
   uae-pro-league: MISMATCH | teams=14 matches=83 checked=14 issues=14
       Al Jazira: grid(P13 W4 D4 L5 GF18 GA19) vs standings (P8 W5 D3 L0 GF16 GA6)
       Sharjah: grid(P11 W11 D0 L0 GF32 GA11) vs standings (P8 W6 D0 L2 GF18 GA8)
