@@ -255,8 +255,8 @@ Wikipedia data validation (results grid vs standings table):
   sui-challenge-league: GRID-LAG (1 round(s) behind) | teams=10 matches=74 checked=10 issues=2
       Winterthur: grid(P14 W7 D4 L3 GF31 GA16) vs standings (P15 W8 D4 L3 GF34 GA16)
       Wil: grid(P14 W5 D5 L4 GF26 GA26) vs standings (P15 W5 D5 L5 GF26 GA29)
-  isr-premier-league: MISMATCH | teams=14 matches=82 checked=14 issues=2
-      Maccabi Netanya: grid(P11 W4 D5 L2 GF18 GA9) vs standings (P11 W5 D4 L2 GF20 GA8)
+  isr-premier-league: MISMATCH | teams=14 matches=84 checked=14 issues=2
+      Maccabi Netanya: grid(P12 W4 D5 L3 GF19 GA14) vs standings (P12 W5 D4 L3 GF21 GA13)
       Hapoel Petah Tikva: grid(P12 W2 D2 L8 GF8 GA19) vs standings (P12 W2 D1 L9 GF7 GA21)
   isr-leumit: MISMATCH | teams=16 matches=106 checked=16 issues=8
       Hapoel Kfar Shalem: grid(P13 W9 D2 L2 GF29 GA20) vs standings (P14 W10 D2 L2 GF33 GA22)
@@ -337,9 +337,9 @@ Wikipedia data validation (results grid vs standings table):
       Croatia Zmijavci: grid(P12 W7 D2 L3 GF17 GA10) vs standings (P13 W7 D2 L4 GF19 GA13)
       Vukovar 1991: grid(P13 W6 D2 L5 GF24 GA18) vs standings (P14 W6 D2 L6 GF26 GA24)
       Kustošija: grid(P12 W5 D4 L3 GF14 GA12) vs standings (P13 W5 D4 L4 GF14 GA13)
-  hun-nb1: MISMATCH | teams=12 matches=80 checked=12 issues=9
+  hun-nb1: MISMATCH | teams=12 matches=81 checked=12 issues=9
+      Ferencváros: grid(P12 W7 D4 L1 GF17 GA8) vs standings (P15 W8 D5 L2 GF25 GA13)
       ETO Győr: grid(P8 W4 D2 L2 GF15 GA10) vs standings (P15 W7 D6 L2 GF27 GA18)
-      Ferencváros: grid(P11 W6 D4 L1 GF16 GA8) vs standings (P14 W7 D5 L2 GF24 GA13)
       Debrecen: grid(P14 W7 D4 L3 GF31 GA21) vs standings (P15 W7 D5 L3 GF32 GA22)
   fin-veikkausliiga: MISMATCH | teams=12 matches=114 checked=12 issues=12
       KuPS: grid(P11 W5 D3 L3 GF18 GA16) vs standings (P22 W12 D7 L3 GF38 GA23)
@@ -356,10 +356,10 @@ Wikipedia data validation (results grid vs standings table):
   bel-challenger-pro-league: no validation data
   rus-premier-league: OK | teams=16 matches=240 checked=16 issues=0
   rus-first-league: OK | teams=18 matches=181 checked=18 issues=0
-  cyp-first-division: MISMATCH | teams=14 matches=75 checked=14 issues=7
+  cyp-first-division: MISMATCH | teams=14 matches=77 checked=14 issues=8
       APOEL: grid(P11 W6 D3 L2 GF22 GA11) vs standings (P12 W7 D3 L2 GF26 GA12)
+      Aris Limassol: grid(P11 W6 D3 L2 GF17 GA14) vs standings (P12 W7 D3 L2 GF18 GA14)
       AEL Limassol: grid(P11 W6 D2 L3 GF16 GA16) vs standings (P12 W7 D2 L3 GF18 GA17)
-      Apollon Limassol: grid(P11 W5 D4 L2 GF25 GA13) vs standings (P12 W6 D4 L2 GF26 GA13)
   wal-cymru-premier: MISMATCH | teams=16 matches=133 checked=16 issues=11
       The New Saints: grid(P17 W15 D2 L0 GF58 GA6) vs standings (P18 W16 D2 L0 GF61 GA6)
       Connah's Quay Nomads: grid(P17 W12 D2 L3 GF30 GA11) vs standings (P18 W13 D2 L3 GF36 GA11)
@@ -378,17 +378,15 @@ Wikipedia data validation (results grid vs standings table):
       TSC: grid(P18 W10 D7 L1 GF40 GA20) vs standings (P19 W11 D7 L1 GF41 GA20)
       Borac 1926: grid(P18 W11 D4 L3 GF31 GA21) vs standings (P19 W12 D4 L3 GF33 GA22)
       Javor: grid(P18 W9 D8 L1 GF41 GA21) vs standings (P19 W9 D8 L2 GF43 GA24)
-  bul-first-league: MISMATCH | teams=14 matches=92 checked=14 issues=12
+  bul-first-league: MISMATCH | teams=14 matches=93 checked=14 issues=12
       CSKA Sofia: grid(P7 W6 D1 L0 GF19 GA5) vs standings (P15 W10 D5 L0 GF35 GA12)
-      Levski Sofia: grid(P12 W10 D2 L0 GF25 GA5) vs standings (P14 W11 D2 L1 GF29 GA9)
+      Levski Sofia: grid(P13 W10 D2 L1 GF25 GA6) vs standings (P15 W11 D2 L2 GF29 GA10)
       CSKA 1948: grid(P15 W9 D3 L3 GF33 GA16) vs standings (P16 W9 D3 L4 GF35 GA19)
   bul-second-league: MISMATCH | teams=18 matches=147 checked=18 issues=12
       Vihren: grid(P16 W10 D4 L2 GF37 GA14) vs standings (P17 W10 D5 L2 GF38 GA15)
       Fratria Varna: grid(P17 W10 D3 L4 GF33 GA16) vs standings (P18 W10 D4 L4 GF35 GA18)
       Chernomorets Burgas: grid(P8 W4 D3 L1 GF12 GA6) vs standings (P17 W9 D6 L2 GF31 GA15)
-  svn-prvaliga: GRID-LAG (1 round(s) behind) | teams=10 matches=78 checked=10 issues=2
-      Celje: grid(P14 W6 D5 L3 GF19 GA13) vs standings (P15 W7 D5 L3 GF21 GA13)
-      Brinje Grosuplje: grid(P15 W4 D4 L7 GF16 GA25) vs standings (P16 W4 D4 L8 GF16 GA27)
+  svn-prvaliga: OK | teams=10 matches=85 checked=10 issues=0
   svk-first-league: MISMATCH | teams=12 matches=87 checked=12 issues=10
       DAC Dunajská Streda: grid(P7 W6 D1 L0 GF22 GA4) vs standings (P16 W13 D3 L0 GF46 GA10)
       Žilina: grid(P15 W10 D4 L1 GF40 GA24) vs standings (P16 W10 D4 L2 GF42 GA27)
@@ -398,8 +396,8 @@ Wikipedia data validation (results grid vs standings table):
       Petržalka: grid(P16 W10 D3 L3 GF24 GA13) vs standings (P17 W11 D3 L3 GF27 GA13)
       Považská Bystrica: grid(P15 W8 D2 L5 GF29 GA24) vs standings (P17 W10 D2 L5 GF34 GA27)
   blr-premier-league: OK | teams=16 matches=240 checked=16 issues=0
-  alb-superiore: MISMATCH | teams=10 matches=61 checked=10 issues=8
-      Egnatia: grid(P12 W9 D0 L3 GF25 GA11) vs standings (P13 W10 D0 L3 GF27 GA12)
+  alb-superiore: MISMATCH | teams=10 matches=63 checked=10 issues=8
+      Egnatia: grid(P13 W10 D0 L3 GF28 GA11) vs standings (P14 W11 D0 L3 GF30 GA12)
       Teuta: grid(P13 W9 D2 L2 GF20 GA6) vs standings (P14 W9 D2 L3 GF20 GA7)
       Dinamo City: grid(P13 W5 D3 L5 GF16 GA16) vs standings (P14 W5 D3 L6 GF17 GA20)
   geo-erovnuli: MISMATCH | teams=10 matches=166 checked=10 issues=9
