@@ -1,7 +1,7 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T15:54:59.906214+00:00",
+  "generated_at": "2026-12-08T23:50:01.624487+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-08T15:53:59.387479+00:00",
+        "updated_at": "2026-12-08T23:49:05.489967+00:00",
         "matches": 8996,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,353 +36,20 @@
     "to": "2026-12-07"
   },
   "stats": {
-    "fixtures_total": 331,
-    "fixtures_with_h2h": 252,
+    "fixtures_total": 309,
+    "fixtures_with_h2h": 234,
     "unresolved": 0,
-    "qualifying": 115,
-    "women": 22,
-    "both_sides": 15,
-    "thin": 74,
-    "reliable": 41,
-    "with_archive": 4,
-    "archive_meetings": 4,
-    "countries": 23,
+    "qualifying": 104,
+    "women": 20,
+    "both_sides": 14,
+    "thin": 66,
+    "reliable": 38,
+    "with_archive": 3,
+    "archive_meetings": 3,
+    "countries": 22,
     "competitions": 36
   },
   "rows": [
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-08T17:00Z",
-      "home": "Barcelona",
-      "away": "Espanyol",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Barcelona",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-04-22 · 4–1",
-      "reliable": false
-    },
-    {
-      "code": "rsa-premiership",
-      "league": "Premier Soccer League",
-      "country": "South Africa",
-      "women": false,
-      "start": "2026-12-08T17:30Z",
-      "home": "Siwelele",
-      "away": "Durban City",
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Durban City",
-          "wins": 1,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-05 · 2–2",
-      "reliable": false
-    },
-    {
-      "code": "ned-eerste-divisie",
-      "league": "Eerste Divisie",
-      "country": "Netherlands",
-      "women": false,
-      "start": "2026-12-08T17:45Z",
-      "home": "VVV-Venlo",
-      "away": "RKC Waalwijk",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "RKC Waalwijk",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-03-06 · 0–3",
-      "reliable": false
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-08T18:00Z",
-      "home": "Real Madrid",
-      "away": "Madrid CFF",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Real Madrid",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-04-05 · 2–0",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:00Z",
-      "home": "Boreham Wood",
-      "away": "Sutton United",
-      "n": 3,
-      "gsis_n": 3,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-09",
-      "archive_to": "2026-10-09",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Boreham Wood",
-          "wins": 3,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-09 · 2–0",
-      "reliable": true
-    },
-    {
-      "code": "eng-championship",
-      "league": "EFL Championship",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "n": 4,
-      "gsis_n": 3,
-      "archive_n": 1,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2023-11-28",
-      "archive_to": "2025-04-26",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "West Bromwich Albion",
-          "wins": 2,
-          "draws": 2,
-          "losses": 0
-        }
-      ],
-      "last": "2025-04-26 · 0–0",
-      "reliable": true
-    },
-    {
-      "code": "eng-championship",
-      "league": "EFL Championship",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "Wrexham",
-      "away": "Charlton Athletic",
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2025-11-08",
-      "archive_to": "2026-02-28",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Wrexham",
-          "wins": 2,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-02-28 · 1–0",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "Eastleigh",
-      "away": "AFC Hornchurch",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "AFC Hornchurch",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 0–2",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "Harrogate Town",
-      "away": "Woking",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Harrogate Town",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 1–0",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "Kidderminster Harriers",
-      "away": "Carlisle United",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Kidderminster Harriers",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Carlisle United",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 0–0",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-08T19:45Z",
-      "home": "Solihull Moors",
-      "away": "Worthing",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Worthing",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 0–5",
-      "reliable": false
-    },
-    {
-      "code": "per-liga-1",
-      "league": "Liga 1",
-      "country": "Peru",
-      "women": false,
-      "start": "2026-12-08T23:00Z",
-      "home": "Universitario",
-      "away": "Alianza Lima",
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Universitario",
-          "wins": 4,
-          "draws": 2,
-          "losses": 0
-        }
-      ],
-      "last": "2026-09-13 · 2–1",
-      "reliable": true
-    },
     {
       "code": "col-primera",
       "league": "Categoría Primera A",
@@ -3110,6 +2777,32 @@
         }
       ],
       "last": "2026-02-28 · 1–1",
+      "reliable": false
+    },
+    {
+      "code": "arg-primera-b-metropolitana",
+      "league": "Primera B Metropolitana",
+      "country": "Argentina",
+      "women": false,
+      "start": "2026-12-13T20:00Z",
+      "home": "Camioneros",
+      "away": "Arsenal Sarandi",
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Arsenal Sarandi",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0
+        }
+      ],
+      "last": "2026-10-24 · 1–2",
       "reliable": false
     },
     {
