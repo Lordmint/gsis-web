@@ -1,7 +1,7 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-09T11:06:49.505083+00:00",
+  "generated_at": "2026-12-09T18:18:10.940984+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-09T11:05:39.981803+00:00",
+        "updated_at": "2026-12-09T18:17:23.560923+00:00",
         "matches": 8996,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,17 +36,17 @@
     "to": "2026-12-07"
   },
   "stats": {
-    "fixtures_total": 306,
-    "fixtures_with_h2h": 232,
+    "fixtures_total": 299,
+    "fixtures_with_h2h": 227,
     "unresolved": 0,
-    "qualifying": 75,
+    "qualifying": 74,
     "women": 7,
     "both_sides": 8,
     "thin": 39,
-    "reliable": 36,
+    "reliable": 35,
     "with_archive": 3,
     "archive_meetings": 3,
-    "one_meeting_skipped": 27,
+    "one_meeting_skipped": 25,
     "one_meeting_top_position": 3,
     "countries": 20,
     "competitions": 33
@@ -82,41 +82,6 @@
       "oldest": "2025-11-29",
       "competition_only": true,
       "reliable": false
-    },
-    {
-      "code": "esp-la-liga",
-      "league": "La Liga",
-      "country": "Spain",
-      "women": false,
-      "start": "2026-12-09T19:00Z",
-      "home": "Rayo Vallecano",
-      "away": "Athletic Club",
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Athletic Club",
-          "wins": 4,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-28",
-            "score": "1–1",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-02-28 · 1–1",
-      "last_age_days": 284,
-      "newest": "2026-02-28",
-      "oldest": "2024-05-25",
-      "competition_only": true,
-      "reliable": true
     },
     {
       "code": "mex-liga-mx-femenil",
