@@ -1,7 +1,7 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-09T04:21:54.188803+00:00",
+  "generated_at": "2026-12-09T09:34:09.143471+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-09T04:20:51.466623+00:00",
+        "updated_at": "2026-12-09T09:33:23.470831+00:00",
         "matches": 8996,
         "teams": 388,
         "resolved_teams": 388,
@@ -39,69 +39,19 @@
     "fixtures_total": 307,
     "fixtures_with_h2h": 232,
     "unresolved": 0,
-    "qualifying": 102,
-    "women": 20,
-    "both_sides": 14,
-    "thin": 66,
+    "qualifying": 75,
+    "women": 7,
+    "both_sides": 8,
+    "thin": 39,
     "reliable": 36,
     "with_archive": 3,
     "archive_meetings": 3,
+    "one_meeting_skipped": 27,
+    "one_meeting_top_position": 3,
     "countries": 20,
-    "competitions": 34
+    "competitions": 33
   },
   "rows": [
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-09T17:00Z",
-      "home": "Deportivo",
-      "away": "Real Sociedad",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Real Sociedad",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-03 · 1–2",
-      "reliable": false
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-09T18:00Z",
-      "home": "Eibar",
-      "away": "Dux Logroño",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Eibar",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-31 · 2–1",
-      "reliable": false
-    },
     {
       "code": "ita-serie-b",
       "league": "Serie B",
@@ -122,10 +72,15 @@
           "team": "Catanzaro",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-02-21 · 3–1",
+      "last_age_days": 291,
+      "newest": "2026-02-21",
+      "oldest": "2025-11-29",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -148,93 +103,20 @@
           "team": "Athletic Club",
           "wins": 4,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-28",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-28 · 1–1",
+      "last_age_days": 284,
+      "newest": "2026-02-28",
+      "oldest": "2024-05-25",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-09T19:00Z",
-      "home": "Sevilla",
-      "away": "Granada",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Granada",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-03-28 · 0–1",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-09T19:45Z",
-      "home": "Barrow",
-      "away": "Tamworth",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Barrow",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 2–1",
-      "reliable": false
-    },
-    {
-      "code": "eng-national-league",
-      "league": "National League",
-      "country": "England",
-      "women": false,
-      "start": "2026-12-09T19:45Z",
-      "home": "Scunthorpe United",
-      "away": "AFC Fylde",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-10-10",
-      "archive_to": "2026-10-10",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "AFC Fylde",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-10 · 0–2",
-      "reliable": false
     },
     {
       "code": "mex-liga-mx-femenil",
@@ -256,36 +138,15 @@
           "team": "Monterrey",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-09-12 · 2–3",
-      "reliable": false
-    },
-    {
-      "code": "ind-isl",
-      "league": "Indian Super League",
-      "country": "India",
-      "women": false,
-      "start": "2026-12-10T11:30Z",
-      "home": "Kerala Blasters FC",
-      "away": "Sporting Club Delhi",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Sporting Club Delhi",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-04-05 · 0–2",
+      "last_age_days": 89,
+      "newest": "2026-09-12",
+      "oldest": "2026-09-12",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -308,17 +169,31 @@
           "team": "Al Qadsiah",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "1–1",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Al Fateh",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-07 · 1–1",
+      "last_age_days": 307,
+      "newest": "2026-02-07",
+      "oldest": "2026-02-07",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -341,10 +216,15 @@
           "team": "Al Hilal",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-04-08 · 0–6",
+      "last_age_days": 247,
+      "newest": "2026-04-08",
+      "oldest": "2026-04-08",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -367,88 +247,19 @@
           "team": "Kaiserslautern",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-12-13",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-08 · 0–2",
-      "reliable": false
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-11T17:30Z",
-      "home": "Al Ittihad",
-      "away": "Al Ahli",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Al Ahli",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-03-06 · 1–3",
-      "reliable": false
-    },
-    {
-      "code": "aut-bundesliga",
-      "league": "Austrian Bundesliga",
-      "country": "Austria",
-      "women": false,
-      "start": "2026-12-11T18:30Z",
-      "home": "Austria Lustenau",
-      "away": "TSV Hartberg",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "TSV Hartberg",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-10-11 · 3–4",
-      "reliable": false
-    },
-    {
-      "code": "eng-wsl",
-      "league": "Women's Super League",
-      "country": "England",
-      "women": true,
-      "start": "2026-12-11T19:00Z",
-      "home": "Everton",
-      "away": "Arsenal",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Arsenal",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-13 · 0–1",
+      "last_age_days": 217,
+      "newest": "2026-05-08",
+      "oldest": "2025-12-13",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -471,10 +282,19 @@
           "team": "AS Nancy Lorraine",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-10",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-04-10 · 2–2",
+      "last_age_days": 245,
+      "newest": "2026-04-10",
+      "oldest": "2025-12-12",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -497,10 +317,15 @@
           "team": "Rodez Aveyron",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-02-06 · 1–2",
+      "last_age_days": 308,
+      "newest": "2026-02-06",
+      "oldest": "2025-08-29",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -523,10 +348,15 @@
           "team": "VVV-Venlo",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-04-24 · 1–3",
+      "last_age_days": 231,
+      "newest": "2026-04-24",
+      "oldest": "2026-04-24",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -549,10 +379,15 @@
           "team": "NAC Breda",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2024-02-26 · 2–3",
+      "last_age_days": 1019,
+      "newest": "2024-02-26",
+      "oldest": "2024-02-26",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -575,10 +410,19 @@
           "team": "Jong FC Utrecht",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-26",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-26 · 2–2",
+      "last_age_days": 319,
+      "newest": "2026-01-26",
+      "oldest": "2025-09-12",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -601,37 +445,20 @@
           "team": "Roda JC Kerkrade",
           "wins": 1,
           "draws": 4,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-27",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-27 · 2–2",
+      "last_age_days": 287,
+      "newest": "2026-02-27",
+      "oldest": "2024-01-19",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "ita-serie-a",
-      "league": "Serie A",
-      "country": "Italy",
-      "women": false,
-      "start": "2026-12-11T19:45Z",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Udinese",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2024-05-26 · 1–0",
-      "reliable": false
     },
     {
       "code": "fra-premiere-ligue",
@@ -653,10 +480,15 @@
           "team": "Paris FC",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-01-30 · 3–0",
+      "last_age_days": 315,
+      "newest": "2026-01-30",
+      "oldest": "2026-01-30",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -679,17 +511,31 @@
           "team": "Elche",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-19",
+            "score": "2–2",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Sevilla",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-19",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-19 · 2–2",
+      "last_age_days": 326,
+      "newest": "2026-01-19",
+      "oldest": "2025-09-12",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -712,10 +558,19 @@
           "team": "Oriente Petrolero",
           "wins": 2,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-04-20",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-08-15 · 3–2",
+      "last_age_days": 119,
+      "newest": "2026-08-15",
+      "oldest": "2025-04-20",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -738,10 +593,15 @@
           "team": "América",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-09-05 · 1–2",
+      "last_age_days": 98,
+      "newest": "2026-09-05",
+      "oldest": "2026-09-05",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -764,10 +624,19 @@
           "team": "Auckland FC",
           "wins": 3,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-26",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-23 · 1–0",
+      "last_age_days": 203,
+      "newest": "2026-05-23",
+      "oldest": "2024-10-27",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -790,10 +659,19 @@
           "team": "Machida Zelvia",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-08-07",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2025-08-16 · 0–3",
+      "last_age_days": 483,
+      "newest": "2025-08-16",
+      "oldest": "2024-05-15",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -816,10 +694,19 @@
           "team": "Gamba Osaka",
           "wins": 3,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-05-30",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-06-06 · 4–2",
+      "last_age_days": 189,
+      "newest": "2026-06-06",
+      "oldest": "2024-05-15",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -842,10 +729,19 @@
           "team": "SV Darmstadt 98",
           "wins": 1,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-01",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-01 · 2–2",
+      "last_age_days": 314,
+      "newest": "2026-02-01",
+      "oldest": "2024-11-09",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -870,10 +766,19 @@
           "team": "West Bromwich Albion",
           "wins": 2,
           "draws": 4,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-07 · 0–0",
+      "last_age_days": 308,
+      "newest": "2026-02-07",
+      "oldest": "2023-12-17",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -898,44 +803,20 @@
           "team": "Chesterfield",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-01-18",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-04-14 · 2–1",
+      "last_age_days": 242,
+      "newest": "2026-04-14",
+      "oldest": "2024-09-07",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-12T12:40Z",
-      "home": "Neom SC",
-      "away": "Al Taawoun",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Neom SC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Al Taawoun",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-03-12 · 2–2",
-      "reliable": false
     },
     {
       "code": "eng-wsl",
@@ -957,17 +838,31 @@
           "team": "Chelsea",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-21",
+            "score": "1–1",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "London City Lionesses",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-21",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-21 · 1–1",
+      "last_age_days": 266,
+      "newest": "2026-03-21",
+      "oldest": "2026-03-21",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -990,36 +885,15 @@
           "team": "Saint-Étienne",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-02-28 · 0–3",
-      "reliable": false
-    },
-    {
-      "code": "fra-ligue-2",
-      "league": "Ligue 2",
-      "country": "France",
-      "women": false,
-      "start": "2026-12-12T13:00Z",
-      "home": "Red Star FC 93",
-      "away": "Grenoble",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Red Star FC 93",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-01-17 · 3–0",
+      "last_age_days": 287,
+      "newest": "2026-02-28",
+      "oldest": "2026-02-28",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1042,10 +916,15 @@
           "team": "Leganés",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-03-21 · 5–2",
+      "last_age_days": 266,
+      "newest": "2026-03-21",
+      "oldest": "2025-11-16",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1068,10 +947,15 @@
           "team": "NorthEast United FC",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-05-02 · 2–3",
+      "last_age_days": 224,
+      "newest": "2026-05-02",
+      "oldest": "2026-05-02",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1094,69 +978,31 @@
           "team": "Juve Stabia",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "3–3",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Padova",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "3–3",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-07 · 3–3",
-      "reliable": false
-    },
-    {
-      "code": "ita-serie-b",
-      "league": "Serie B",
-      "country": "Italy",
-      "women": false,
-      "start": "2026-12-12T14:00Z",
-      "home": "Pisa",
-      "away": "Ascoli",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Ascoli",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2024-05-10 · 1–2",
-      "reliable": false
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-12T14:25Z",
-      "home": "Al Ettifaq",
-      "away": "Al Hazem",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Al Hazem",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-02-27 · 1–3",
+      "last_age_days": 308,
+      "newest": "2026-02-07",
+      "oldest": "2025-10-26",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1179,37 +1025,16 @@
           "team": "RB Leipzig",
           "wins": 3,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-02-08 · 1–2",
+      "last_age_days": 307,
+      "newest": "2026-02-08",
+      "oldest": "2024-03-15",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-12T14:30Z",
-      "home": "Madrid CFF",
-      "away": "FC Badalona",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "FC Badalona",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-01-25 · 0–1",
-      "reliable": false
     },
     {
       "code": "eng-championship",
@@ -1233,10 +1058,19 @@
           "team": "Swansea City",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-11-01",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-02 · 1–3",
+      "last_age_days": 224,
+      "newest": "2026-05-02",
+      "oldest": "2025-11-01",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1261,10 +1095,19 @@
           "team": "Birmingham City",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-05-02",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-02 · 1–1",
+      "last_age_days": 224,
+      "newest": "2026-05-02",
+      "oldest": "2025-11-01",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1289,10 +1132,15 @@
           "team": "Burnley",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2025-04-21 · 1–2",
+      "last_age_days": 600,
+      "newest": "2025-04-21",
+      "oldest": "2024-12-26",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1317,10 +1165,19 @@
           "team": "Wycombe Wanderers",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-31",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-31 · 0–0",
+      "last_age_days": 315,
+      "newest": "2026-01-31",
+      "oldest": "2024-11-26",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1345,17 +1202,31 @@
           "team": "Oxford United",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-02-10",
+            "score": "1–1",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Blackpool",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-02-10",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2024-02-10 · 1–1",
+      "last_age_days": 1036,
+      "newest": "2024-02-10",
+      "oldest": "2023-10-21",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1380,10 +1251,19 @@
           "team": "Swindon Town",
           "wins": 2,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-28",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-28 · 1–1",
+      "last_age_days": 259,
+      "newest": "2026-03-28",
+      "oldest": "2024-12-07",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1408,10 +1288,15 @@
           "team": "Newcastle United",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2025-04-26 · 0–3",
+      "last_age_days": 595,
+      "newest": "2025-04-26",
+      "oldest": "2024-12-21",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1436,17 +1321,31 @@
           "team": "Liverpool",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-01",
+            "score": "0–0",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Leeds United",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-01",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-01 · 0–0",
+      "last_age_days": 345,
+      "newest": "2026-01-01",
+      "oldest": "2025-12-06",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1471,10 +1370,15 @@
           "team": "Panetolikos",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-09-13 · 0–2",
+      "last_age_days": 90,
+      "newest": "2026-09-13",
+      "oldest": "2026-08-29",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1499,10 +1403,15 @@
           "team": "Dunfermline Athletic",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-10-27 · 1–0",
+      "last_age_days": 46,
+      "newest": "2026-10-27",
+      "oldest": "2026-10-27",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1527,10 +1436,19 @@
           "team": "Falkirk",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-14",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-10-28 · 1–0",
+      "last_age_days": 45,
+      "newest": "2026-10-28",
+      "oldest": "2025-08-31",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1555,17 +1473,31 @@
           "team": "Iraklis",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-09-19",
+            "score": "0–0",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Aris",
           "wins": 0,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-09-19",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-09-19 · 0–0",
+      "last_age_days": 84,
+      "newest": "2026-09-19",
+      "oldest": "2026-08-19",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1588,70 +1520,20 @@
           "team": "Galatasaray",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-12-01",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-13 · 1–5",
+      "last_age_days": 302,
+      "newest": "2026-02-13",
+      "oldest": "2024-12-01",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "fra-premiere-ligue",
-      "league": "Première Ligue",
-      "country": "France",
-      "women": true,
-      "start": "2026-12-12T17:00Z",
-      "home": "FC Fleury 91",
-      "away": "Le Havre AC",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "FC Fleury 91",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Le Havre AC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-01-14 · 1–1",
-      "reliable": false
-    },
-    {
-      "code": "fra-premiere-ligue",
-      "league": "Première Ligue",
-      "country": "France",
-      "women": true,
-      "start": "2026-12-12T17:00Z",
-      "home": "Montpellier",
-      "away": "Strasbourg",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Strasbourg",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-01-14 · 1–2",
-      "reliable": false
     },
     {
       "code": "ita-serie-a",
@@ -1673,10 +1555,19 @@
           "team": "Lecce",
           "wins": 2,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-10-18",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-17 · 3–2",
+      "last_age_days": 209,
+      "newest": "2026-05-17",
+      "oldest": "2024-04-21",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1699,10 +1590,19 @@
           "team": "Antwerp",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-06",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-06 · 0–0",
+      "last_age_days": 281,
+      "newest": "2026-03-06",
+      "oldest": "2025-11-08",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1727,10 +1627,19 @@
           "team": "Manchester City",
           "wins": 4,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-04",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-09-02 · 4–0",
+      "last_age_days": 101,
+      "newest": "2026-09-02",
+      "oldest": "2023-11-12",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1753,10 +1662,19 @@
           "team": "Eintracht Frankfurt",
           "wins": 3,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-09-03",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-09-03 · 1–1",
+      "last_age_days": 100,
+      "newest": "2026-09-03",
+      "oldest": "2024-05-11",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1779,10 +1697,15 @@
           "team": "Al Nassr",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-05-07 · 4–2",
+      "last_age_days": 219,
+      "newest": "2026-05-07",
+      "oldest": "2026-01-17",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1805,10 +1728,19 @@
           "team": "Nacional Potosí",
           "wins": 2,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-07-07",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-08-16 · 0–2",
+      "last_age_days": 118,
+      "newest": "2026-08-16",
+      "oldest": "2025-07-07",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1831,10 +1763,19 @@
           "team": "Standard Liege",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-11-21",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-08 · 0–1",
+      "last_age_days": 279,
+      "newest": "2026-03-08",
+      "oldest": "2025-11-21",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1857,36 +1798,19 @@
           "team": "Bologna",
           "wins": 2,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-10",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-10 · 1–1",
-      "reliable": true
-    },
-    {
-      "code": "arg-primera-nacional",
-      "league": "Primera Nacional",
-      "country": "Argentina",
-      "women": false,
-      "start": "2026-12-12T20:00Z",
-      "home": "Colón (Santa Fe)",
-      "away": "Deportivo Madryn",
-      "n": 4,
-      "gsis_n": 4,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Colón (Santa Fe)",
-          "wins": 2,
-          "draws": 2,
-          "losses": 0
-        }
-      ],
-      "last": "2026-07-05 · 2–1",
+      "last_age_days": 336,
+      "newest": "2026-01-10",
+      "oldest": "2024-09-14",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1909,10 +1833,19 @@
           "team": "OL Lyonnes",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-29",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-16 · 0–8",
+      "last_age_days": 210,
+      "newest": "2026-05-16",
+      "oldest": "2026-04-29",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -1935,10 +1868,19 @@
           "team": "Sporting CP",
           "wins": 3,
           "draws": 2,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-02",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-16 · 0–3",
+      "last_age_days": 210,
+      "newest": "2026-05-16",
+      "oldest": "2024-04-12",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -1961,36 +1903,15 @@
           "team": "Monterrey",
           "wins": 1,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-09-12 · 3–2",
-      "reliable": false
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T11:00Z",
-      "home": "Granada",
-      "away": "Athletic Club",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Granada",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-04-25 · 2–1",
+      "last_age_days": 92,
+      "newest": "2026-09-12",
+      "oldest": "2026-09-12",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2013,10 +1934,19 @@
           "team": "Real Sociedad",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-10",
+            "score": "5–5",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-31 · 2–0",
+      "last_age_days": 196,
+      "newest": "2026-05-31",
+      "oldest": "2026-01-10",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2039,10 +1969,15 @@
           "team": "Telstar",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-03-22 · 1–3",
+      "last_age_days": 266,
+      "newest": "2026-03-22",
+      "oldest": "2025-08-30",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2065,44 +2000,20 @@
           "team": "AS Roma",
           "wins": 4,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-04-13",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-17 · 0–2",
+      "last_age_days": 210,
+      "newest": "2026-05-17",
+      "oldest": "2024-04-06",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "eng-wsl",
-      "league": "Women's Super League",
-      "country": "England",
-      "women": true,
-      "start": "2026-12-13T12:00Z",
-      "home": "Manchester United",
-      "away": "Brighton & Hove Albion",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Manchester United",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Brighton & Hove Albion",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-02 · 1–1",
-      "reliable": false
     },
     {
       "code": "esp-la-liga",
@@ -2124,10 +2035,19 @@
           "team": "Atlético Madrid",
           "wins": 5,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-09-01",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-09-01 · 1–1",
+      "last_age_days": 103,
+      "newest": "2026-09-01",
+      "oldest": "2024-01-28",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2150,10 +2070,19 @@
           "team": "Istanbul Basaksehir",
           "wins": 2,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-31",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-01-31 · 2–2",
+      "last_age_days": 316,
+      "newest": "2026-01-31",
+      "oldest": "2024-04-21",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2176,10 +2105,15 @@
           "team": "SK Sturm Graz",
           "wins": 5,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-10-18 · 1–6",
+      "last_age_days": 56,
+      "newest": "2026-10-18",
+      "oldest": "2024-10-19",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2202,37 +2136,20 @@
           "team": "Feyenoord Rotterdam",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-09-14",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-04-25 · 1–3",
+      "last_age_days": 232,
+      "newest": "2026-04-25",
+      "oldest": "2024-09-14",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "eng-wsl",
-      "league": "Women's Super League",
-      "country": "England",
-      "women": true,
-      "start": "2026-12-13T14:00Z",
-      "home": "West Ham United",
-      "away": "Aston Villa",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "West Ham United",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-04 · 2–0",
-      "reliable": false
     },
     {
       "code": "fra-ligue-1",
@@ -2254,10 +2171,19 @@
           "team": "Lille",
           "wins": 2,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-08",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-08 · 1–1",
+      "last_age_days": 280,
+      "newest": "2026-03-08",
+      "oldest": "2024-01-14",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2280,10 +2206,19 @@
           "team": "Internazionale",
           "wins": 4,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-26",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-04-26 · 2–2",
+      "last_age_days": 231,
+      "newest": "2026-04-26",
+      "oldest": "2024-04-28",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2306,10 +2241,19 @@
           "team": "Cremonese",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-03-01",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2025-03-01 · 2–2",
+      "last_age_days": 652,
+      "newest": "2025-03-01",
+      "oldest": "2024-08-24",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2332,10 +2276,19 @@
           "team": "SC Freiburg",
           "wins": 2,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-03-15",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-04-12 · 0–1",
+      "last_age_days": 245,
+      "newest": "2026-04-12",
+      "oldest": "2024-04-21",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2358,10 +2311,19 @@
           "team": "Club Brugge",
           "wins": 4,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-24",
+            "score": "5–5",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-14 · 2–1",
+      "last_age_days": 274,
+      "newest": "2026-03-14",
+      "oldest": "2024-01-20",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2386,103 +2348,16 @@
           "team": "Olympiacos",
           "wins": 6,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-09-06 · 0–1",
+      "last_age_days": 98,
+      "newest": "2026-09-06",
+      "oldest": "2024-09-29",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T15:00Z",
-      "home": "Espanyol",
-      "away": "Sevilla",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Espanyol",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Sevilla",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-31 · 0–0",
-      "reliable": false
-    },
-    {
-      "code": "por-primeira-liga",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "women": false,
-      "start": "2026-12-13T15:30Z",
-      "home": "Casa Pia",
-      "away": "C.D. Nacional",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Casa Pia",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "C.D. Nacional",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-02-08 · 0–0",
-      "reliable": false
-    },
-    {
-      "code": "nor-eliteserien",
-      "league": "Eliteserien",
-      "country": "Norway",
-      "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "IK Start",
-      "away": "Kristiansund BK",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "IK Start",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-07-25 · 2–1",
-      "reliable": false
     },
     {
       "code": "nor-eliteserien",
@@ -2504,37 +2379,20 @@
           "team": "KFUM Oslo",
           "wins": 4,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-06-01",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-25 · 0–2",
+      "last_age_days": 202,
+      "newest": "2026-05-25",
+      "oldest": "2024-05-16",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "nor-eliteserien",
-      "league": "Eliteserien",
-      "country": "Norway",
-      "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "SK Brann",
-      "away": "Aalesund",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Aalesund",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-05-20 · 1–2",
-      "reliable": false
     },
     {
       "code": "tur-super-lig",
@@ -2556,10 +2414,15 @@
           "team": "Fenerbahce",
           "wins": 5,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-02-14 · 3–2",
+      "last_age_days": 302,
+      "newest": "2026-02-14",
+      "oldest": "2024-03-17",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2582,43 +2445,15 @@
           "team": "Empoli",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-05-01 · 0–1",
-      "reliable": false
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T16:30Z",
-      "home": "Tenerife",
-      "away": "Eibar",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Tenerife",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        },
-        {
-          "side": "away",
-          "team": "Eibar",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0
-        }
-      ],
-      "last": "2026-04-03 · 0–0",
+      "last_age_days": 226,
+      "newest": "2026-05-01",
+      "oldest": "2025-11-22",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2643,10 +2478,19 @@
           "team": "AEK Athens",
           "wins": 5,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-01",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-09-20 · 2–1",
+      "last_age_days": 84,
+      "newest": "2026-09-20",
+      "oldest": "2024-01-03",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2669,10 +2513,19 @@
           "team": "Parma",
           "wins": 1,
           "draws": 3,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-08",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-03-08 · 0–0",
+      "last_age_days": 280,
+      "newest": "2026-03-08",
+      "oldest": "2024-08-17",
+      "competition_only": true,
       "reliable": true
     },
     {
@@ -2695,37 +2548,20 @@
           "team": "Córdoba",
           "wins": 3,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-11-10",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-05-02 · 2–1",
+      "last_age_days": 225,
+      "newest": "2026-05-02",
+      "oldest": "2024-11-10",
+      "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T17:30Z",
-      "home": "Dux Logroño",
-      "away": "Deportivo",
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Deportivo",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
-        }
-      ],
-      "last": "2026-01-25 · 0–4",
-      "reliable": false
     },
     {
       "code": "por-primeira-liga",
@@ -2747,10 +2583,19 @@
           "team": "Alverca",
           "wins": 1,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-28",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-02-28 · 1–1",
+      "last_age_days": 288,
+      "newest": "2026-02-28",
+      "oldest": "2025-09-28",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2773,10 +2618,15 @@
           "team": "Arsenal Sarandi",
           "wins": 2,
           "draws": 0,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": null
         }
       ],
       "last": "2026-10-24 · 1–2",
+      "last_age_days": 50,
+      "newest": "2026-10-24",
+      "oldest": "2026-06-13",
+      "competition_only": true,
       "reliable": false
     },
     {
@@ -2799,44 +2649,67 @@
           "team": "Real Potosí",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-08-16",
+            "score": "1–1",
+            "result": "D"
+          }
         },
         {
           "side": "away",
           "team": "Always Ready",
           "wins": 0,
           "draws": 1,
-          "losses": 0
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-08-16",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
       "last": "2026-08-16 · 1–1",
+      "last_age_days": 119,
+      "newest": "2026-08-16",
+      "oldest": "2026-08-16",
+      "competition_only": true,
       "reliable": false
     },
     {
-      "code": "esp-la-liga-2",
-      "league": "La Liga 2",
-      "country": "Spain",
+      "code": "arg-primera-nacional",
+      "league": "Primera Nacional",
+      "country": "Argentina",
       "women": false,
-      "start": "2026-12-13T20:00Z",
-      "home": "Real Valladolid",
-      "away": "Tenerife",
-      "n": 1,
-      "gsis_n": 1,
+      "start": "2026-12-13T23:00Z",
+      "home": "Colón (Santa Fe)",
+      "away": "Deportivo Madryn",
+      "n": 4,
+      "gsis_n": 4,
       "archive_n": 0,
       "archive_sources": [],
       "archive_from": "",
       "archive_to": "",
       "qualifying": [
         {
-          "side": "away",
-          "team": "Tenerife",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0
+          "side": "home",
+          "team": "Colón (Santa Fe)",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-10-26",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
-      "last": "2024-06-02 · 1–2",
-      "reliable": false
+      "last": "2026-07-05 · 2–1",
+      "last_age_days": 161,
+      "newest": "2026-07-05",
+      "oldest": "2024-06-09",
+      "competition_only": true,
+      "reliable": true
     }
   ]
 }
