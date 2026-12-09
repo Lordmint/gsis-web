@@ -30,7 +30,7 @@ Competitions:
   sco-premiership: ok (resumed: already completed this snapshot) | entities=12 events=213
   sco-championship: ok (resumed: already completed this snapshot) | entities=10 events=164
   sco-league-one: ok (resumed: already completed this snapshot) | entities=10 events=84
-  sco-league-two: ok | entities=10 events=5
+  sco-league-two: ok (resumed: already completed this snapshot) | entities=10 events=5
   tur-super-lig: ok (resumed: already completed this snapshot) | entities=18 events=279
   tur-1-lig: ok (resumed: already completed this snapshot) | entities=20 events=156
   sui-super-league: ok (resumed: already completed this snapshot) | entities=12 events=94
@@ -74,7 +74,7 @@ Competitions:
   rus-first-league: ok (resumed: already completed this snapshot) | entities=18 events=189
   cyp-first-division: ok (resumed: already completed this snapshot) | entities=14 events=136
   wal-cymru-premier: ok | entities=12 events=1
-  mlt-premier-league: ok | entities=12 events=4
+  mlt-premier-league: ok (resumed: already completed this snapshot) | entities=12 events=4
   irl-premier: ok (resumed: already completed this snapshot) | entities=10 events=90
   irl-first-division: ok (resumed: already completed this snapshot) | entities=10 events=81
   nir-premiership: ok (resumed: already completed this snapshot) | entities=12 events=17
@@ -365,10 +365,10 @@ Wikipedia data validation (results grid vs standings table):
       APOEL: grid(P12 W7 D3 L2 GF23 GA11) vs standings (P13 W8 D3 L2 GF27 GA12)
       Aris Limassol: grid(P12 W7 D3 L2 GF19 GA14) vs standings (P13 W8 D3 L2 GF20 GA14)
       AEL Limassol: grid(P12 W7 D2 L3 GF17 GA16) vs standings (P13 W8 D2 L3 GF19 GA17)
-  wal-cymru-premier: MISMATCH | teams=16 matches=133 checked=16 issues=11
-      The New Saints: grid(P17 W15 D2 L0 GF58 GA6) vs standings (P18 W16 D2 L0 GF61 GA6)
-      Connah's Quay Nomads: grid(P17 W12 D2 L3 GF30 GA11) vs standings (P18 W13 D2 L3 GF36 GA11)
-      Colwyn Bay: grid(P17 W11 D2 L4 GF33 GA21) vs standings (P18 W12 D2 L4 GF35 GA21)
+  wal-cymru-premier: MISMATCH | teams=16 matches=140 checked=16 issues=11
+      The New Saints: grid(P18 W16 D2 L0 GF62 GA8) vs standings (P19 W17 D2 L0 GF65 GA8)
+      Connah's Quay Nomads: grid(P18 W13 D2 L3 GF33 GA11) vs standings (P19 W14 D2 L3 GF39 GA11)
+      Colwyn Bay: grid(P18 W11 D3 L4 GF34 GA22) vs standings (P19 W12 D3 L4 GF36 GA22)
   mlt-premier-league: no validation data
   irl-premier: MISMATCH | teams=10 matches=90 checked=10 issues=10
       Shamrock Rovers: grid(P18 W10 D4 L4 GF28 GA16) vs standings (P36 W20 D8 L8 GF59 GA38)
