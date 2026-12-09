@@ -1,14 +1,14 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-08T23:50:01.624487+00:00",
+  "generated_at": "2026-12-09T04:21:54.188803+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
     "from": "2023-08-04",
-    "to": "2026-12-07",
+    "to": "2026-12-09",
     "gsis_from": "2024-01-01",
-    "gsis_to": "2026-12-07",
+    "gsis_to": "2026-12-09",
     "archive_from": "2023-08-04",
     "archive_to": "2026-12-07"
   },
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-08T23:49:05.489967+00:00",
+        "updated_at": "2026-12-09T04:20:51.466623+00:00",
         "matches": 8996,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,46 +36,20 @@
     "to": "2026-12-07"
   },
   "stats": {
-    "fixtures_total": 309,
-    "fixtures_with_h2h": 234,
+    "fixtures_total": 307,
+    "fixtures_with_h2h": 232,
     "unresolved": 0,
-    "qualifying": 104,
+    "qualifying": 102,
     "women": 20,
     "both_sides": 14,
     "thin": 66,
-    "reliable": 38,
+    "reliable": 36,
     "with_archive": 3,
     "archive_meetings": 3,
-    "countries": 22,
-    "competitions": 36
+    "countries": 20,
+    "competitions": 34
   },
   "rows": [
-    {
-      "code": "col-primera",
-      "league": "Categoría Primera A",
-      "country": "Colombia",
-      "women": false,
-      "start": "2026-12-09T01:15Z",
-      "home": "América de Cali",
-      "away": "Atlético Bucaramanga",
-      "n": 9,
-      "gsis_n": 9,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "América de Cali",
-          "wins": 4,
-          "draws": 5,
-          "losses": 0
-        }
-      ],
-      "last": "2026-11-20 · 2–2",
-      "reliable": true
-    },
     {
       "code": "esp-liga-f",
       "league": "Liga F",
@@ -2863,32 +2837,6 @@
       ],
       "last": "2024-06-02 · 1–2",
       "reliable": false
-    },
-    {
-      "code": "per-liga-1",
-      "league": "Liga 1",
-      "country": "Peru",
-      "women": false,
-      "start": "2026-12-13T22:00Z",
-      "home": "Alianza Lima",
-      "away": "Universitario",
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Universitario",
-          "wins": 4,
-          "draws": 2,
-          "losses": 0
-        }
-      ],
-      "last": "2026-09-13 · 1–2",
-      "reliable": true
     }
   ]
 }
