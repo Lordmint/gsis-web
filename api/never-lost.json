@@ -1,7 +1,7 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-12T06:09:26.832827+00:00",
+  "generated_at": "2026-12-12T07:38:37.921405+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-12T06:08:37.679520+00:00",
+        "updated_at": "2026-12-12T07:34:00.405886+00:00",
         "matches": 9034,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,101 +36,20 @@
     "to": "2026-12-09"
   },
   "stats": {
-    "fixtures_total": 224,
-    "fixtures_with_h2h": 173,
+    "fixtures_total": 223,
+    "fixtures_with_h2h": 172,
     "unresolved": 0,
-    "qualifying": 74,
+    "qualifying": 73,
     "women": 13,
     "both_sides": 12,
     "thin": 43,
-    "reliable": 31,
+    "reliable": 30,
     "with_archive": 3,
     "archive_meetings": 3,
-    "countries": 19,
-    "competitions": 31
+    "countries": 18,
+    "competitions": 30
   },
   "rows": [
-    {
-      "code": "jpn-j1-league",
-      "league": "J1 League",
-      "country": "Japan",
-      "women": false,
-      "start": "2026-12-12T07:00Z",
-      "home": "Gamba Osaka",
-      "away": "Tokyo Verdy 1969",
-      "home_position": 18,
-      "away_position": 17,
-      "scores": [
-        {
-          "date": "2026-06-06",
-          "a": 4,
-          "b": 2,
-          "score": "4:2",
-          "result": "W"
-        },
-        {
-          "date": "2026-05-30",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2025-12-06",
-          "a": 4,
-          "b": 1,
-          "score": "4:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-03-02",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2024-09-28",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2024-05-15",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Gamba Osaka",
-          "wins": 3,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-30",
-            "score": "1–1",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-06-06 · 4–2",
-      "last_age_days": 189,
-      "newest": "2026-06-06",
-      "oldest": "2024-05-15",
-      "competition_only": true,
-      "reliable": true
-    },
     {
       "code": "ger-2-bundesliga",
       "league": "2. Bundesliga",
