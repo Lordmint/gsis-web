@@ -1,14 +1,14 @@
 {
   "week": "2026-12-07",
   "week_end": "2026-12-13",
-  "generated_at": "2026-12-11T21:19:44.774936+00:00",
+  "generated_at": "2026-12-12T06:09:26.832827+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
     "from": "2023-08-04",
-    "to": "2026-12-10",
+    "to": "2026-12-12",
     "gsis_from": "2024-01-01",
-    "gsis_to": "2026-12-10",
+    "gsis_to": "2026-12-12",
     "archive_from": "2023-08-04",
     "archive_to": "2026-12-09"
   },
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-11T21:18:49.065679+00:00",
+        "updated_at": "2026-12-12T06:08:37.679520+00:00",
         "matches": 9034,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,270 +36,20 @@
     "to": "2026-12-09"
   },
   "stats": {
-    "fixtures_total": 232,
-    "fixtures_with_h2h": 180,
+    "fixtures_total": 224,
+    "fixtures_with_h2h": 173,
     "unresolved": 0,
-    "qualifying": 78,
-    "women": 14,
+    "qualifying": 74,
+    "women": 13,
     "both_sides": 12,
-    "thin": 44,
-    "reliable": 34,
+    "thin": 43,
+    "reliable": 31,
     "with_archive": 3,
     "archive_meetings": 3,
-    "countries": 20,
-    "competitions": 32
+    "countries": 19,
+    "competitions": 31
   },
   "rows": [
-    {
-      "code": "bol-liga-1",
-      "league": "Liga Profesional Boliviana",
-      "country": "Bolivia",
-      "women": false,
-      "start": "2026-12-12T00:30Z",
-      "home": "Oriente Petrolero",
-      "away": "Real Oruro",
-      "home_position": 6,
-      "away_position": 12,
-      "scores": [
-        {
-          "date": "2026-08-15",
-          "a": 3,
-          "b": 2,
-          "score": "3:2",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-13",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-20",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        }
-      ],
-      "n": 3,
-      "gsis_n": 3,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Oriente Petrolero",
-          "wins": 2,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2025-04-20",
-            "score": "1–1",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-08-15 · 3–2",
-      "last_age_days": 119,
-      "newest": "2026-08-15",
-      "oldest": "2025-04-20",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "mex-liga-mx-femenil",
-      "league": "Liga MX Femenil",
-      "country": "Mexico",
-      "women": true,
-      "start": "2026-12-12T01:00Z",
-      "home": "Pumas UNAM",
-      "away": "América",
-      "home_position": 9,
-      "away_position": 1,
-      "scores": [
-        {
-          "date": "2026-09-05",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "América",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-09-05 · 1–2",
-      "last_age_days": 98,
-      "newest": "2026-09-05",
-      "oldest": "2026-09-05",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "aus-a-league",
-      "league": "A-League Men",
-      "country": "Australia",
-      "women": false,
-      "start": "2026-12-12T04:00Z",
-      "home": "Auckland FC",
-      "away": "Sydney FC",
-      "home_position": 5,
-      "away_position": 4,
-      "scores": [
-        {
-          "date": "2026-05-23",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2026-04-26",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2026-02-17",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2026-02-07",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-12",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2024-10-27",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        }
-      ],
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Auckland FC",
-          "wins": 3,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-04-26",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-05-23 · 1–0",
-      "last_age_days": 203,
-      "newest": "2026-05-23",
-      "oldest": "2024-10-27",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "jpn-j1-league",
-      "league": "J1 League",
-      "country": "Japan",
-      "women": false,
-      "start": "2026-12-12T05:00Z",
-      "home": "Cerezo Osaka",
-      "away": "Machida Zelvia",
-      "home_position": 16,
-      "away_position": 3,
-      "scores": [
-        {
-          "date": "2025-08-16",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-29",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-08-07",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        },
-        {
-          "date": "2024-05-15",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        }
-      ],
-      "n": 4,
-      "gsis_n": 4,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Machida Zelvia",
-          "wins": 3,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2024-08-07",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2025-08-16 · 0–3",
-      "last_age_days": 483,
-      "newest": "2025-08-16",
-      "oldest": "2024-05-15",
-      "competition_only": true,
-      "reliable": true
-    },
     {
       "code": "jpn-j1-league",
       "league": "J1 League",
@@ -724,7 +474,7 @@
       "start": "2026-12-12T13:00Z",
       "home": "Pau",
       "away": "Saint-Étienne",
-      "home_position": 7,
+      "home_position": 9,
       "away_position": 1,
       "scores": [
         {
@@ -766,7 +516,7 @@
       "start": "2026-12-12T13:00Z",
       "home": "Red Star FC 93",
       "away": "Grenoble",
-      "home_position": 9,
+      "home_position": 10,
       "away_position": 18,
       "scores": [
         {
@@ -1006,7 +756,7 @@
       "start": "2026-12-12T14:25Z",
       "home": "Al Ettifaq",
       "away": "Al Hazem",
-      "home_position": 8,
+      "home_position": 9,
       "away_position": 14,
       "scores": [
         {
@@ -1256,7 +1006,7 @@
       "start": "2026-12-12T15:00Z",
       "home": "Sheffield United",
       "away": "Burnley",
-      "home_position": 8,
+      "home_position": 9,
       "away_position": 22,
       "scores": [
         {
@@ -1861,7 +1611,7 @@
       "start": "2026-12-12T16:00Z",
       "home": "Al Nassr",
       "away": "Al Shabab",
-      "home_position": 2,
+      "home_position": 3,
       "away_position": 7,
       "scores": [
         {
@@ -2362,7 +2112,7 @@
       "home": "ABB",
       "away": "Nacional Potosí",
       "home_position": 15,
-      "away_position": 5,
+      "away_position": 7,
       "scores": [
         {
           "date": "2026-08-16",
@@ -2421,7 +2171,7 @@
       "start": "2026-12-12T19:45Z",
       "home": "Zulte-Waregem",
       "away": "Standard Liege",
-      "home_position": 10,
+      "home_position": 11,
       "away_position": 6,
       "scores": [
         {
@@ -2594,7 +2344,7 @@
       "start": "2026-12-12T20:30Z",
       "home": "Gil Vicente",
       "away": "Sporting CP",
-      "home_position": 5,
+      "home_position": 6,
       "away_position": 3,
       "scores": [
         {
@@ -2939,7 +2689,7 @@
       "start": "2026-12-13T12:00Z",
       "home": "Manchester United",
       "away": "Brighton & Hove Albion",
-      "home_position": 4,
+      "home_position": 5,
       "away_position": 7,
       "scores": [
         {
@@ -3153,7 +2903,7 @@
       "home": "Grazer AK",
       "away": "SK Sturm Graz",
       "home_position": 11,
-      "away_position": 5,
+      "away_position": 6,
       "scores": [
         {
           "date": "2026-10-18",
@@ -3593,7 +3343,7 @@
       "home": "Club Brugge",
       "away": "KVC Westerlo",
       "home_position": 2,
-      "away_position": 11,
+      "away_position": 12,
       "scores": [
         {
           "date": "2026-03-14",

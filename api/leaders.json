@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:18:48+00:00",
+  "generated_at": "2026-12-12T06:08:37+00:00",
   "rows": [
     {
       "code": "can-northern-super-league",
@@ -106,9 +106,20 @@
       "points": "30",
       "form": "WWWWW",
       "second": {
+        "team": "Paris FC",
+        "entity_id": 83,
+        "position": 2,
+        "played": 10,
+        "wins": 8,
+        "draws": 1,
+        "losses": 1,
+        "points": "25",
+        "form": "WWWWD"
+      },
+      "third": {
         "team": "Paris Saint-Germain",
         "entity_id": 2440,
-        "position": 2,
+        "position": 3,
         "played": 10,
         "wins": 8,
         "draws": 1,
@@ -116,22 +127,11 @@
         "points": "25",
         "form": "WWWDW"
       },
-      "third": {
-        "team": "Paris FC",
-        "entity_id": 83,
-        "position": 3,
-        "played": 9,
-        "wins": 7,
-        "draws": 1,
-        "losses": 1,
-        "points": "22",
-        "form": "WWWDW"
-      },
-      "lead": "2nd +5 pts · 3rd +8 pts · 1 in hand",
+      "lead": "2nd +5 pts · 3rd +5 pts",
       "gap_second": 5.0,
-      "gap_third": 8.0,
+      "gap_third": 5.0,
       "gender": "women",
-      "search": "première ligue france 2026 ol lyonnes paris saint-germain paris fc fra-premiere-ligue europe"
+      "search": "première ligue france 2026 ol lyonnes paris fc paris saint-germain fra-premiere-ligue europe"
     },
     {
       "code": "mex-liga-mx-femenil",
@@ -148,7 +148,7 @@
       "draws": 1,
       "losses": 1,
       "points": "37",
-      "form": "WWWWW",
+      "form": "DWWWW",
       "second": {
         "team": "Monterrey",
         "entity_id": 536,
@@ -624,42 +624,42 @@
       "region": "Oceania",
       "level": "",
       "season": "2026",
-      "team": "Wellington Phoenix",
-      "entity_id": 492,
+      "team": "Macarthur FC",
+      "entity_id": 482,
       "position": 1,
-      "played": 6,
+      "played": 7,
       "wins": 4,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
-      "points": "13",
-      "form": "WLDWW",
+      "points": "14",
+      "form": "WWWLD",
       "second": {
-        "team": "Western Sydney Wanderers FC",
-        "entity_id": 3276,
+        "team": "Wellington Phoenix",
+        "entity_id": 492,
         "position": 2,
         "played": 6,
-        "wins": 3,
-        "draws": 2,
+        "wins": 4,
+        "draws": 1,
         "losses": 1,
-        "points": "11",
-        "form": "WWLDW"
+        "points": "13",
+        "form": "WLDWW"
       },
       "third": {
-        "team": "Macarthur FC",
-        "entity_id": 482,
+        "team": "Sydney FC",
+        "entity_id": 487,
         "position": 3,
-        "played": 6,
+        "played": 7,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 1,
-        "points": "11",
-        "form": "WWLDD"
+        "points": "12",
+        "form": "WDDWL"
       },
-      "lead": "2nd +2 pts · 3rd +2 pts",
-      "gap_second": 2.0,
+      "lead": "2nd +1 pts · 1 in hand · 3rd +2 pts",
+      "gap_second": 1.0,
       "gap_third": 2.0,
       "gender": "men",
-      "search": "a-league men australia 2026 wellington phoenix western sydney wanderers fc macarthur fc aus-a-league oceania"
+      "search": "a-league men australia 2026 macarthur fc wellington phoenix sydney fc aus-a-league oceania"
     },
     {
       "code": "aut-2-liga",
@@ -671,37 +671,37 @@
       "team": "FC Blau-Weiß Linz",
       "entity_id": 1872,
       "position": 1,
-      "played": 15,
+      "played": 16,
       "wins": 13,
       "draws": 1,
-      "losses": 1,
+      "losses": 2,
       "points": "40",
-      "form": "WWWWW",
+      "form": "LWWWW",
       "second": {
         "team": "First Vienna FC 1894",
         "entity_id": 1873,
         "position": 2,
-        "played": 15,
-        "wins": 11,
+        "played": 16,
+        "wins": 12,
         "draws": 2,
         "losses": 2,
-        "points": "35",
+        "points": "38",
         "form": "WWWWL"
       },
       "third": {
         "team": "Admira Wacker",
         "entity_id": 1880,
         "position": 3,
-        "played": 14,
+        "played": 16,
         "wins": 8,
-        "draws": 1,
+        "draws": 3,
         "losses": 5,
-        "points": "25",
-        "form": "LWWWW"
+        "points": "27",
+        "form": "LWWDW"
       },
-      "lead": "2nd +5 pts · 3rd +15 pts · 1 in hand",
-      "gap_second": 5.0,
-      "gap_third": 15.0,
+      "lead": "2nd +2 pts · 3rd +13 pts",
+      "gap_second": 2.0,
+      "gap_third": 13.0,
       "gender": "men",
       "search": "2. liga austria 2026 fc blau-weiß linz first vienna fc 1894 admira wacker aut-2-liga europe"
     },
@@ -912,16 +912,16 @@
         "team": "Eupen",
         "entity_id": 1762,
         "position": 3,
-        "played": 12,
-        "wins": 7,
+        "played": 13,
+        "wins": 8,
         "draws": 2,
         "losses": 3,
-        "points": "23",
+        "points": "26",
         "form": "LLLL"
       },
-      "lead": "2nd +7 pts · 3rd +10 pts",
+      "lead": "2nd +7 pts · 3rd +7 pts",
       "gap_second": 7.0,
-      "gap_third": 10.0,
+      "gap_third": 7.0,
       "gender": "men",
       "search": "challenger pro league belgium 2026 beerschot dender eh eupen bel-challenger-pro-league europe"
     },
@@ -956,12 +956,12 @@
         "team": "The Strongest",
         "entity_id": 724,
         "position": 3,
-        "played": 29,
+        "played": 30,
         "wins": 16,
         "draws": 7,
-        "losses": 6,
+        "losses": 7,
         "points": "55",
-        "form": "WDLWL"
+        "form": "LWDLW"
       },
       "lead": "2nd 0 pts · 3rd +12 pts",
       "gap_second": 0.0,
@@ -1522,7 +1522,7 @@
         "draws": 1,
         "losses": 5,
         "points": "37",
-        "form": "WWWDW"
+        "form": "DWWWD"
       },
       "third": {
         "team": "Sporting San José",
@@ -1533,7 +1533,7 @@
         "draws": 3,
         "losses": 4,
         "points": "36",
-        "form": "WWLWW"
+        "form": "DWWLW"
       },
       "lead": "2nd 0 pts · 3rd +1 pts",
       "gap_second": 0.0,
@@ -2617,12 +2617,12 @@
         "team": "AS Nancy Lorraine",
         "entity_id": 915,
         "position": 2,
-        "played": 14,
+        "played": 15,
         "wins": 9,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "points": "29",
-        "form": "DWWWW"
+        "points": "30",
+        "form": "DDWWW"
       },
       "third": {
         "team": "Montpellier",
@@ -2635,8 +2635,8 @@
         "points": "25",
         "form": "DLLWW"
       },
-      "lead": "2nd +3 pts · 3rd +7 pts",
-      "gap_second": 3.0,
+      "lead": "2nd +2 pts · 3rd +7 pts",
+      "gap_second": 2.0,
       "gap_third": 7.0,
       "gender": "men",
       "search": "ligue 2 france 2026 saint-étienne as nancy lorraine montpellier fra-ligue-2 europe"
@@ -2749,27 +2749,27 @@
         "team": "1. FC Magdeburg",
         "entity_id": 822,
         "position": 2,
-        "played": 14,
+        "played": 15,
         "wins": 9,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "points": "29",
-        "form": "WWWWD"
+        "points": "30",
+        "form": "DWWWW"
       },
       "third": {
         "team": "Kaiserslautern",
         "entity_id": 901,
         "position": 3,
-        "played": 14,
+        "played": 15,
         "wins": 7,
-        "draws": 4,
+        "draws": 5,
         "losses": 3,
-        "points": "25",
-        "form": "WLDWL"
+        "points": "26",
+        "form": "DWLDW"
       },
-      "lead": "2nd +9 pts · 3rd +13 pts",
-      "gap_second": 9.0,
-      "gap_third": 13.0,
+      "lead": "2nd +8 pts · 3rd +12 pts",
+      "gap_second": 8.0,
+      "gap_third": 12.0,
       "gender": "men",
       "search": "2. bundesliga germany 2026 hertha berlin 1. fc magdeburg kaiserslautern ger-2-bundesliga europe"
     },
@@ -2783,11 +2783,11 @@
       "team": "Viktoria Köln",
       "entity_id": 1846,
       "position": 1,
-      "played": 16,
-      "wins": 12,
+      "played": 17,
+      "wins": 13,
       "draws": 2,
       "losses": 2,
-      "points": "38",
+      "points": "41",
       "form": "WWWWW",
       "second": {
         "team": "MSV Duisburg",
@@ -2811,9 +2811,9 @@
         "points": "36",
         "form": "WWDDL"
       },
-      "lead": "2nd 0 pts · 3rd +2 pts",
-      "gap_second": 0.0,
-      "gap_third": 2.0,
+      "lead": "2nd +3 pts · 1 in hand · 3rd +5 pts · 1 in hand",
+      "gap_second": 3.0,
+      "gap_third": 5.0,
       "gender": "men",
       "search": "3. liga germany 2026 viktoria köln msv duisburg rot-weiss essen ger-3-liga europe"
     },
@@ -3106,7 +3106,7 @@
         "draws": 4,
         "losses": 2,
         "points": "34",
-        "form": "WWWWL"
+        "form": "LWWWW"
       },
       "third": {
         "team": "FC Motagua",
@@ -3117,7 +3117,7 @@
         "draws": 1,
         "losses": 5,
         "points": "31",
-        "form": "LWLWL"
+        "form": "WLWLW"
       },
       "lead": "2nd +4 pts · 3rd +7 pts",
       "gap_second": 4.0,
@@ -3968,25 +3968,25 @@
       "region": "Asia",
       "level": "",
       "season": "2026",
-      "team": "Al-Faisaly",
-      "entity_id": 407,
+      "team": "Al-Hussein",
+      "entity_id": 1652,
       "position": 1,
-      "played": 10,
+      "played": 11,
       "wins": 5,
-      "draws": 3,
+      "draws": 4,
       "losses": 2,
-      "points": "18",
-      "form": "WDDWL",
+      "points": "19",
+      "form": "WWDLD",
       "second": {
-        "team": "Al-Hussein",
-        "entity_id": 1652,
+        "team": "Al-Faisaly",
+        "entity_id": 407,
         "position": 2,
         "played": 10,
         "wins": 5,
         "draws": 3,
         "losses": 2,
         "points": "18",
-        "form": "WWDLW"
+        "form": "WDDWL"
       },
       "third": {
         "team": "Al-Ramtha",
@@ -3999,11 +3999,11 @@
         "points": "18",
         "form": "WLWWD"
       },
-      "lead": "2nd 0 pts · 3rd 0 pts",
-      "gap_second": 0.0,
-      "gap_third": 0.0,
+      "lead": "2nd +1 pts · 1 in hand · 3rd +1 pts · 1 in hand",
+      "gap_second": 1.0,
+      "gap_third": 1.0,
       "gender": "men",
-      "search": "jordanian pro league jordan 2026 al-faisaly al-hussein al-ramtha jor-pro-league asia"
+      "search": "jordanian pro league jordan 2026 al-hussein al-faisaly al-ramtha jor-pro-league asia"
     },
     {
       "code": "kaz-premier-league",
@@ -4592,7 +4592,7 @@
       "draws": 6,
       "losses": 2,
       "points": "33",
-      "form": "DDWLW",
+      "form": "LDDWL",
       "second": {
         "team": "Cruz Azul",
         "entity_id": 528,
@@ -4602,7 +4602,7 @@
         "draws": 2,
         "losses": 5,
         "points": "32",
-        "form": "WLDWL"
+        "form": "WWLDW"
       },
       "third": {
         "team": "América",
@@ -4760,19 +4760,30 @@
       "region": "Africa",
       "level": "",
       "season": "2026",
-      "team": "COD Meknes",
-      "entity_id": 2486,
+      "team": "Wydad AC",
+      "entity_id": 2483,
       "position": 1,
       "played": 8,
       "wins": 5,
       "draws": 2,
       "losses": 1,
       "points": "17",
-      "form": "WWWDW",
+      "form": "WLWWW",
       "second": {
+        "team": "COD Meknes",
+        "entity_id": 2486,
+        "position": 2,
+        "played": 8,
+        "wins": 5,
+        "draws": 2,
+        "losses": 1,
+        "points": "17",
+        "form": "WWWDW"
+      },
+      "third": {
         "team": "KAC Marrakech",
         "entity_id": 2487,
-        "position": 2,
+        "position": 3,
         "played": 8,
         "wins": 5,
         "draws": 1,
@@ -4780,22 +4791,11 @@
         "points": "16",
         "form": "WWWWW"
       },
-      "third": {
-        "team": "Wydad AC",
-        "entity_id": 2483,
-        "position": 3,
-        "played": 7,
-        "wins": 4,
-        "draws": 2,
-        "losses": 1,
-        "points": "14",
-        "form": "WLWWW"
-      },
-      "lead": "2nd +1 pts · 3rd +3 pts · 1 in hand",
-      "gap_second": 1.0,
-      "gap_third": 3.0,
+      "lead": "2nd 0 pts · 3rd +1 pts",
+      "gap_second": 0.0,
+      "gap_third": 1.0,
       "gender": "men",
-      "search": "botola pro morocco 2026 cod meknes kac marrakech wydad ac mar-botola africa"
+      "search": "botola pro morocco 2026 wydad ac cod meknes kac marrakech mar-botola africa"
     },
     {
       "code": "moz-mocambola",
@@ -4895,39 +4895,39 @@
       "team": "Heracles Almelo",
       "entity_id": 941,
       "position": 1,
-      "played": 18,
-      "wins": 14,
+      "played": 19,
+      "wins": 15,
       "draws": 3,
       "losses": 1,
-      "points": "45",
-      "form": "WDWWW",
+      "points": "48",
+      "form": "WWDWW",
       "second": {
         "team": "NAC Breda",
         "entity_id": 948,
         "position": 2,
-        "played": 18,
-        "wins": 10,
+        "played": 19,
+        "wins": 11,
         "draws": 4,
         "losses": 4,
-        "points": "34",
-        "form": "LWWWD"
+        "points": "37",
+        "form": "WLWWW"
       },
       "third": {
-        "team": "VVV-Venlo",
-        "entity_id": 944,
+        "team": "Almere City",
+        "entity_id": 942,
         "position": 3,
-        "played": 18,
-        "wins": 10,
-        "draws": 2,
-        "losses": 6,
-        "points": "32",
-        "form": "LWLLD"
+        "played": 19,
+        "wins": 11,
+        "draws": 1,
+        "losses": 7,
+        "points": "34",
+        "form": "WLLLW"
       },
-      "lead": "2nd +11 pts · 3rd +13 pts",
+      "lead": "2nd +11 pts · 3rd +14 pts",
       "gap_second": 11.0,
-      "gap_third": 13.0,
+      "gap_third": 14.0,
       "gender": "men",
-      "search": "eerste divisie netherlands 2026 heracles almelo nac breda vvv-venlo ned-eerste-divisie europe"
+      "search": "eerste divisie netherlands 2026 heracles almelo nac breda almere city ned-eerste-divisie europe"
     },
     {
       "code": "ned-eredivisie",
@@ -5122,9 +5122,20 @@
       "points": "38",
       "form": "WWWLW",
       "second": {
+        "team": "Shkëndija",
+        "entity_id": 2150,
+        "position": 2,
+        "played": 18,
+        "wins": 10,
+        "draws": 5,
+        "losses": 3,
+        "points": "35",
+        "form": "WDLWW"
+      },
+      "third": {
         "team": "Vardar",
         "entity_id": 2154,
-        "position": 2,
+        "position": 3,
         "played": 17,
         "wins": 10,
         "draws": 3,
@@ -5132,22 +5143,11 @@
         "points": "33",
         "form": "WLLWW"
       },
-      "third": {
-        "team": "Shkëndija",
-        "entity_id": 2150,
-        "position": 3,
-        "played": 17,
-        "wins": 9,
-        "draws": 5,
-        "losses": 3,
-        "points": "32",
-        "form": "WDLWL"
-      },
-      "lead": "2nd +5 pts · 3rd +6 pts",
-      "gap_second": 5.0,
-      "gap_third": 6.0,
+      "lead": "2nd +3 pts · 3rd +5 pts",
+      "gap_second": 3.0,
+      "gap_third": 5.0,
       "gender": "men",
-      "search": "macedonian first football league north macedonia 2026 struga vardar shkëndija mkd-first-league europe"
+      "search": "macedonian first football league north macedonia 2026 struga shkëndija vardar mkd-first-league europe"
     },
     {
       "code": "mkd-second-league",
@@ -5576,16 +5576,16 @@
         "team": "Legia Warsaw",
         "entity_id": 251,
         "position": 3,
-        "played": 17,
+        "played": 18,
         "wins": 8,
-        "draws": 7,
+        "draws": 8,
         "losses": 2,
-        "points": "31",
-        "form": "WWLLW"
+        "points": "32",
+        "form": "WDWLL"
       },
-      "lead": "2nd +1 pts · 1 in hand · 3rd +6 pts",
+      "lead": "2nd +1 pts · 1 in hand · 3rd +5 pts",
       "gap_second": 1.0,
-      "gap_third": 6.0,
+      "gap_third": 5.0,
       "gender": "men",
       "search": "ekstraklasa poland 2026 górnik zabrze lech poznań legia warsaw pol-ekstraklasa europe"
     },
@@ -5625,7 +5625,7 @@
         "draws": 6,
         "losses": 4,
         "points": "27",
-        "form": "DWDWW"
+        "form": "DWDDW"
       },
       "lead": "2nd 0 pts · 3rd +3 pts",
       "gap_second": 0.0,
@@ -5995,16 +5995,27 @@
       "team": "Al Hilal",
       "entity_id": 1482,
       "position": 1,
-      "played": 13,
+      "played": 14,
       "wins": 12,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
-      "points": "36",
-      "form": "WWWWW",
+      "points": "37",
+      "form": "DWWWW",
       "second": {
+        "team": "Al Qadsiah",
+        "entity_id": 1485,
+        "position": 2,
+        "played": 15,
+        "wins": 11,
+        "draws": 1,
+        "losses": 3,
+        "points": "34",
+        "form": "WLWWL"
+      },
+      "third": {
         "team": "Al Nassr",
         "entity_id": 1484,
-        "position": 2,
+        "position": 3,
         "played": 14,
         "wins": 11,
         "draws": 1,
@@ -6012,22 +6023,11 @@
         "points": "34",
         "form": "WWLWW"
       },
-      "third": {
-        "team": "Al Qadsiah",
-        "entity_id": 1485,
-        "position": 3,
-        "played": 14,
-        "wins": 10,
-        "draws": 1,
-        "losses": 3,
-        "points": "31",
-        "form": "LWWLW"
-      },
-      "lead": "2nd +2 pts · 3rd +5 pts",
-      "gap_second": 2.0,
-      "gap_third": 5.0,
+      "lead": "2nd +3 pts · 3rd +3 pts",
+      "gap_second": 3.0,
+      "gap_third": 3.0,
       "gender": "men",
-      "search": "saudi pro league saudi arabia 2026 al hilal al nassr al qadsiah sau-pro-league asia"
+      "search": "saudi pro league saudi arabia 2026 al hilal al qadsiah al nassr sau-pro-league asia"
     },
     {
       "code": "sco-championship",
@@ -6039,12 +6039,12 @@
       "team": "Partick Thistle",
       "entity_id": 955,
       "position": 1,
-      "played": 17,
-      "wins": 10,
+      "played": 18,
+      "wins": 11,
       "draws": 5,
       "losses": 2,
-      "points": "35",
-      "form": "DWWWL",
+      "points": "38",
+      "form": "WDWWW",
       "second": {
         "team": "Livingston",
         "entity_id": 956,
@@ -6067,9 +6067,9 @@
         "points": "29",
         "form": "DWDWW"
       },
-      "lead": "2nd +5 pts · 3rd +6 pts · 1 in hand",
-      "gap_second": 5.0,
-      "gap_third": 6.0,
+      "lead": "2nd +8 pts · 1 in hand · 3rd +9 pts · 2 in hand",
+      "gap_second": 8.0,
+      "gap_third": 9.0,
       "gender": "men",
       "search": "scottish championship scotland 2026 partick thistle livingston dunfermline athletic sco-championship europe"
     },
@@ -6709,12 +6709,12 @@
         "team": "Almería",
         "entity_id": 875,
         "position": 2,
-        "played": 17,
+        "played": 18,
         "wins": 12,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "points": "38",
-        "form": "LWWWW"
+        "points": "39",
+        "form": "DLWWW"
       },
       "third": {
         "team": "Granada",
@@ -6727,8 +6727,8 @@
         "points": "31",
         "form": "LDWDW"
       },
-      "lead": "2nd +2 pts · 3rd +9 pts",
-      "gap_second": 2.0,
+      "lead": "2nd +1 pts · 3rd +9 pts",
+      "gap_second": 1.0,
       "gap_third": 9.0,
       "gender": "men",
       "search": "la liga 2 spain 2026 castellón almería granada esp-la-liga-2 europe"
@@ -7245,21 +7245,21 @@
         "form": "WWWWW"
       },
       "third": {
-        "team": "Besiktas",
-        "entity_id": 165,
+        "team": "Amed SFK",
+        "entity_id": 166,
         "position": 3,
-        "played": 14,
+        "played": 15,
         "wins": 9,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "points": "29",
-        "form": "WDWWD"
+        "points": "30",
+        "form": "WDWLL"
       },
-      "lead": "2nd +1 pts · 3rd +6 pts",
+      "lead": "2nd +1 pts · 3rd +5 pts",
       "gap_second": 1.0,
-      "gap_third": 6.0,
+      "gap_third": 5.0,
       "gender": "men",
-      "search": "süper lig turkey 2026 galatasaray trabzonspor besiktas tur-super-lig europe"
+      "search": "süper lig turkey 2026 galatasaray trabzonspor amed sfk tur-super-lig europe"
     },
     {
       "code": "ukr-persha",
@@ -7799,16 +7799,27 @@
       "team": "Thep Xanh Nam Dinh",
       "entity_id": 1680,
       "position": 1,
-      "played": 10,
-      "wins": 6,
+      "played": 11,
+      "wins": 7,
       "draws": 3,
       "losses": 1,
-      "points": "21",
-      "form": "DWWWW",
+      "points": "24",
+      "form": "WDWWW",
       "second": {
+        "team": "Hanoi FC",
+        "entity_id": 1688,
+        "position": 2,
+        "played": 11,
+        "wins": 7,
+        "draws": 0,
+        "losses": 4,
+        "points": "21",
+        "form": "WWWLL"
+      },
+      "third": {
         "team": "Cong An Hanoi",
         "entity_id": 1678,
-        "position": 2,
+        "position": 3,
         "played": 9,
         "wins": 5,
         "draws": 3,
@@ -7816,22 +7827,11 @@
         "points": "18",
         "form": "DWDWL"
       },
-      "third": {
-        "team": "Song Lam Nghe An",
-        "entity_id": 1677,
-        "position": 3,
-        "played": 10,
-        "wins": 4,
-        "draws": 6,
-        "losses": 0,
-        "points": "18",
-        "form": "DDWDD"
-      },
-      "lead": "2nd +3 pts · 1 in hand · 3rd +3 pts",
+      "lead": "2nd +3 pts · 3rd +6 pts · 2 in hand",
       "gap_second": 3.0,
-      "gap_third": 3.0,
+      "gap_third": 6.0,
       "gender": "men",
-      "search": "v.league 1 vietnam 2026 thep xanh nam dinh cong an hanoi song lam nghe an vnm-vleague asia"
+      "search": "v.league 1 vietnam 2026 thep xanh nam dinh hanoi fc cong an hanoi vnm-vleague asia"
     },
     {
       "code": "vnm-vleague-2",
@@ -7973,7 +7973,7 @@
   "missing": [],
   "matchups": {
     "week": "2026-12-07",
-    "count": 24,
+    "count": 23,
     "rows": [
       {
         "key": "esp-la-liga|Málaga|Barcelona|2026-12-12T17:30Z",
@@ -8174,39 +8174,6 @@
         "best": false
       },
       {
-        "key": "fra-premiere-ligue|Toulouse|Paris Saint-Germain|2026-12-12T17:00Z",
-        "week": "2026-12-07",
-        "code": "fra-premiere-ligue",
-        "competition": "Première Ligue",
-        "country": "France",
-        "gender": "women",
-        "start": "2026-12-12T17:00Z",
-        "leader": "Paris Saint-Germain",
-        "leader_entity_id": 2440,
-        "leader_place": 2,
-        "leader_strength": 84.8,
-        "opponent": "Toulouse",
-        "opponent_entity_id": 2441,
-        "opponent_position": 10,
-        "opponent_team_count": 12,
-        "opponent_tier": "Unranked",
-        "opponent_strength": 25.3,
-        "leader_is_home": false,
-        "strength_gap": 59.5,
-        "reason": "Toulouse is Unranked (25.3 < 50) and #10 of 12 — bottom half",
-        "h2h": {
-          "n": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "held": 0,
-          "last": null,
-          "last_date": null,
-          "last_score": null
-        },
-        "best": false
-      },
-      {
         "key": "aut-bundesliga|RB Salzburg|Wolfsberger|2026-12-13T13:30Z",
         "week": "2026-12-07",
         "code": "aut-bundesliga",
@@ -8372,6 +8339,39 @@
         "best": false
       },
       {
+        "key": "bel-pro-league|Club Brugge|KVC Westerlo|2026-12-13T15:00Z",
+        "week": "2026-12-07",
+        "code": "bel-pro-league",
+        "competition": "Belgian Pro League",
+        "country": "Belgium",
+        "gender": "men",
+        "start": "2026-12-13T15:00Z",
+        "leader": "Club Brugge",
+        "leader_entity_id": 135,
+        "leader_place": 2,
+        "leader_strength": 79.5,
+        "opponent": "KVC Westerlo",
+        "opponent_entity_id": 145,
+        "opponent_position": 12,
+        "opponent_team_count": 18,
+        "opponent_tier": "Unranked",
+        "opponent_strength": 29.5,
+        "leader_is_home": true,
+        "strength_gap": 50.0,
+        "reason": "KVC Westerlo is Unranked (29.5 < 50) and #12 of 18 — bottom half",
+        "h2h": {
+          "n": 5,
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "held": 5,
+          "last": "W",
+          "last_date": "2026-03-14",
+          "last_score": "2-1"
+        },
+        "best": false
+      },
+      {
         "key": "esp-liga-f|Alavés|Real Madrid|2026-12-12T19:30Z",
         "week": "2026-12-07",
         "code": "esp-liga-f",
@@ -8388,10 +8388,10 @@
         "opponent_position": 14,
         "opponent_team_count": 16,
         "opponent_tier": "Unranked",
-        "opponent_strength": 30.0,
+        "opponent_strength": 29.9,
         "leader_is_home": false,
-        "strength_gap": 49.8,
-        "reason": "Alavés is Unranked (30.0 < 50) and #14 of 16 — bottom half",
+        "strength_gap": 49.9,
+        "reason": "Alavés is Unranked (29.9 < 50) and #14 of 16 — bottom half",
         "h2h": {
           "n": 0,
           "wins": 0,
@@ -8421,10 +8421,10 @@
         "opponent_position": 24,
         "opponent_team_count": 24,
         "opponent_tier": "Unranked",
-        "opponent_strength": 24.5,
+        "opponent_strength": 24.4,
         "leader_is_home": false,
-        "strength_gap": 49.1,
-        "reason": "Preston North End is Unranked (24.5 < 50) and #24 of 24 — bottom half",
+        "strength_gap": 49.3,
+        "reason": "Preston North End is Unranked (24.4 < 50) and #24 of 24 — bottom half",
         "h2h": {
           "n": 5,
           "wins": 1,
@@ -8434,39 +8434,6 @@
           "last": "W",
           "last_date": "2026-01-24",
           "last_score": "4-0"
-        },
-        "best": false
-      },
-      {
-        "key": "bel-pro-league|Club Brugge|KVC Westerlo|2026-12-13T15:00Z",
-        "week": "2026-12-07",
-        "code": "bel-pro-league",
-        "competition": "Belgian Pro League",
-        "country": "Belgium",
-        "gender": "men",
-        "start": "2026-12-13T15:00Z",
-        "leader": "Club Brugge",
-        "leader_entity_id": 135,
-        "leader_place": 2,
-        "leader_strength": 79.5,
-        "opponent": "KVC Westerlo",
-        "opponent_entity_id": 145,
-        "opponent_position": 11,
-        "opponent_team_count": 18,
-        "opponent_tier": "Unranked",
-        "opponent_strength": 30.7,
-        "leader_is_home": true,
-        "strength_gap": 48.8,
-        "reason": "KVC Westerlo is Unranked (30.7 < 50) and #11 of 18 — bottom half",
-        "h2h": {
-          "n": 5,
-          "wins": 4,
-          "draws": 1,
-          "losses": 0,
-          "held": 5,
-          "last": "W",
-          "last_date": "2026-03-14",
-          "last_score": "2-1"
         },
         "best": false
       },
@@ -8484,13 +8451,13 @@
         "leader_strength": 71.7,
         "opponent": "Crystal Palace",
         "opponent_entity_id": 2254,
-        "opponent_position": 12,
+        "opponent_position": 13,
         "opponent_team_count": 14,
         "opponent_tier": "Unranked",
-        "opponent_strength": 23.9,
+        "opponent_strength": 22.4,
         "leader_is_home": false,
-        "strength_gap": 47.8,
-        "reason": "Crystal Palace is Unranked (23.9 < 50) and #12 of 14 — bottom half",
+        "strength_gap": 49.3,
+        "reason": "Crystal Palace is Unranked (22.4 < 50) and #13 of 14 — bottom half",
         "h2h": {
           "n": 0,
           "wins": 0,
