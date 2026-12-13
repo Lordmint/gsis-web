@@ -1,7 +1,7 @@
 {
-  "week": "2026-12-07",
-  "week_end": "2026-12-13",
-  "generated_at": "2026-12-13T08:09:21.416431+00:00",
+  "week": "2026-12-14",
+  "week_end": "2026-12-20",
+  "generated_at": "2026-12-13T19:29:17.042323+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-13T08:08:36.797533+00:00",
+        "updated_at": "2026-12-13T19:28:15.515857+00:00",
         "matches": 9034,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,33 +36,701 @@
     "to": "2026-12-09"
   },
   "stats": {
-    "fixtures_total": 90,
-    "fixtures_with_h2h": 73,
+    "fixtures_total": 269,
+    "fixtures_with_h2h": 199,
     "unresolved": 0,
-    "qualifying": 33,
-    "women": 7,
-    "both_sides": 5,
-    "thin": 17,
-    "reliable": 16,
-    "with_archive": 0,
-    "archive_meetings": 0,
-    "countries": 14,
-    "competitions": 18
+    "qualifying": 105,
+    "women": 16,
+    "both_sides": 9,
+    "thin": 64,
+    "reliable": 41,
+    "with_archive": 1,
+    "archive_meetings": 1,
+    "countries": 19,
+    "competitions": 31
   },
   "rows": [
     {
-      "code": "esp-liga-f",
-      "league": "Liga F",
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-14T17:30Z",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "home_position": 10,
+      "away_position": 11,
+      "scores": [
+        {
+          "date": "2026-05-02",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2025-12-21",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-05-17",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-10-05",
+          "a": 5,
+          "b": 1,
+          "score": "5:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-02-11",
+          "a": 4,
+          "b": 1,
+          "score": "4:1",
+          "result": "W"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Atalanta",
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-05-02",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-02 · 0–0",
+      "last_age_days": 226,
+      "newest": "2026-05-02",
+      "oldest": "2024-02-11",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-14T19:00Z",
+      "home": "FC Volendam",
+      "away": "FC Eindhoven",
+      "home_position": 12,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2025-01-10",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-10-25",
+          "a": 4,
+          "b": 1,
+          "score": "4:1",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "FC Volendam",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2025-01-10 · 3–1",
+      "last_age_days": 703,
+      "newest": "2025-01-10",
+      "oldest": "2024-10-25",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-14T19:45Z",
+      "home": "Juventus",
+      "away": "Monza",
+      "home_position": 7,
+      "away_position": 14,
+      "scores": [
+        {
+          "date": "2025-04-27",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-12-22",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-05-25",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Juventus",
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2025-04-27 · 2–0",
+      "last_age_days": 596,
+      "newest": "2025-04-27",
+      "oldest": "2024-05-25",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "esp-la-liga",
+      "league": "La Liga",
       "country": "Spain",
+      "women": false,
+      "start": "2026-12-14T20:00Z",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "home_position": 14,
+      "away_position": 16,
+      "scores": [
+        {
+          "date": "2026-02-14",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-11-30",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-04-12",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-11-30",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Espanyol",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-14",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-14 · 2–2",
+      "last_age_days": 303,
+      "newest": "2026-02-14",
+      "oldest": "2024-11-30",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "mex-liga-mx-femenil",
+      "league": "Liga MX Femenil",
+      "country": "Mexico",
       "women": true,
-      "start": "2026-12-13T11:00Z",
-      "home": "Granada",
-      "away": "Athletic Club",
-      "home_position": 15,
+      "start": "2026-12-15T01:00Z",
+      "home": "América",
+      "away": "Pumas UNAM",
+      "home_position": 1,
+      "away_position": 9,
+      "scores": [
+        {
+          "date": "2026-12-12",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2026-09-05",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "América",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-12-12",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-12-12 · 2–2",
+      "last_age_days": 3,
+      "newest": "2026-12-12",
+      "oldest": "2026-09-05",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ind-i-league",
+      "league": "I-League",
+      "country": "India",
+      "women": false,
+      "start": "2026-12-15T10:30Z",
+      "home": "Chanmari FC",
+      "away": "Gokulam Kerala FC",
+      "home_position": 4,
       "away_position": 5,
       "scores": [
         {
-          "date": "2026-04-25",
+          "date": "2026-02-27",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Chanmari FC",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-27",
+            "score": "0–0",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Gokulam Kerala FC",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-27",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-27 · 0–0",
+      "last_age_days": 291,
+      "newest": "2026-02-27",
+      "oldest": "2026-02-27",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "women": false,
+      "start": "2026-12-15T14:50Z",
+      "home": "Al Hazem",
+      "away": "Al Qadsiah",
+      "home_position": 14,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-05-14",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2026-01-18",
+          "a": 1,
+          "b": 5,
+          "score": "1:5",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Al Qadsiah",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-05-14 · 0–2",
+      "last_age_days": 215,
+      "newest": "2026-05-14",
+      "oldest": "2026-01-18",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "women": false,
+      "start": "2026-12-15T17:30Z",
+      "home": "Al Ahli",
+      "away": "Al Ettifaq",
+      "home_position": 4,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2026-01-28",
+          "a": 4,
+          "b": 0,
+          "score": "4:0",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Al Ahli",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-01-28 · 4–0",
+      "last_age_days": 321,
+      "newest": "2026-01-28",
+      "oldest": "2026-01-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "rsa-premiership",
+      "league": "Premier Soccer League",
+      "country": "South Africa",
+      "women": false,
+      "start": "2026-12-15T17:30Z",
+      "home": "Durban City",
+      "away": "Marumo Gallants",
+      "home_position": 11,
+      "away_position": 14,
+      "scores": [
+        {
+          "date": "2026-03-01",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-05",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Durban City",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-03-01 · 1–0",
+      "last_age_days": 289,
+      "newest": "2026-03-01",
+      "oldest": "2025-11-05",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "rsa-premiership",
+      "league": "Premier Soccer League",
+      "country": "South Africa",
+      "women": false,
+      "start": "2026-12-15T17:30Z",
+      "home": "Kaizer Chiefs",
+      "away": "TS Galaxy FC",
+      "home_position": 5,
+      "away_position": 13,
+      "scores": [
+        {
+          "date": "2026-04-12",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-12-07",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2025-04-05",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-16",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-05-07",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Kaizer Chiefs",
+          "wins": 1,
+          "draws": 4,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-12-07",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-12 · 2–0",
+      "last_age_days": 247,
+      "newest": "2026-04-12",
+      "oldest": "2024-05-07",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-league-two",
+      "league": "English League Two",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-15T19:45Z",
+      "home": "Colchester United",
+      "away": "Port Vale",
+      "home_position": 22,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2025-03-11",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-10-01",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-10-01",
+      "archive_to": "2025-03-11",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Colchester United",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-10-01",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-03-11 · 2–1",
+      "last_age_days": 644,
+      "newest": "2025-03-11",
+      "oldest": "2024-10-01",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ind-isl",
+      "league": "Indian Super League",
+      "country": "India",
+      "women": false,
+      "start": "2026-12-16T11:30Z",
+      "home": "Chennaiyin FC",
+      "away": "Inter Kashi",
+      "home_position": 4,
+      "away_position": 13,
+      "scores": [
+        {
+          "date": "2026-04-07",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Inter Kashi",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-04-07 · 1–2",
+      "last_age_days": 253,
+      "newest": "2026-04-07",
+      "oldest": "2026-04-07",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ind-isl",
+      "league": "Indian Super League",
+      "country": "India",
+      "women": false,
+      "start": "2026-12-16T14:00Z",
+      "home": "Odisha FC",
+      "away": "Sporting Club Delhi",
+      "home_position": 11,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-05-08",
           "a": 2,
           "b": 1,
           "score": "2:1",
@@ -78,96 +746,43 @@
       "qualifying": [
         {
           "side": "home",
-          "team": "Granada",
+          "team": "Odisha FC",
           "wins": 1,
           "draws": 0,
           "losses": 0,
           "last_nonwin": null
         }
       ],
-      "last": "2026-04-25 · 2–1",
-      "last_age_days": 232,
-      "newest": "2026-04-25",
-      "oldest": "2026-04-25",
+      "last": "2026-05-08 · 2–1",
+      "last_age_days": 222,
+      "newest": "2026-05-08",
+      "oldest": "2026-05-08",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T11:00Z",
-      "home": "Real Sociedad",
-      "away": "Atlético Madrid",
-      "home_position": 9,
-      "away_position": 3,
-      "scores": [
-        {
-          "date": "2026-05-31",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
-          "result": "W"
-        },
-        {
-          "date": "2026-01-10",
-          "a": 5,
-          "b": 5,
-          "score": "5:5",
-          "result": "D"
-        }
-      ],
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Real Sociedad",
-          "wins": 1,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-01-10",
-            "score": "5–5",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-05-31 · 2–0",
-      "last_age_days": 196,
-      "newest": "2026-05-31",
-      "oldest": "2026-01-10",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "ned-eredivisie",
-      "league": "Eredivisie",
-      "country": "Netherlands",
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
       "women": false,
-      "start": "2026-12-13T11:15Z",
-      "home": "PSV Eindhoven",
-      "away": "Telstar",
-      "home_position": 1,
-      "away_position": 16,
+      "start": "2026-12-16T14:30Z",
+      "home": "Al Fateh",
+      "away": "Al Kholood",
+      "home_position": 17,
+      "away_position": 9,
       "scores": [
         {
-          "date": "2026-03-22",
-          "a": 1,
-          "b": 3,
-          "score": "1:3",
-          "result": "W"
+          "date": "2026-05-21",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
         },
         {
-          "date": "2025-08-30",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
+          "date": "2026-01-20",
+          "a": 2,
+          "b": 5,
+          "score": "2:5",
           "result": "W"
         }
       ],
@@ -180,64 +795,68 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Telstar",
-          "wins": 2,
-          "draws": 0,
+          "team": "Al Kholood",
+          "wins": 1,
+          "draws": 1,
           "losses": 0,
-          "last_nonwin": null
+          "last_nonwin": {
+            "date": "2026-05-21",
+            "score": "0–0",
+            "result": "D"
+          }
         }
       ],
-      "last": "2026-03-22 · 1–3",
-      "last_age_days": 266,
-      "newest": "2026-03-22",
-      "oldest": "2025-08-30",
+      "last": "2026-05-21 · 0–0",
+      "last_age_days": 209,
+      "newest": "2026-05-21",
+      "oldest": "2026-01-20",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "ita-serie-a",
-      "league": "Serie A",
-      "country": "Italy",
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
       "women": false,
-      "start": "2026-12-13T11:30Z",
-      "home": "Lazio",
-      "away": "AS Roma",
-      "home_position": 1,
-      "away_position": 2,
+      "start": "2026-12-16T17:00Z",
+      "home": "Atromitos",
+      "away": "AEK Athens",
+      "home_position": 13,
+      "away_position": 3,
       "scores": [
         {
-          "date": "2026-05-17",
-          "a": 0,
+          "date": "2026-03-15",
+          "a": 2,
           "b": 2,
-          "score": "0:2",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-21",
-          "a": 0,
-          "b": 1,
-          "score": "0:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-13",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
+          "score": "2:2",
           "result": "D"
         },
         {
-          "date": "2025-01-05",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
+          "date": "2025-12-07",
+          "a": 1,
+          "b": 4,
+          "score": "1:4",
           "result": "W"
         },
         {
-          "date": "2024-04-06",
+          "date": "2025-02-15",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-11-03",
           "a": 0,
           "b": 1,
           "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-01-21",
+          "a": 0,
+          "b": 5,
+          "score": "0:5",
           "result": "W"
         }
       ],
@@ -250,41 +869,83 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "AS Roma",
+          "team": "AEK Athens",
           "wins": 4,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2025-04-13",
-            "score": "1–1",
+            "date": "2026-03-15",
+            "score": "2–2",
             "result": "D"
           }
         }
       ],
-      "last": "2026-05-17 · 0–2",
-      "last_age_days": 210,
-      "newest": "2026-05-17",
-      "oldest": "2024-04-06",
+      "last": "2026-03-15 · 2–2",
+      "last_age_days": 276,
+      "newest": "2026-03-15",
+      "oldest": "2024-01-21",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "eng-wsl",
-      "league": "Women's Super League",
-      "country": "England",
-      "women": true,
-      "start": "2026-12-13T12:00Z",
-      "home": "Manchester United",
-      "away": "Brighton & Hove Albion",
-      "home_position": 5,
-      "away_position": 7,
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "women": false,
+      "start": "2026-12-16T17:30Z",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
+      "home_position": 12,
+      "away_position": 2,
       "scores": [
         {
-          "date": "2026-05-02",
+          "date": "2026-02-28",
           "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Al Nassr",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-02-28 · 1–3",
+      "last_age_days": 291,
+      "newest": "2026-02-28",
+      "oldest": "2026-02-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "women": false,
+      "start": "2026-12-17T14:45Z",
+      "home": "Al Riyadh",
+      "away": "Al Ittihad",
+      "home_position": 15,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-03-13",
+          "a": 3,
           "b": 1,
-          "score": "1:1",
-          "result": "D"
+          "score": "3:1",
+          "result": "W"
         }
       ],
       "n": 1,
@@ -296,87 +957,236 @@
       "qualifying": [
         {
           "side": "home",
-          "team": "Manchester United",
-          "wins": 0,
-          "draws": 1,
+          "team": "Al Riyadh",
+          "wins": 1,
+          "draws": 0,
           "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-02",
-            "score": "1–1",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Brighton & Hove Albion",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-02",
-            "score": "1–1",
-            "result": "D"
-          }
+          "last_nonwin": null
         }
       ],
-      "last": "2026-05-02 · 1–1",
-      "last_age_days": 225,
-      "newest": "2026-05-02",
-      "oldest": "2026-05-02",
+      "last": "2026-03-13 · 3–1",
+      "last_age_days": 279,
+      "newest": "2026-03-13",
+      "oldest": "2026-03-13",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "esp-la-liga",
-      "league": "La Liga",
-      "country": "Spain",
+      "code": "tur-super-lig",
+      "league": "Süper Lig",
+      "country": "Turkey",
       "women": false,
-      "start": "2026-12-13T13:00Z",
-      "home": "Atlético Madrid",
-      "away": "Valencia",
-      "home_position": 3,
-      "away_position": 15,
+      "start": "2026-12-18T17:00Z",
+      "home": "Kasimpasa",
+      "away": "Fenerbahce",
+      "home_position": 5,
+      "away_position": 6,
       "scores": [
         {
-          "date": "2026-09-01",
+          "date": "2026-02-23",
           "a": 1,
           "b": 1,
           "score": "1:1",
           "result": "D"
         },
         {
-          "date": "2026-05-02",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-12-13",
-          "a": 2,
+          "date": "2025-09-21",
+          "a": 1,
           "b": 1,
-          "score": "2:1",
-          "result": "W"
+          "score": "1:1",
+          "result": "D"
         },
         {
-          "date": "2025-02-22",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
+          "date": "2025-02-16",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
           "result": "W"
         },
         {
           "date": "2024-09-15",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
           "result": "W"
         },
         {
-          "date": "2024-01-28",
+          "date": "2024-02-24",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Fenerbahce",
+          "wins": 3,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-23",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-23 · 1–1",
+      "last_age_days": 298,
+      "newest": "2026-02-23",
+      "oldest": "2024-02-24",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-18T17:30Z",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "home_position": 6,
+      "away_position": 1,
+      "scores": [
+        {
+          "date": "2024-03-16",
           "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Lazio",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2024-03-16 · 2–3",
+      "last_age_days": 1007,
+      "newest": "2024-03-16",
+      "oldest": "2024-03-16",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-18T19:00Z",
+      "home": "De Graafschap",
+      "away": "Heracles Almelo",
+      "home_position": 9,
+      "away_position": 1,
+      "scores": [
+        {
+          "date": "2026-09-04",
+          "a": 0,
+          "b": 5,
+          "score": "0:5",
+          "result": "W"
+        },
+        {
+          "date": "2026-08-12",
+          "a": 0,
+          "b": 5,
+          "score": "0:5",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Heracles Almelo",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-04 · 0–5",
+      "last_age_days": 105,
+      "newest": "2026-09-04",
+      "oldest": "2026-08-12",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-18T19:00Z",
+      "home": "FC Dordrecht",
+      "away": "FC Den Bosch",
+      "home_position": 19,
+      "away_position": 15,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2026-01-23",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-12",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
+          "result": "D"
+        },
+        {
+          "date": "2025-04-12",
+          "a": 4,
           "b": 0,
-          "score": "2:0",
+          "score": "4:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-12-01",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-03-29",
+          "a": 3,
+          "b": 0,
+          "score": "3:0",
           "result": "W"
         }
       ],
@@ -389,210 +1199,73 @@
       "qualifying": [
         {
           "side": "home",
-          "team": "Atlético Madrid",
-          "wins": 5,
-          "draws": 1,
+          "team": "FC Dordrecht",
+          "wins": 4,
+          "draws": 2,
           "losses": 0,
           "last_nonwin": {
-            "date": "2026-09-01",
+            "date": "2026-10-03",
             "score": "1–1",
             "result": "D"
           }
         }
       ],
-      "last": "2026-09-01 · 1–1",
-      "last_age_days": 103,
-      "newest": "2026-09-01",
-      "oldest": "2024-01-28",
+      "last": "2026-10-03 · 1–1",
+      "last_age_days": 76,
+      "newest": "2026-10-03",
+      "oldest": "2024-03-29",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "tur-super-lig",
-      "league": "Süper Lig",
-      "country": "Turkey",
-      "women": false,
-      "start": "2026-12-13T13:00Z",
-      "home": "Caykur Rizespor",
-      "away": "Istanbul Basaksehir",
-      "home_position": 9,
-      "away_position": 7,
-      "scores": [
-        {
-          "date": "2026-01-31",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2025-10-22",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        },
-        {
-          "date": "2025-01-18",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-08-12",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2024-04-21",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
-          "result": "W"
-        }
-      ],
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Istanbul Basaksehir",
-          "wins": 2,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-01-31",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-01-31 · 2–2",
-      "last_age_days": 316,
-      "newest": "2026-01-31",
-      "oldest": "2024-04-21",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "aut-bundesliga",
-      "league": "Austrian Bundesliga",
-      "country": "Austria",
-      "women": false,
-      "start": "2026-12-13T13:30Z",
-      "home": "Grazer AK",
-      "away": "SK Sturm Graz",
-      "home_position": 11,
-      "away_position": 6,
-      "scores": [
-        {
-          "date": "2026-10-18",
-          "a": 1,
-          "b": 6,
-          "score": "1:6",
-          "result": "W"
-        },
-        {
-          "date": "2025-12-07",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        },
-        {
-          "date": "2025-08-30",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
-          "result": "W"
-        },
-        {
-          "date": "2025-03-09",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-10-19",
-          "a": 2,
-          "b": 5,
-          "score": "2:5",
-          "result": "W"
-        }
-      ],
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "SK Sturm Graz",
-          "wins": 5,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-10-18 · 1–6",
-      "last_age_days": 56,
-      "newest": "2026-10-18",
-      "oldest": "2024-10-19",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "ned-eredivisie",
-      "league": "Eredivisie",
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
       "country": "Netherlands",
       "women": false,
-      "start": "2026-12-13T13:30Z",
-      "home": "FC Groningen",
-      "away": "Feyenoord Rotterdam",
-      "home_position": 12,
-      "away_position": 6,
+      "start": "2026-12-18T19:00Z",
+      "home": "MVV Maastricht",
+      "away": "TOP Oss",
+      "home_position": 11,
+      "away_position": 10,
       "scores": [
         {
-          "date": "2026-04-25",
-          "a": 1,
-          "b": 3,
-          "score": "1:3",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-28",
-          "a": 0,
-          "b": 1,
-          "score": "0:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-02",
+          "date": "2026-10-03",
           "a": 1,
           "b": 4,
           "score": "1:4",
           "result": "W"
         },
         {
-          "date": "2024-09-14",
+          "date": "2026-04-24",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-08-08",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
+          "result": "W"
+        },
+        {
+          "date": "2025-01-10",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-09-27",
           "a": 2,
           "b": 2,
           "score": "2:2",
           "result": "D"
         }
       ],
-      "n": 4,
-      "gsis_n": 4,
+      "n": 5,
+      "gsis_n": 5,
       "archive_n": 0,
       "archive_sources": [],
       "archive_from": "",
@@ -600,96 +1273,54 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Feyenoord Rotterdam",
-          "wins": 3,
+          "team": "TOP Oss",
+          "wins": 4,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2024-09-14",
+            "date": "2024-09-27",
             "score": "2–2",
             "result": "D"
           }
         }
       ],
-      "last": "2026-04-25 · 1–3",
-      "last_age_days": 232,
-      "newest": "2026-04-25",
-      "oldest": "2024-09-14",
+      "last": "2026-10-03 · 1–4",
+      "last_age_days": 76,
+      "newest": "2026-10-03",
+      "oldest": "2024-09-27",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "eng-wsl",
-      "league": "Women's Super League",
-      "country": "England",
-      "women": true,
-      "start": "2026-12-13T14:00Z",
-      "home": "West Ham United",
-      "away": "Aston Villa",
-      "home_position": 9,
-      "away_position": 8,
-      "scores": [
-        {
-          "date": "2026-05-04",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "West Ham United",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-05-04 · 2–0",
-      "last_age_days": 223,
-      "newest": "2026-05-04",
-      "oldest": "2026-05-04",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "fra-ligue-1",
-      "league": "Ligue 1",
-      "country": "France",
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
       "women": false,
-      "start": "2026-12-13T14:00Z",
-      "home": "Lorient",
-      "away": "Lille",
-      "home_position": 11,
-      "away_position": 6,
+      "start": "2026-12-18T19:00Z",
+      "home": "NAC Breda",
+      "away": "Roda JC Kerkrade",
+      "home_position": 2,
+      "away_position": 5,
       "scores": [
         {
-          "date": "2026-03-08",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
+          "date": "2026-09-05",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
           "result": "D"
         },
         {
-          "date": "2025-08-30",
-          "a": 1,
-          "b": 7,
-          "score": "1:7",
-          "result": "W"
+          "date": "2026-08-28",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
         },
         {
-          "date": "2024-01-14",
-          "a": 0,
+          "date": "2024-03-23",
+          "a": 1,
           "b": 3,
-          "score": "0:3",
+          "score": "1:3",
           "result": "W"
         }
       ],
@@ -702,21 +1333,84 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Lille",
-          "wins": 2,
-          "draws": 1,
+          "team": "Roda JC Kerkrade",
+          "wins": 1,
+          "draws": 2,
           "losses": 0,
           "last_nonwin": {
-            "date": "2026-03-08",
-            "score": "1–1",
+            "date": "2026-09-05",
+            "score": "2–2",
             "result": "D"
           }
         }
       ],
-      "last": "2026-03-08 · 1–1",
-      "last_age_days": 280,
-      "newest": "2026-03-08",
-      "oldest": "2024-01-14",
+      "last": "2026-09-05 · 2–2",
+      "last_age_days": 104,
+      "newest": "2026-09-05",
+      "oldest": "2024-03-23",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-18T19:00Z",
+      "home": "RKC Waalwijk",
+      "away": "Jong Ajax",
+      "home_position": 6,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-09-11",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-08-15",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-12-22",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-29",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "RKC Waalwijk",
+          "wins": 4,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-11 · 2–0",
+      "last_age_days": 98,
+      "newest": "2026-09-11",
+      "oldest": "2025-09-29",
       "competition_only": true,
       "reliable": true
     },
@@ -725,45 +1419,45 @@
       "league": "Serie A",
       "country": "Italy",
       "women": false,
-      "start": "2026-12-13T14:00Z",
-      "home": "Internazionale",
-      "away": "Torino",
-      "home_position": 3,
-      "away_position": 13,
+      "start": "2026-12-18T19:45Z",
+      "home": "Lecce",
+      "away": "Internazionale",
+      "home_position": 15,
+      "away_position": 3,
       "scores": [
         {
-          "date": "2026-04-26",
-          "a": 2,
+          "date": "2026-02-21",
+          "a": 0,
           "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2025-08-25",
-          "a": 5,
-          "b": 0,
-          "score": "5:0",
+          "score": "0:2",
           "result": "W"
         },
         {
-          "date": "2025-05-11",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
+          "date": "2026-01-14",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
           "result": "W"
         },
         {
-          "date": "2024-10-05",
-          "a": 3,
+          "date": "2025-01-26",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
+          "result": "W"
+        },
+        {
+          "date": "2024-08-24",
+          "a": 0,
           "b": 2,
-          "score": "3:2",
+          "score": "0:2",
           "result": "W"
         },
         {
-          "date": "2024-04-28",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
+          "date": "2024-02-25",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
           "result": "W"
         }
       ],
@@ -775,48 +1469,113 @@
       "archive_to": "",
       "qualifying": [
         {
-          "side": "home",
+          "side": "away",
           "team": "Internazionale",
-          "wins": 4,
-          "draws": 1,
+          "wins": 5,
+          "draws": 0,
           "losses": 0,
-          "last_nonwin": {
-            "date": "2026-04-26",
-            "score": "2–2",
-            "result": "D"
-          }
+          "last_nonwin": null
         }
       ],
-      "last": "2026-04-26 · 2–2",
-      "last_age_days": 231,
-      "newest": "2026-04-26",
-      "oldest": "2024-04-28",
+      "last": "2026-02-21 · 0–2",
+      "last_age_days": 300,
+      "newest": "2026-02-21",
+      "oldest": "2024-02-25",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "ita-serie-b",
-      "league": "Serie B",
-      "country": "Italy",
+      "code": "eng-championship",
+      "league": "EFL Championship",
+      "country": "England",
       "women": false,
-      "start": "2026-12-13T14:00Z",
-      "home": "Cremonese",
-      "away": "Carrarese",
-      "home_position": 13,
-      "away_position": 5,
+      "start": "2026-12-18T20:00Z",
+      "home": "West Bromwich Albion",
+      "away": "Sheffield United",
+      "home_position": 4,
+      "away_position": 8,
       "scores": [
         {
-          "date": "2025-03-01",
+          "date": "2026-03-07",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-12-12",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-12-29",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-08",
           "a": 2,
           "b": 2,
           "score": "2:2",
           "result": "D"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-12-08",
+      "archive_to": "2026-03-07",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "West Bromwich Albion",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-07",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-03-07 · 1–1",
+      "last_age_days": 286,
+      "newest": "2026-03-07",
+      "oldest": "2024-12-08",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
+      "women": true,
+      "start": "2026-12-18T20:00Z",
+      "home": "Marseille",
+      "away": "Montpellier",
+      "home_position": 5,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-09-19",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
         },
         {
-          "date": "2024-08-24",
+          "date": "2026-03-28",
           "a": 1,
-          "b": 0,
-          "score": "1:0",
+          "b": 2,
+          "score": "1:2",
           "result": "W"
         }
       ],
@@ -828,66 +1587,375 @@
       "archive_to": "",
       "qualifying": [
         {
-          "side": "home",
-          "team": "Cremonese",
+          "side": "away",
+          "team": "Montpellier",
           "wins": 1,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2025-03-01",
+            "date": "2026-09-19",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-19 · 0–0",
+      "last_age_days": 90,
+      "newest": "2026-09-19",
+      "oldest": "2026-03-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "usa-mls",
+      "league": "Major League Soccer",
+      "country": "United States",
+      "women": false,
+      "start": "2026-12-19T02:00Z",
+      "home": "Vancouver Whitecaps",
+      "away": "New England Revolution",
+      "home_position": 2,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2024-06-15",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "New England Revolution",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2024-06-15 · 2–3",
+      "last_age_days": 917,
+      "newest": "2024-06-15",
+      "oldest": "2024-06-15",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "aus-a-league",
+      "league": "A-League Men",
+      "country": "Australia",
+      "women": false,
+      "start": "2026-12-19T04:00Z",
+      "home": "Wellington Phoenix",
+      "away": "Auckland FC",
+      "home_position": 2,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2026-11-07",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Wellington Phoenix",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-11-07",
+            "score": "0–0",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Auckland FC",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-11-07",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-11-07 · 0–0",
+      "last_age_days": 42,
+      "newest": "2026-11-07",
+      "oldest": "2026-11-07",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "jpn-j1-league",
+      "league": "J1 League",
+      "country": "Japan",
+      "women": false,
+      "start": "2026-12-19T04:00Z",
+      "home": "JEF United Ichihara-Chiba",
+      "away": "Cerezo Osaka",
+      "home_position": 15,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-10-25",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "JEF United Ichihara-Chiba",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-10-25",
+            "score": "2–2",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Cerezo Osaka",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-10-25",
             "score": "2–2",
             "result": "D"
           }
         }
       ],
-      "last": "2025-03-01 · 2–2",
-      "last_age_days": 652,
-      "newest": "2025-03-01",
-      "oldest": "2024-08-24",
+      "last": "2026-10-25 · 2–2",
+      "last_age_days": 55,
+      "newest": "2026-10-25",
+      "oldest": "2026-10-25",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "ger-bundesliga",
-      "league": "Bundesliga",
-      "country": "Germany",
+      "code": "jpn-j1-league",
+      "league": "J1 League",
+      "country": "Japan",
       "women": false,
-      "start": "2026-12-13T14:30Z",
-      "home": "Mainz",
-      "away": "SC Freiburg",
-      "home_position": 12,
-      "away_position": 4,
+      "start": "2026-12-19T05:00Z",
+      "home": "Mito Hollyhock",
+      "away": "FC Tokyo",
+      "home_position": 16,
+      "away_position": 1,
       "scores": [
         {
-          "date": "2026-04-12",
+          "date": "2026-10-25",
+          "a": 0,
+          "b": 6,
+          "score": "0:6",
+          "result": "W"
+        },
+        {
+          "date": "2026-04-24",
+          "a": 2,
+          "b": 5,
+          "score": "2:5",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "FC Tokyo",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-25 · 0–6",
+      "last_age_days": 55,
+      "newest": "2026-10-25",
+      "oldest": "2026-04-24",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "jpn-j1-league",
+      "league": "J1 League",
+      "country": "Japan",
+      "women": false,
+      "start": "2026-12-19T05:30Z",
+      "home": "Avispa Fukuoka",
+      "away": "Shimizu S-Pulse",
+      "home_position": 20,
+      "away_position": 13,
+      "scores": [
+        {
+          "date": "2026-09-12",
           "a": 0,
           "b": 1,
           "score": "0:1",
           "result": "W"
         },
         {
-          "date": "2025-11-30",
-          "a": 0,
-          "b": 4,
-          "score": "0:4",
-          "result": "W"
-        },
-        {
-          "date": "2025-03-15",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2024-11-03",
+          "date": "2025-08-23",
           "a": 0,
           "b": 0,
           "score": "0:0",
           "result": "D"
         },
         {
-          "date": "2024-04-21",
+          "date": "2025-04-20",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Shimizu S-Pulse",
+          "wins": 2,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-08-23",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-12 · 0–1",
+      "last_age_days": 98,
+      "newest": "2026-09-12",
+      "oldest": "2025-04-20",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "jpn-j1-league",
+      "league": "J1 League",
+      "country": "Japan",
+      "women": false,
+      "start": "2026-12-19T05:30Z",
+      "home": "V-Varen Nagasaki",
+      "away": "Urawa Red Diamonds",
+      "home_position": 19,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-10-25",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Urawa Red Diamonds",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-25 · 0–1",
+      "last_age_days": 55,
+      "newest": "2026-10-25",
+      "oldest": "2026-10-25",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "jpn-j1-league",
+      "league": "J1 League",
+      "country": "Japan",
+      "women": false,
+      "start": "2026-12-19T07:00Z",
+      "home": "Gamba Osaka",
+      "away": "Machida Zelvia",
+      "home_position": 14,
+      "away_position": 2,
+      "scores": [
+        {
+          "date": "2026-11-01",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2025-08-20",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        },
+        {
+          "date": "2025-04-02",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-06-30",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-02-24",
           "a": 1,
           "b": 1,
           "score": "1:1",
@@ -903,54 +1971,593 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "SC Freiburg",
-          "wins": 2,
-          "draws": 3,
+          "team": "Machida Zelvia",
+          "wins": 3,
+          "draws": 2,
           "losses": 0,
           "last_nonwin": {
-            "date": "2025-03-15",
-            "score": "2–2",
+            "date": "2026-11-01",
+            "score": "0–0",
             "result": "D"
           }
         }
       ],
-      "last": "2026-04-12 · 0–1",
-      "last_age_days": 245,
-      "newest": "2026-04-12",
-      "oldest": "2024-04-21",
+      "last": "2026-11-01 · 0–0",
+      "last_age_days": 48,
+      "newest": "2026-11-01",
+      "oldest": "2024-02-24",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "bel-pro-league",
-      "league": "Belgian Pro League",
-      "country": "Belgium",
+      "code": "ger-2-bundesliga",
+      "league": "2. Bundesliga",
+      "country": "Germany",
       "women": false,
-      "start": "2026-12-13T15:00Z",
-      "home": "Club Brugge",
-      "away": "KVC Westerlo",
-      "home_position": 2,
-      "away_position": 13,
+      "start": "2026-12-19T12:00Z",
+      "home": "Karlsruher SC",
+      "away": "Dynamo Dresden",
+      "home_position": 18,
+      "away_position": 8,
       "scores": [
         {
-          "date": "2026-03-14",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-24",
-          "a": 5,
-          "b": 5,
-          "score": "5:5",
+          "date": "2026-03-08",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
           "result": "D"
         },
         {
-          "date": "2024-12-26",
+          "date": "2025-10-04",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Karlsruher SC",
+          "wins": 0,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-08",
+            "score": "3–3",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Dynamo Dresden",
+          "wins": 0,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-08",
+            "score": "3–3",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-03-08 · 3–3",
+      "last_age_days": 286,
+      "newest": "2026-03-08",
+      "oldest": "2025-10-04",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-championship",
+      "league": "EFL Championship",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T12:30Z",
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "home_position": 20,
+      "away_position": 16,
+      "scores": [
+        {
+          "date": "2025-02-15",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-10-06",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-03-02",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2023-10-28",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 3,
+      "archive_n": 1,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2023-10-28",
+      "archive_to": "2025-02-15",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Cardiff City",
+          "wins": 2,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-02-15",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-02-15 · 1–1",
+      "last_age_days": 672,
+      "newest": "2025-02-15",
+      "oldest": "2023-10-28",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-championship",
+      "league": "EFL Championship",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T12:30Z",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "home_position": 18,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-01-24",
+          "a": 4,
+          "b": 0,
+          "score": "4:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-13",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2025-09-13",
+      "archive_to": "2026-01-24",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Millwall",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-13",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-24 · 4–0",
+      "last_age_days": 329,
+      "newest": "2026-01-24",
+      "oldest": "2025-09-13",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T12:30Z",
+      "home": "AFC Hornchurch",
+      "away": "Harrogate Town",
+      "home_position": 14,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 0,
+          "b": 3,
+          "score": "0:3",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-03",
+      "archive_to": "2026-10-03",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Harrogate Town",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-03 · 0–3",
+      "last_age_days": 77,
+      "newest": "2026-10-03",
+      "oldest": "2026-10-03",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T12:30Z",
+      "home": "Sutton United",
+      "away": "Kidderminster Harriers",
+      "home_position": 12,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-03",
+      "archive_to": "2026-10-03",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Sutton United",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-10-03",
+            "score": "1–1",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Kidderminster Harriers",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-10-03",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-10-03 · 1–1",
+      "last_age_days": 77,
+      "newest": "2026-10-03",
+      "oldest": "2026-10-03",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-wsl",
+      "league": "Women's Super League",
+      "country": "England",
+      "women": true,
+      "start": "2026-12-19T12:45Z",
+      "home": "Aston Villa",
+      "away": "London City Lionesses",
+      "home_position": 8,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-05-16",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "London City Lionesses",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-05-16 · 1–2",
+      "last_age_days": 217,
+      "newest": "2026-05-16",
+      "oldest": "2026-05-16",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-wsl",
+      "league": "Women's Super League",
+      "country": "England",
+      "women": true,
+      "start": "2026-12-19T12:45Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Chelsea",
+      "home_position": 7,
+      "away_position": 1,
+      "scores": [
+        {
+          "date": "2026-03-18",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Chelsea",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-03-18 · 1–2",
+      "last_age_days": 276,
+      "newest": "2026-03-18",
+      "oldest": "2026-03-18",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie-vrouwen",
+      "league": "Eredivisie Vrouwen",
+      "country": "Netherlands",
+      "women": true,
+      "start": "2026-12-19T13:00Z",
+      "home": "ADO Den Haag",
+      "away": "PEC Zwolle",
+      "home_position": 9,
+      "away_position": 6,
+      "scores": [
+        {
+          "date": "2026-09-06",
+          "a": 4,
+          "b": 2,
+          "score": "4:2",
+          "result": "W"
+        },
+        {
+          "date": "2026-05-22",
+          "a": 3,
+          "b": 0,
+          "score": "3:0",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "ADO Den Haag",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-06 · 4–2",
+      "last_age_days": 104,
+      "newest": "2026-09-06",
+      "oldest": "2026-05-22",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-19T14:00Z",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "home_position": 17,
+      "away_position": 20,
+      "scores": [
+        {
+          "date": "2026-05-24",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-01-03",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Parma",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-03",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-24 · 0–1",
+      "last_age_days": 209,
+      "newest": "2026-05-24",
+      "oldest": "2026-01-03",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ita-serie-b",
+      "league": "Serie B",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-19T14:00Z",
+      "home": "Padova",
+      "away": "Cesena",
+      "home_position": 17,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-05-08",
           "a": 4,
           "b": 3,
           "score": "4:3",
+          "result": "W"
+        },
+        {
+          "date": "2025-12-08",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Padova",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-12-08",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-08 · 4–3",
+      "last_age_days": 225,
+      "newest": "2026-05-08",
+      "oldest": "2025-12-08",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ger-bundesliga",
+      "league": "Bundesliga",
+      "country": "Germany",
+      "women": false,
+      "start": "2026-12-19T14:30Z",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "home_position": 3,
+      "away_position": 6,
+      "scores": [
+        {
+          "date": "2026-09-07",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2026-01-31",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-12",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-03-01",
+          "a": 4,
+          "b": 1,
+          "score": "4:1",
           "result": "W"
         },
         {
@@ -961,326 +2568,75 @@
           "result": "W"
         },
         {
-          "date": "2024-01-20",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
-          "result": "W"
-        }
-      ],
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Club Brugge",
-          "wins": 4,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2025-09-24",
-            "score": "5–5",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-03-14 · 2–1",
-      "last_age_days": 274,
-      "newest": "2026-03-14",
-      "oldest": "2024-01-20",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "gre-super-league",
-      "league": "Greek Super League",
-      "country": "Greece",
-      "women": false,
-      "start": "2026-12-13T15:00Z",
-      "home": "Atromitos",
-      "away": "Olympiacos",
-      "home_position": 13,
-      "away_position": 2,
-      "scores": [
-        {
-          "date": "2026-09-06",
-          "a": 0,
+          "date": "2024-05-05",
+          "a": 5,
           "b": 1,
-          "score": "0:1",
-          "result": "W"
-        },
-        {
-          "date": "2026-08-22",
-          "a": 0,
-          "b": 1,
-          "score": "0:1",
-          "result": "W"
-        },
-        {
-          "date": "2026-01-10",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
-          "result": "W"
-        },
-        {
-          "date": "2025-11-22",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
-          "result": "W"
-        },
-        {
-          "date": "2025-01-19",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-09-29",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
+          "score": "5:1",
           "result": "W"
         }
       ],
       "n": 6,
       "gsis_n": 6,
       "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-08-22",
-      "archive_to": "2026-08-22",
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
       "qualifying": [
         {
-          "side": "away",
-          "team": "Olympiacos",
-          "wins": 6,
-          "draws": 0,
+          "side": "home",
+          "team": "Bayer Leverkusen",
+          "wins": 5,
+          "draws": 1,
           "losses": 0,
-          "last_nonwin": null
+          "last_nonwin": {
+            "date": "2026-09-07",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
-      "last": "2026-09-06 · 0–1",
-      "last_age_days": 98,
-      "newest": "2026-09-06",
-      "oldest": "2024-09-29",
+      "last": "2026-09-07 · 2–2",
+      "last_age_days": 103,
+      "newest": "2026-09-07",
+      "oldest": "2024-05-05",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T15:00Z",
-      "home": "Espanyol",
-      "away": "Sevilla",
-      "home_position": 7,
-      "away_position": 12,
-      "scores": [
-        {
-          "date": "2026-05-31",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Espanyol",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-31",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Sevilla",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-31",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-05-31 · 0–0",
-      "last_age_days": 196,
-      "newest": "2026-05-31",
-      "oldest": "2026-05-31",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "por-primeira-liga",
-      "league": "Primeira Liga",
-      "country": "Portugal",
+      "code": "ger-bundesliga",
+      "league": "Bundesliga",
+      "country": "Germany",
       "women": false,
-      "start": "2026-12-13T15:30Z",
-      "home": "Casa Pia",
-      "away": "C.D. Nacional",
-      "home_position": 16,
-      "away_position": 13,
+      "start": "2026-12-19T14:30Z",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "home_position": 12,
+      "away_position": 11,
       "scores": [
         {
-          "date": "2026-02-08",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Casa Pia",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-08",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "C.D. Nacional",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-08",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-02-08 · 0–0",
-      "last_age_days": 308,
-      "newest": "2026-02-08",
-      "oldest": "2026-02-08",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "nor-eliteserien",
-      "league": "Eliteserien",
-      "country": "Norway",
-      "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "IK Start",
-      "away": "Kristiansund BK",
-      "home_position": 16,
-      "away_position": 14,
-      "scores": [
-        {
-          "date": "2026-07-25",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "IK Start",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-07-25 · 2–1",
-      "last_age_days": 141,
-      "newest": "2026-07-25",
-      "oldest": "2026-07-25",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "nor-eliteserien",
-      "league": "Eliteserien",
-      "country": "Norway",
-      "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "Rosenborg",
-      "away": "KFUM Oslo",
-      "home_position": 3,
-      "away_position": 10,
-      "scores": [
-        {
-          "date": "2026-05-25",
-          "a": 0,
+          "date": "2026-01-17",
+          "a": 1,
           "b": 2,
-          "score": "0:2",
+          "score": "1:2",
           "result": "W"
         },
         {
-          "date": "2025-08-03",
-          "a": 1,
-          "b": 4,
-          "score": "1:4",
-          "result": "W"
-        },
-        {
-          "date": "2025-06-01",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2024-08-11",
+          "date": "2025-08-24",
           "a": 0,
           "b": 1,
           "score": "0:1",
           "result": "W"
         },
         {
-          "date": "2024-05-16",
+          "date": "2024-04-28",
           "a": 1,
-          "b": 3,
-          "score": "1:3",
-          "result": "W"
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
         }
       ],
-      "n": 5,
-      "gsis_n": 5,
+      "n": 3,
+      "gsis_n": 3,
       "archive_n": 0,
       "archive_sources": [],
       "archive_from": "",
@@ -1288,45 +2644,537 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "KFUM Oslo",
-          "wins": 4,
+          "team": "FC Cologne",
+          "wins": 2,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2025-06-01",
+            "date": "2024-04-28",
             "score": "1–1",
             "result": "D"
           }
         }
       ],
-      "last": "2026-05-25 · 0–2",
-      "last_age_days": 202,
-      "newest": "2026-05-25",
-      "oldest": "2024-05-16",
+      "last": "2026-01-17 · 1–2",
+      "last_age_days": 336,
+      "newest": "2026-01-17",
+      "oldest": "2024-04-28",
       "competition_only": true,
       "reliable": true
     },
     {
-      "code": "nor-eliteserien",
-      "league": "Eliteserien",
-      "country": "Norway",
+      "code": "eng-championship",
+      "league": "EFL Championship",
+      "country": "England",
       "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "SK Brann",
-      "away": "Aalesund",
-      "home_position": 7,
-      "away_position": 15,
+      "start": "2026-12-19T15:00Z",
+      "home": "Burnley",
+      "away": "Stoke City",
+      "home_position": 23,
+      "away_position": 3,
       "scores": [
         {
-          "date": "2026-05-20",
+          "date": "2025-01-01",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-11-30",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-11-30",
+      "archive_to": "2025-01-01",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Burnley",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-01-01",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-01-01 · 0–0",
+      "last_age_days": 717,
+      "newest": "2025-01-01",
+      "oldest": "2024-11-30",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-championship",
+      "league": "EFL Championship",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T15:00Z",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "home_position": 1,
+      "away_position": 13,
+      "scores": [
+        {
+          "date": "2026-04-11",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-10-04",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-01-18",
           "a": 1,
           "b": 2,
           "score": "1:2",
           "result": "W"
+        },
+        {
+          "date": "2024-08-24",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
         }
       ],
-      "n": 1,
-      "gsis_n": 1,
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-08-24",
+      "archive_to": "2026-04-11",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Portsmouth",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-08-24",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-11 · 0–1",
+      "last_age_days": 252,
+      "newest": "2026-04-11",
+      "oldest": "2024-08-24",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-league-one",
+      "league": "English League One",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T15:00Z",
+      "home": "Plymouth Argyle",
+      "away": "Mansfield Town",
+      "home_position": 12,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-01-27",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-10-28",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2025-10-28",
+      "archive_to": "2026-01-27",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Mansfield Town",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-27",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-27 · 1–1",
+      "last_age_days": 326,
+      "newest": "2026-01-27",
+      "oldest": "2025-10-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-league-one",
+      "league": "English League One",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T15:00Z",
+      "home": "Wycombe Wanderers",
+      "away": "Doncaster Rovers",
+      "home_position": 13,
+      "away_position": 20,
+      "scores": [
+        {
+          "date": "2026-02-07",
+          "a": 4,
+          "b": 0,
+          "score": "4:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-08-16",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2025-08-16",
+      "archive_to": "2026-02-07",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Wycombe Wanderers",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-08-16",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-07 · 4–0",
+      "last_age_days": 315,
+      "newest": "2026-02-07",
+      "oldest": "2025-08-16",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-league-two",
+      "league": "English League Two",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T15:00Z",
+      "home": "Gillingham",
+      "away": "Cheltenham Town",
+      "home_position": 11,
+      "away_position": 13,
+      "scores": [
+        {
+          "date": "2026-04-14",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-10-11",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-04-18",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-20",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-12-20",
+      "archive_to": "2026-04-14",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Cheltenham Town",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-10-11",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-14 · 1–2",
+      "last_age_days": 249,
+      "newest": "2026-04-14",
+      "oldest": "2024-12-20",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-league-two",
+      "league": "English League Two",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T15:00Z",
+      "home": "Walsall",
+      "away": "Shrewsbury Town",
+      "home_position": 5,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-02-28",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-12-13",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2025-12-13",
+      "archive_to": "2026-02-28",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Walsall",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-12-13",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-28 · 2–1",
+      "last_age_days": 294,
+      "newest": "2026-02-28",
+      "oldest": "2025-12-13",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "esp-la-liga",
+      "league": "La Liga",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-19T15:15Z",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "home_position": 15,
+      "away_position": 14,
+      "scores": [
+        {
+          "date": "2026-01-24",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-23",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-04-22",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-18",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Valencia",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-23",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-24 · 3–2",
+      "last_age_days": 329,
+      "newest": "2026-01-24",
+      "oldest": "2024-12-18",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-19T15:30Z",
+      "home": "VVV-Venlo",
+      "away": "Jong FC Utrecht",
+      "home_position": 4,
+      "away_position": 20,
+      "scores": [
+        {
+          "date": "2026-09-18",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-02",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "VVV-Venlo",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-02",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-18 · 3–1",
+      "last_age_days": 92,
+      "newest": "2026-09-18",
+      "oldest": "2026-02-02",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-19T15:30Z",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "home_position": 8,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-02-14",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2026-01-21",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-03-10",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
       "archive_n": 0,
       "archive_sources": [],
       "archive_from": "",
@@ -1334,64 +3182,68 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Aalesund",
-          "wins": 1,
-          "draws": 0,
+          "team": "AZ Alkmaar",
+          "wins": 2,
+          "draws": 1,
           "losses": 0,
-          "last_nonwin": null
+          "last_nonwin": {
+            "date": "2026-01-21",
+            "score": "1–1",
+            "result": "D"
+          }
         }
       ],
-      "last": "2026-05-20 · 1–2",
-      "last_age_days": 207,
-      "newest": "2026-05-20",
-      "oldest": "2026-05-20",
+      "last": "2026-02-14 · 1–2",
+      "last_age_days": 308,
+      "newest": "2026-02-14",
+      "oldest": "2024-03-10",
       "competition_only": true,
-      "reliable": false
+      "reliable": true
     },
     {
       "code": "tur-super-lig",
       "league": "Süper Lig",
       "country": "Turkey",
       "women": false,
-      "start": "2026-12-13T16:00Z",
-      "home": "Fenerbahce",
-      "away": "Trabzonspor",
-      "home_position": 6,
-      "away_position": 2,
+      "start": "2026-12-19T16:00Z",
+      "home": "Galatasaray",
+      "away": "Alanyaspor",
+      "home_position": 1,
+      "away_position": 15,
       "scores": [
         {
-          "date": "2026-02-14",
+          "date": "2026-02-28",
           "a": 3,
-          "b": 2,
-          "score": "3:2",
+          "b": 1,
+          "score": "3:1",
           "result": "W"
         },
         {
-          "date": "2025-09-14",
+          "date": "2025-09-26",
           "a": 1,
           "b": 0,
           "score": "1:0",
           "result": "W"
         },
         {
-          "date": "2025-04-06",
-          "a": 4,
+          "date": "2025-03-09",
+          "a": 2,
           "b": 1,
-          "score": "4:1",
+          "score": "2:1",
           "result": "W"
         },
         {
-          "date": "2024-11-03",
-          "a": 3,
-          "b": 2,
-          "score": "3:2",
+          "date": "2024-10-06",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
           "result": "W"
         },
         {
-          "date": "2024-03-17",
-          "a": 3,
-          "b": 2,
-          "score": "3:2",
+          "date": "2024-04-15",
+          "a": 4,
+          "b": 0,
+          "score": "4:0",
           "result": "W"
         }
       ],
@@ -1404,17 +3256,17 @@
       "qualifying": [
         {
           "side": "home",
-          "team": "Fenerbahce",
+          "team": "Galatasaray",
           "wins": 5,
           "draws": 0,
           "losses": 0,
           "last_nonwin": null
         }
       ],
-      "last": "2026-02-14 · 3–2",
-      "last_age_days": 302,
-      "newest": "2026-02-14",
-      "oldest": "2024-03-17",
+      "last": "2026-02-28 · 3–1",
+      "last_age_days": 294,
+      "newest": "2026-02-28",
+      "oldest": "2024-04-15",
       "competition_only": true,
       "reliable": true
     },
@@ -1423,24 +3275,119 @@
       "league": "Serie B",
       "country": "Italy",
       "women": false,
-      "start": "2026-12-13T16:15Z",
-      "home": "US Avellino",
-      "away": "Empoli",
-      "home_position": 7,
-      "away_position": 20,
+      "start": "2026-12-19T16:15Z",
+      "home": "Empoli",
+      "away": "Sampdoria",
+      "home_position": 20,
+      "away_position": 9,
       "scores": [
         {
-          "date": "2026-05-01",
+          "date": "2026-04-06",
           "a": 0,
           "b": 1,
           "score": "0:1",
           "result": "W"
         },
         {
-          "date": "2025-11-22",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
+          "date": "2025-10-28",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Sampdoria",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-10-28",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-06 · 0–1",
+      "last_age_days": 257,
+      "newest": "2026-04-06",
+      "oldest": "2025-10-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
+      "women": true,
+      "start": "2026-12-19T17:00Z",
+      "home": "Le Havre AC",
+      "away": "Toulouse",
+      "home_position": 9,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-09-12",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Le Havre AC",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-12 · 2–1",
+      "last_age_days": 98,
+      "newest": "2026-09-12",
+      "oldest": "2026-09-12",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
+      "women": true,
+      "start": "2026-12-19T17:00Z",
+      "home": "Lens",
+      "away": "Paris FC",
+      "home_position": 12,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 1,
+          "b": 4,
+          "score": "1:4",
+          "result": "W"
+        },
+        {
+          "date": "2026-05-06",
+          "a": 2,
+          "b": 6,
+          "score": "2:6",
           "result": "W"
         }
       ],
@@ -1453,311 +3400,36 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Empoli",
+          "team": "Paris FC",
           "wins": 2,
           "draws": 0,
           "losses": 0,
           "last_nonwin": null
         }
       ],
-      "last": "2026-05-01 · 0–1",
-      "last_age_days": 226,
-      "newest": "2026-05-01",
-      "oldest": "2025-11-22",
+      "last": "2026-10-03 · 1–4",
+      "last_age_days": 77,
+      "newest": "2026-10-03",
+      "oldest": "2026-05-06",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
       "women": true,
-      "start": "2026-12-13T16:30Z",
-      "home": "Tenerife",
-      "away": "Eibar",
-      "home_position": 8,
-      "away_position": 13,
-      "scores": [
-        {
-          "date": "2026-04-03",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Tenerife",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-04-03",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Eibar",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-04-03",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-04-03 · 0–0",
-      "last_age_days": 254,
-      "newest": "2026-04-03",
-      "oldest": "2026-04-03",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "gre-super-league",
-      "league": "Greek Super League",
-      "country": "Greece",
-      "women": false,
-      "start": "2026-12-13T17:00Z",
-      "home": "AEK Athens",
-      "away": "Volos NFC",
-      "home_position": 3,
-      "away_position": 14,
-      "scores": [
-        {
-          "date": "2026-09-20",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2026-03-01",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2025-09-28",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-01-05",
-          "a": 4,
-          "b": 2,
-          "score": "4:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-09-16",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
-          "result": "W"
-        },
-        {
-          "date": "2024-01-03",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
-          "result": "W"
-        }
-      ],
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-09-20",
-      "archive_to": "2026-09-20",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "AEK Athens",
-          "wins": 5,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-03-01",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-09-20 · 2–1",
-      "last_age_days": 84,
-      "newest": "2026-09-20",
-      "oldest": "2024-01-03",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "ita-serie-a",
-      "league": "Serie A",
-      "country": "Italy",
-      "women": false,
-      "start": "2026-12-13T17:00Z",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "home_position": 20,
-      "away_position": 16,
-      "scores": [
-        {
-          "date": "2026-03-08",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        },
-        {
-          "date": "2025-12-27",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-04-13",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        },
-        {
-          "date": "2024-08-17",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        }
-      ],
-      "n": 4,
-      "gsis_n": 4,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Parma",
-          "wins": 1,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-03-08",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-03-08 · 0–0",
-      "last_age_days": 280,
-      "newest": "2026-03-08",
-      "oldest": "2024-08-17",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "esp-la-liga-2",
-      "league": "La Liga 2",
-      "country": "Spain",
-      "women": false,
-      "start": "2026-12-13T17:30Z",
-      "home": "Córdoba",
-      "away": "Castellón",
-      "home_position": 6,
-      "away_position": 1,
-      "scores": [
-        {
-          "date": "2026-05-02",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-05",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-01-19",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2024-11-10",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        }
-      ],
-      "n": 4,
-      "gsis_n": 4,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Córdoba",
-          "wins": 3,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2024-11-10",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-05-02 · 2–1",
-      "last_age_days": 225,
-      "newest": "2026-05-02",
-      "oldest": "2024-11-10",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "esp-liga-f",
-      "league": "Liga F",
-      "country": "Spain",
-      "women": true,
-      "start": "2026-12-13T17:30Z",
-      "home": "Dux Logroño",
-      "away": "Deportivo",
+      "start": "2026-12-19T17:00Z",
+      "home": "Nantes",
+      "away": "Saint-Malo",
       "home_position": 6,
       "away_position": 11,
       "scores": [
         {
-          "date": "2026-01-25",
-          "a": 0,
-          "b": 4,
-          "score": "0:4",
+          "date": "2026-10-17",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
           "result": "W"
         }
       ],
@@ -1769,41 +3441,41 @@
       "archive_to": "",
       "qualifying": [
         {
-          "side": "away",
-          "team": "Deportivo",
+          "side": "home",
+          "team": "Nantes",
           "wins": 1,
           "draws": 0,
           "losses": 0,
           "last_nonwin": null
         }
       ],
-      "last": "2026-01-25 · 0–4",
-      "last_age_days": 322,
-      "newest": "2026-01-25",
-      "oldest": "2026-01-25",
+      "last": "2026-10-17 · 2–0",
+      "last_age_days": 63,
+      "newest": "2026-10-17",
+      "oldest": "2026-10-17",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "por-primeira-liga",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "women": false,
-      "start": "2026-12-13T18:00Z",
-      "home": "Vitória de Guimaraes",
-      "away": "Alverca",
-      "home_position": 15,
-      "away_position": 9,
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
+      "women": true,
+      "start": "2026-12-19T17:00Z",
+      "home": "Strasbourg",
+      "away": "Paris Saint-Germain",
+      "home_position": 7,
+      "away_position": 2,
       "scores": [
         {
-          "date": "2026-02-28",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
+          "date": "2026-09-11",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
         },
         {
-          "date": "2025-09-28",
+          "date": "2026-05-06",
           "a": 0,
           "b": 2,
           "score": "0:2",
@@ -1819,47 +3491,558 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Alverca",
-          "wins": 1,
+          "team": "Paris Saint-Germain",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-11 · 0–2",
+      "last_age_days": 99,
+      "newest": "2026-09-11",
+      "oldest": "2026-05-06",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-19T17:00Z",
+      "home": "AC Milan",
+      "away": "Como",
+      "home_position": 4,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-02-18",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2026-01-15",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-03-15",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-01-14",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "AC Milan",
+          "wins": 3,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2026-02-28",
+            "date": "2026-02-18",
             "score": "1–1",
             "result": "D"
           }
         }
       ],
-      "last": "2026-02-28 · 1–1",
-      "last_age_days": 288,
-      "newest": "2026-02-28",
-      "oldest": "2025-09-28",
+      "last": "2026-02-18 · 1–1",
+      "last_age_days": 304,
+      "newest": "2026-02-18",
+      "oldest": "2025-01-14",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "bel-pro-league",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "women": false,
+      "start": "2026-12-19T17:15Z",
+      "home": "Cercle Brugge KSV",
+      "away": "Zulte-Waregem",
+      "home_position": 12,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-05-01",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        },
+        {
+          "date": "2026-04-04",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-11-29",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-10-26",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Zulte-Waregem",
+          "wins": 1,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-04",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-01 · 2–3",
+      "last_age_days": 232,
+      "newest": "2026-05-01",
+      "oldest": "2025-10-26",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-19T17:30Z",
+      "home": "Forest Green Rovers",
+      "away": "Scunthorpe United",
+      "home_position": 16,
+      "away_position": 23,
+      "scores": [
+        {
+          "date": "2026-01-24",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-13",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Scunthorpe United",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-13",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-24 · 2–3",
+      "last_age_days": 329,
+      "newest": "2026-01-24",
+      "oldest": "2025-09-13",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "arg-primera-b-metropolitana",
-      "league": "Primera B Metropolitana",
-      "country": "Argentina",
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
       "women": false,
-      "start": "2026-12-13T20:00Z",
-      "home": "Camioneros",
-      "away": "Arsenal Sarandi",
-      "home_position": 5,
-      "away_position": 2,
+      "start": "2026-12-19T17:30Z",
+      "home": "Worthing",
+      "away": "Gateshead",
+      "home_position": 7,
+      "away_position": 24,
       "scores": [
         {
-          "date": "2026-10-24",
+          "date": "2026-10-03",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-03",
+      "archive_to": "2026-10-03",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Worthing",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-03 · 2–1",
+      "last_age_days": 77,
+      "newest": "2026-10-03",
+      "oldest": "2026-10-03",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
+      "women": false,
+      "start": "2026-12-19T17:30Z",
+      "home": "Asteras Tripoli",
+      "away": "PAOK",
+      "home_position": 11,
+      "away_position": 4,
+      "scores": [
+        {
+          "date": "2026-11-01",
           "a": 1,
           "b": 2,
           "score": "1:2",
           "result": "W"
         },
         {
-          "date": "2026-06-13",
+          "date": "2026-03-01",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-28",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
+          "result": "D"
+        },
+        {
+          "date": "2025-03-02",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-11-24",
           "a": 1,
           "b": 2,
           "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-11-01",
+      "archive_to": "2026-11-01",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "PAOK",
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-28",
+            "score": "3–3",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-11-01 · 1–2",
+      "last_age_days": 48,
+      "newest": "2026-11-01",
+      "oldest": "2024-11-24",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "esp-la-liga",
+      "league": "La Liga",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-19T17:30Z",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "home_position": 11,
+      "away_position": 6,
+      "scores": [
+        {
+          "date": "2026-01-31",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-09-20",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-05-03",
+          "a": 2,
+          "b": 4,
+          "score": "2:4",
+          "result": "W"
+        },
+        {
+          "date": "2024-11-24",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2024-05-25",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Villarreal",
+          "wins": 2,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-31",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-31 · 2–2",
+      "last_age_days": 322,
+      "newest": "2026-01-31",
+      "oldest": "2024-05-25",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "esp-la-liga-2",
+      "league": "La Liga 2",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-19T17:30Z",
+      "home": "Real Sociedad II",
+      "away": "Córdoba",
+      "home_position": 20,
+      "away_position": 6,
+      "scores": [
+        {
+          "date": "2026-03-15",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-28",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Real Sociedad II",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-28",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-03-15 · 2–0",
+      "last_age_days": 279,
+      "newest": "2026-03-15",
+      "oldest": "2025-09-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-19T17:45Z",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "home_position": 7,
+      "away_position": 15,
+      "scores": [
+        {
+          "date": "2026-02-07",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-11-22",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-03-29",
+          "a": 0,
+          "b": 3,
+          "score": "0:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-09-28",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-03-30",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
+          "result": "W"
+        },
+        {
+          "date": "2024-01-13",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        }
+      ],
+      "n": 6,
+      "gsis_n": 6,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Sparta Rotterdam",
+          "wins": 3,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-07",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-07 · 2–2",
+      "last_age_days": 315,
+      "newest": "2026-02-07",
+      "oldest": "2024-01-13",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "por-primeira-liga",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "women": false,
+      "start": "2026-12-19T18:00Z",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "home_position": 9,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2026-03-14",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-10-24",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
           "result": "W"
         }
       ],
@@ -1872,36 +4055,40 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Arsenal Sarandi",
-          "wins": 2,
-          "draws": 0,
+          "team": "Gil Vicente",
+          "wins": 1,
+          "draws": 1,
           "losses": 0,
-          "last_nonwin": null
+          "last_nonwin": {
+            "date": "2026-03-14",
+            "score": "2–2",
+            "result": "D"
+          }
         }
       ],
-      "last": "2026-10-24 · 1–2",
-      "last_age_days": 50,
-      "newest": "2026-10-24",
-      "oldest": "2026-06-13",
+      "last": "2026-03-14 · 2–2",
+      "last_age_days": 280,
+      "newest": "2026-03-14",
+      "oldest": "2025-10-24",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "bol-liga-1",
-      "league": "Liga Profesional Boliviana",
-      "country": "Bolivia",
+      "code": "ita-serie-b",
+      "league": "Serie B",
+      "country": "Italy",
       "women": false,
-      "start": "2026-12-13T20:00Z",
-      "home": "Real Potosí",
-      "away": "Always Ready",
+      "start": "2026-12-19T18:30Z",
+      "home": "Ascoli",
+      "away": "Modena",
       "home_position": 4,
-      "away_position": 1,
+      "away_position": 2,
       "scores": [
         {
-          "date": "2026-08-16",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
+          "date": "2024-04-20",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
           "result": "D"
         }
       ],
@@ -1914,57 +4101,152 @@
       "qualifying": [
         {
           "side": "home",
-          "team": "Real Potosí",
+          "team": "Ascoli",
           "wins": 0,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2026-08-16",
-            "score": "1–1",
+            "date": "2024-04-20",
+            "score": "0–0",
             "result": "D"
           }
         },
         {
           "side": "away",
-          "team": "Always Ready",
+          "team": "Modena",
           "wins": 0,
           "draws": 1,
           "losses": 0,
           "last_nonwin": {
-            "date": "2026-08-16",
-            "score": "1–1",
+            "date": "2024-04-20",
+            "score": "0–0",
             "result": "D"
           }
         }
       ],
-      "last": "2026-08-16 · 1–1",
-      "last_age_days": 119,
-      "newest": "2026-08-16",
-      "oldest": "2026-08-16",
+      "last": "2024-04-20 · 0–0",
+      "last_age_days": 973,
+      "newest": "2024-04-20",
+      "oldest": "2024-04-20",
       "competition_only": true,
       "reliable": false
     },
     {
-      "code": "esp-la-liga-2",
-      "league": "La Liga 2",
-      "country": "Spain",
+      "code": "ned-eerste-divisie",
+      "league": "Eerste Divisie",
+      "country": "Netherlands",
       "women": false,
-      "start": "2026-12-13T20:00Z",
-      "home": "Real Valladolid",
-      "away": "Tenerife",
-      "home_position": 13,
-      "away_position": 12,
+      "start": "2026-12-19T19:00Z",
+      "home": "Almere City",
+      "away": "Vitesse",
+      "home_position": 3,
+      "away_position": 16,
       "scores": [
         {
-          "date": "2024-06-02",
+          "date": "2026-09-09",
+          "a": 3,
+          "b": 0,
+          "score": "3:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-08-21",
+          "a": 3,
+          "b": 0,
+          "score": "3:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-03-13",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-10-10",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 4,
+      "gsis_n": 4,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Almere City",
+          "wins": 3,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-10-10",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-09 · 3–0",
+      "last_age_days": 101,
+      "newest": "2026-09-09",
+      "oldest": "2025-10-10",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-19T19:45Z",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "home_position": 2,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2026-03-01",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
+          "result": "D"
+        },
+        {
+          "date": "2025-12-20",
           "a": 1,
           "b": 2,
           "score": "1:2",
           "result": "W"
+        },
+        {
+          "date": "2025-04-06",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-09-01",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-05-05",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
         }
       ],
-      "n": 1,
-      "gsis_n": 1,
+      "n": 5,
+      "gsis_n": 5,
       "archive_n": 0,
       "archive_sources": [],
       "archive_from": "",
@@ -1972,43 +4254,300 @@
       "qualifying": [
         {
           "side": "away",
-          "team": "Tenerife",
+          "team": "Juventus",
           "wins": 1,
-          "draws": 0,
+          "draws": 4,
           "losses": 0,
-          "last_nonwin": null
+          "last_nonwin": {
+            "date": "2026-03-01",
+            "score": "3–3",
+            "result": "D"
+          }
         }
       ],
-      "last": "2024-06-02 · 1–2",
-      "last_age_days": 924,
-      "newest": "2024-06-02",
-      "oldest": "2024-06-02",
+      "last": "2026-03-01 · 3–3",
+      "last_age_days": 293,
+      "newest": "2026-03-01",
+      "oldest": "2024-05-05",
       "competition_only": true,
-      "reliable": false
+      "reliable": true
     },
     {
-      "code": "arg-primera-nacional",
-      "league": "Primera Nacional",
+      "code": "arg-primera-b-metropolitana",
+      "league": "Primera B Metropolitana",
       "country": "Argentina",
       "women": false,
-      "start": "2026-12-13T23:00Z",
-      "home": "Colón (Santa Fe)",
-      "away": "Deportivo Madryn",
-      "home_position": 8,
-      "away_position": 7,
+      "start": "2026-12-19T20:00Z",
+      "home": "Arsenal Sarandi",
+      "away": "Camioneros",
+      "home_position": 2,
+      "away_position": 5,
       "scores": [
         {
-          "date": "2026-07-05",
+          "date": "2026-10-24",
           "a": 2,
           "b": 1,
           "score": "2:1",
           "result": "W"
         },
         {
-          "date": "2026-02-14",
+          "date": "2026-06-13",
           "a": 2,
           "b": 1,
           "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Arsenal Sarandi",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-24 · 2–1",
+      "last_age_days": 56,
+      "newest": "2026-10-24",
+      "oldest": "2026-06-13",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "fra-premiere-ligue",
+      "league": "Première Ligue",
+      "country": "France",
+      "women": true,
+      "start": "2026-12-19T20:00Z",
+      "home": "OL Lyonnes",
+      "away": "FC Fleury 91",
+      "home_position": 1,
+      "away_position": 4,
+      "scores": [
+        {
+          "date": "2026-09-04",
+          "a": 7,
+          "b": 1,
+          "score": "7:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-03-21",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "OL Lyonnes",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-04 · 7–1",
+      "last_age_days": 106,
+      "newest": "2026-09-04",
+      "oldest": "2026-03-21",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-19T20:00Z",
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "home_position": 11,
+      "away_position": 2,
+      "scores": [
+        {
+          "date": "2026-05-21",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-01",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-09-28",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-03-30",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-08-17",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-04-07",
+          "a": 3,
+          "b": 2,
+          "score": "3:2",
+          "result": "W"
+        }
+      ],
+      "n": 6,
+      "gsis_n": 6,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "FC Utrecht",
+          "wins": 3,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-01",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-21 · 3–2",
+      "last_age_days": 212,
+      "newest": "2026-05-21",
+      "oldest": "2024-04-07",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "por-primeira-liga",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "women": false,
+      "start": "2026-12-19T20:30Z",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "home_position": 5,
+      "away_position": 16,
+      "scores": [
+        {
+          "date": "2026-02-14",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-14",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-05-04",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-20",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-02-18",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Casa Pia",
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-05-04",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-14 · 2–3",
+      "last_age_days": 308,
+      "newest": "2026-02-14",
+      "oldest": "2024-02-18",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "arg-primera-nacional",
+      "league": "Primera Nacional",
+      "country": "Argentina",
+      "women": false,
+      "start": "2026-12-19T23:00Z",
+      "home": "Deportivo Madryn",
+      "away": "Colón (Santa Fe)",
+      "home_position": 7,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-07-05",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-14",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
           "result": "W"
         },
         {
@@ -2034,7 +4573,7 @@
       "archive_to": "",
       "qualifying": [
         {
-          "side": "home",
+          "side": "away",
           "team": "Colón (Santa Fe)",
           "wins": 2,
           "draws": 2,
@@ -2046,10 +4585,1648 @@
           }
         }
       ],
-      "last": "2026-07-05 · 2–1",
-      "last_age_days": 161,
+      "last": "2026-07-05 · 1–2",
+      "last_age_days": 167,
       "newest": "2026-07-05",
       "oldest": "2024-06-09",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eredivisie-vrouwen",
+      "league": "Eredivisie Vrouwen",
+      "country": "Netherlands",
+      "women": true,
+      "start": "2026-12-20T11:15Z",
+      "home": "FC Twente",
+      "away": "AZ Alkmaar",
+      "home_position": 1,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-09-27",
+          "a": 5,
+          "b": 0,
+          "score": "5:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-08",
+          "a": 4,
+          "b": 1,
+          "score": "4:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-01-25",
+          "a": 4,
+          "b": 0,
+          "score": "4:0",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "FC Twente",
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-09-27 · 5–0",
+      "last_age_days": 84,
+      "newest": "2026-09-27",
+      "oldest": "2026-01-25",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eredivisie-vrouwen",
+      "league": "Eredivisie Vrouwen",
+      "country": "Netherlands",
+      "women": true,
+      "start": "2026-12-20T11:15Z",
+      "home": "PSV Eindhoven",
+      "away": "Feyenoord Rotterdam",
+      "home_position": 3,
+      "away_position": 8,
+      "scores": [
+        {
+          "date": "2026-09-06",
+          "a": 6,
+          "b": 0,
+          "score": "6:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-01",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "PSV Eindhoven",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-02-01",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-06 · 6–0",
+      "last_age_days": 105,
+      "newest": "2026-09-06",
+      "oldest": "2026-02-01",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-wsl",
+      "league": "Women's Super League",
+      "country": "England",
+      "women": true,
+      "start": "2026-12-20T12:00Z",
+      "home": "Manchester City",
+      "away": "Everton",
+      "home_position": 2,
+      "away_position": 11,
+      "scores": [
+        {
+          "date": "2026-01-11",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Manchester City",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-01-11 · 2–0",
+      "last_age_days": 343,
+      "newest": "2026-01-11",
+      "oldest": "2026-01-11",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "sco-premiership",
+      "league": "Scottish Premiership",
+      "country": "Scotland",
+      "women": false,
+      "start": "2026-12-20T12:00Z",
+      "home": "Aberdeen",
+      "away": "Celtic",
+      "home_position": 9,
+      "away_position": 2,
+      "scores": [
+        {
+          "date": "2026-09-02",
+          "a": 0,
+          "b": 3,
+          "score": "0:3",
+          "result": "W"
+        },
+        {
+          "date": "2026-03-04",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-12-21",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        },
+        {
+          "date": "2025-08-10",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-05-14",
+          "a": 1,
+          "b": 5,
+          "score": "1:5",
+          "result": "W"
+        },
+        {
+          "date": "2025-02-25",
+          "a": 1,
+          "b": 5,
+          "score": "1:5",
+          "result": "W"
+        },
+        {
+          "date": "2024-12-04",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-10-19",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 8,
+      "gsis_n": 8,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-09-02",
+      "archive_to": "2026-09-02",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Celtic",
+          "wins": 7,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-10-19",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-02 · 0–3",
+      "last_age_days": 109,
+      "newest": "2026-09-02",
+      "oldest": "2024-10-19",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "tur-super-lig",
+      "league": "Süper Lig",
+      "country": "Turkey",
+      "women": false,
+      "start": "2026-12-20T13:00Z",
+      "home": "Samsunspor",
+      "away": "Gaziantep FK",
+      "home_position": 16,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-03-01",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2025-09-27",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-01-24",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-08-18",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-02-18",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Samsunspor",
+          "wins": 2,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-01",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-03-01 · 0–0",
+      "last_age_days": 294,
+      "newest": "2026-03-01",
+      "oldest": "2024-02-18",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "rsa-premiership",
+      "league": "Premier Soccer League",
+      "country": "South Africa",
+      "women": false,
+      "start": "2026-12-20T13:30Z",
+      "home": "Richards Bay FC",
+      "away": "Siwelele",
+      "home_position": 16,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-01-23",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-08-29",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Richards Bay FC",
+          "wins": 0,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-23",
+            "score": "1–1",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Siwelele",
+          "wins": 0,
+          "draws": 2,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-23",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-23 · 1–1",
+      "last_age_days": 331,
+      "newest": "2026-01-23",
+      "oldest": "2025-08-29",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "rsa-premiership",
+      "league": "Premier Soccer League",
+      "country": "South Africa",
+      "women": false,
+      "start": "2026-12-20T13:30Z",
+      "home": "Stellenbosch",
+      "away": "Mamelodi Sundowns",
+      "home_position": 8,
+      "away_position": 1,
+      "scores": [
+        {
+          "date": "2026-04-22",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-08-30",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-05-11",
+          "a": 0,
+          "b": 3,
+          "score": "0:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-12-18",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-05-18",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        }
+      ],
+      "n": 5,
+      "gsis_n": 5,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Mamelodi Sundowns",
+          "wins": 4,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-22",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-22 · 1–1",
+      "last_age_days": 242,
+      "newest": "2026-04-22",
+      "oldest": "2024-05-18",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "eng-premier-league",
+      "league": "English Premier League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-20T14:00Z",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "home_position": 5,
+      "away_position": 18,
+      "scores": [
+        {
+          "date": "2025-01-16",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-09-14",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2024-09-14",
+      "archive_to": "2025-01-16",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Brighton & Hove Albion",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-09-14",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-01-16 · 2–0",
+      "last_age_days": 703,
+      "newest": "2025-01-16",
+      "oldest": "2024-09-14",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-premier-league",
+      "league": "English Premier League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-20T14:00Z",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "home_position": 17,
+      "away_position": 20,
+      "scores": [
+        {
+          "date": "2026-01-17",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-13",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2025-09-13",
+      "archive_to": "2026-01-17",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Sunderland",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-13",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-17 · 2–1",
+      "last_age_days": 337,
+      "newest": "2026-01-17",
+      "oldest": "2025-09-13",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-20T14:00Z",
+      "home": "Wealdstone",
+      "away": "Barrow",
+      "home_position": 19,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-03",
+      "archive_to": "2026-10-03",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Barrow",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-03 · 1–2",
+      "last_age_days": 78,
+      "newest": "2026-10-03",
+      "oldest": "2026-10-03",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ita-serie-a",
+      "league": "Serie A",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-20T14:00Z",
+      "home": "Venezia",
+      "away": "Monza",
+      "home_position": 18,
+      "away_position": 14,
+      "scores": [
+        {
+          "date": "2025-04-12",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-10-27",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Venezia",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-10-27",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-04-12 · 1–0",
+      "last_age_days": 617,
+      "newest": "2025-04-12",
+      "oldest": "2024-10-27",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-wsl",
+      "league": "Women's Super League",
+      "country": "England",
+      "women": true,
+      "start": "2026-12-20T14:30Z",
+      "home": "Manchester United",
+      "away": "Tottenham Hotspur",
+      "home_position": 5,
+      "away_position": 4,
+      "scores": [
+        {
+          "date": "2026-04-26",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Manchester United",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-26",
+            "score": "0–0",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Tottenham Hotspur",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-04-26",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-26 · 0–0",
+      "last_age_days": 238,
+      "newest": "2026-04-26",
+      "oldest": "2026-04-26",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
+      "women": false,
+      "start": "2026-12-20T15:00Z",
+      "home": "Olympiacos",
+      "away": "Panetolikos",
+      "home_position": 2,
+      "away_position": 9,
+      "scores": [
+        {
+          "date": "2026-10-18",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-02-21",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-30",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-01-06",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2024-09-15",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-02-28",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 6,
+      "gsis_n": 6,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-18",
+      "archive_to": "2026-10-18",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Olympiacos",
+          "wins": 5,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2024-09-15",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-10-18 · 2–0",
+      "last_age_days": 63,
+      "newest": "2026-10-18",
+      "oldest": "2024-02-28",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "esp-la-liga-2",
+      "league": "La Liga 2",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-20T15:15Z",
+      "home": "Tenerife",
+      "away": "Real Oviedo",
+      "home_position": 12,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2025-05-25",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2024-11-17",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Real Oviedo",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2025-05-25 · 0–1",
+      "last_age_days": 574,
+      "newest": "2025-05-25",
+      "oldest": "2024-11-17",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
+      "women": false,
+      "start": "2026-12-20T15:30Z",
+      "home": "Panathinaikos",
+      "away": "Iraklis",
+      "home_position": 1,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-11-08",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-11-08",
+      "archive_to": "2026-11-08",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Panathinaikos",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-11-08 · 2–1",
+      "last_age_days": 42,
+      "newest": "2026-11-08",
+      "oldest": "2026-11-08",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "por-primeira-liga",
+      "league": "Primeira Liga",
+      "country": "Portugal",
+      "women": false,
+      "start": "2026-12-20T15:30Z",
+      "home": "C.D. Nacional",
+      "away": "Moreirense",
+      "home_position": 13,
+      "away_position": 12,
+      "scores": [
+        {
+          "date": "2026-03-07",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "C.D. Nacional",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-07",
+            "score": "1–1",
+            "result": "D"
+          }
+        },
+        {
+          "side": "away",
+          "team": "Moreirense",
+          "wins": 0,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-03-07",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-03-07 · 1–1",
+      "last_age_days": 288,
+      "newest": "2026-03-07",
+      "oldest": "2026-03-07",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie",
+      "league": "Eredivisie",
+      "country": "Netherlands",
+      "women": false,
+      "start": "2026-12-20T15:45Z",
+      "home": "Go Ahead Eagles",
+      "away": "Ajax Amsterdam",
+      "home_position": 9,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-01-17",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-08-17",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2025-02-23",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-09-21",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-04-04",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2024-01-14",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        }
+      ],
+      "n": 6,
+      "gsis_n": 6,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Ajax Amsterdam",
+          "wins": 2,
+          "draws": 4,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-17",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-01-17 · 2–2",
+      "last_age_days": 337,
+      "newest": "2026-01-17",
+      "oldest": "2024-01-14",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ned-eredivisie-vrouwen",
+      "league": "Eredivisie Vrouwen",
+      "country": "Netherlands",
+      "women": true,
+      "start": "2026-12-20T15:45Z",
+      "home": "Ajax Amsterdam",
+      "away": "FC Utrecht",
+      "home_position": 2,
+      "away_position": 10,
+      "scores": [
+        {
+          "date": "2026-08-16",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-03-15",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Ajax Amsterdam",
+          "wins": 2,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-08-16 · 1–0",
+      "last_age_days": 126,
+      "newest": "2026-08-16",
+      "oldest": "2026-03-15",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "ned-eredivisie-vrouwen",
+      "league": "Eredivisie Vrouwen",
+      "country": "Netherlands",
+      "women": true,
+      "start": "2026-12-20T15:45Z",
+      "home": "Heerenveen",
+      "away": "De Graafschap",
+      "home_position": 7,
+      "away_position": 4,
+      "scores": [
+        {
+          "date": "2026-08-23",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "De Graafschap",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-08-23 · 0–1",
+      "last_age_days": 119,
+      "newest": "2026-08-23",
+      "oldest": "2026-08-23",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "eng-national-league",
+      "league": "National League",
+      "country": "England",
+      "women": false,
+      "start": "2026-12-20T16:00Z",
+      "home": "Carlisle United",
+      "away": "Aldershot Town",
+      "home_position": 4,
+      "away_position": 11,
+      "scores": [
+        {
+          "date": "2026-10-03",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-03-10",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-13",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-03",
+      "archive_to": "2026-10-03",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Carlisle United",
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-03 · 3–1",
+      "last_age_days": 78,
+      "newest": "2026-10-03",
+      "oldest": "2025-09-13",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "ita-serie-b",
+      "league": "Serie B",
+      "country": "Italy",
+      "women": false,
+      "start": "2026-12-20T16:15Z",
+      "home": "Palermo",
+      "away": "Virtus Entella",
+      "home_position": 1,
+      "away_position": 18,
+      "scores": [
+        {
+          "date": "2026-02-14",
+          "a": 3,
+          "b": 0,
+          "score": "3:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-22",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Palermo",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-11-22",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-02-14 · 3–0",
+      "last_age_days": 309,
+      "newest": "2026-02-14",
+      "oldest": "2025-11-22",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
+      "women": false,
+      "start": "2026-12-20T16:30Z",
+      "home": "OFI Crete",
+      "away": "Kalamata",
+      "home_position": 6,
+      "away_position": 7,
+      "scores": [
+        {
+          "date": "2026-10-18",
+          "a": 3,
+          "b": 4,
+          "score": "3:4",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-10-18",
+      "archive_to": "2026-10-18",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Kalamata",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-10-18 · 3–4",
+      "last_age_days": 63,
+      "newest": "2026-10-18",
+      "oldest": "2026-10-18",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "gre-super-league",
+      "league": "Greek Super League",
+      "country": "Greece",
+      "women": false,
+      "start": "2026-12-20T17:30Z",
+      "home": "Aris",
+      "away": "AEK Athens",
+      "home_position": 5,
+      "away_position": 3,
+      "scores": [
+        {
+          "date": "2026-09-05",
+          "a": 0,
+          "b": 5,
+          "score": "0:5",
+          "result": "W"
+        },
+        {
+          "date": "2026-08-15",
+          "a": 0,
+          "b": 5,
+          "score": "0:5",
+          "result": "W"
+        },
+        {
+          "date": "2026-01-11",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-11-23",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-03-09",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-11-30",
+          "a": 0,
+          "b": 4,
+          "score": "0:4",
+          "result": "W"
+        },
+        {
+          "date": "2024-04-21",
+          "a": 1,
+          "b": 2,
+          "score": "1:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-04-14",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2024-03-03",
+          "a": 3,
+          "b": 3,
+          "score": "3:3",
+          "result": "D"
+        }
+      ],
+      "n": 9,
+      "gsis_n": 9,
+      "archive_n": 0,
+      "archive_sources": [
+        "football-data-co-uk"
+      ],
+      "archive_from": "2026-09-05",
+      "archive_to": "2026-09-05",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "AEK Athens",
+          "wins": 6,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-01-11",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-09-05 · 0–5",
+      "last_age_days": 106,
+      "newest": "2026-09-05",
+      "oldest": "2024-03-03",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "esp-la-liga",
+      "league": "La Liga",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-20T17:30Z",
+      "home": "Alavés",
+      "away": "Elche",
+      "home_position": 9,
+      "away_position": 19,
+      "scores": [
+        {
+          "date": "2026-05-09",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        },
+        {
+          "date": "2025-10-05",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Alavés",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-05-09",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-05-09 · 1–1",
+      "last_age_days": 225,
+      "newest": "2026-05-09",
+      "oldest": "2025-10-05",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "esp-la-liga",
+      "league": "La Liga",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-20T17:30Z",
+      "home": "Getafe",
+      "away": "Levante",
+      "home_position": 18,
+      "away_position": 17,
+      "scores": [
+        {
+          "date": "2026-04-13",
+          "a": 0,
+          "b": 1,
+          "score": "0:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-09-27",
+          "a": 1,
+          "b": 1,
+          "score": "1:1",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Levante",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-09-27",
+            "score": "1–1",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-13 · 0–1",
+      "last_age_days": 251,
+      "newest": "2026-04-13",
+      "oldest": "2025-09-27",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "esp-la-liga-2",
+      "league": "La Liga 2",
+      "country": "Spain",
+      "women": false,
+      "start": "2026-12-20T17:30Z",
+      "home": "FC Andorra",
+      "away": "Cádiz",
+      "home_position": 18,
+      "away_position": 21,
+      "scores": [
+        {
+          "date": "2026-04-12",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-02",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        }
+      ],
+      "n": 2,
+      "gsis_n": 2,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "FC Andorra",
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-11-02",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-04-12 · 1–0",
+      "last_age_days": 252,
+      "newest": "2026-04-12",
+      "oldest": "2025-11-02",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
+      "code": "bel-pro-league",
+      "league": "Belgian Pro League",
+      "country": "Belgium",
+      "women": false,
+      "start": "2026-12-20T18:15Z",
+      "home": "KVC Westerlo",
+      "away": "KAA Gent",
+      "home_position": 13,
+      "away_position": 4,
+      "scores": [
+        {
+          "date": "2025-12-27",
+          "a": 0,
+          "b": 2,
+          "score": "0:2",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-22",
+          "a": 0,
+          "b": 0,
+          "score": "0:0",
+          "result": "D"
+        },
+        {
+          "date": "2024-12-01",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2024-08-18",
+          "a": 1,
+          "b": 4,
+          "score": "1:4",
+          "result": "W"
+        },
+        {
+          "date": "2024-04-27",
+          "a": 2,
+          "b": 3,
+          "score": "2:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-04-07",
+          "a": 0,
+          "b": 3,
+          "score": "0:3",
+          "result": "W"
+        },
+        {
+          "date": "2024-01-27",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        }
+      ],
+      "n": 7,
+      "gsis_n": 7,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "KAA Gent",
+          "wins": 4,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2025-11-22",
+            "score": "0–0",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2025-12-27 · 0–2",
+      "last_age_days": 358,
+      "newest": "2025-12-27",
+      "oldest": "2024-01-27",
       "competition_only": true,
       "reliable": true
     }
