@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-15T10:23:10.862523+00:00",
+  "generated_at": "2026-12-15T14:53:23.965119+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-15T10:22:03.254960+00:00",
+        "updated_at": "2026-12-15T14:52:27.463877+00:00",
         "matches": 9213,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,127 +36,20 @@
     "to": "2026-12-14"
   },
   "stats": {
-    "fixtures_total": 260,
-    "fixtures_with_h2h": 195,
+    "fixtures_total": 258,
+    "fixtures_with_h2h": 194,
     "unresolved": 0,
-    "qualifying": 100,
+    "qualifying": 99,
     "women": 15,
-    "both_sides": 9,
-    "thin": 61,
-    "reliable": 39,
+    "both_sides": 8,
+    "thin": 59,
+    "reliable": 40,
     "with_archive": 1,
     "archive_meetings": 1,
-    "countries": 18,
+    "countries": 19,
     "competitions": 30
   },
   "rows": [
-    {
-      "code": "ind-i-league",
-      "league": "I-League",
-      "country": "India",
-      "women": false,
-      "start": "2026-12-15T10:30Z",
-      "home": "Chanmari FC",
-      "away": "Gokulam Kerala FC",
-      "home_position": 4,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-02-27",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Chanmari FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-27",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Gokulam Kerala FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-27",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-02-27 · 0–0",
-      "last_age_days": 291,
-      "newest": "2026-02-27",
-      "oldest": "2026-02-27",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-15T14:50Z",
-      "home": "Al Hazem",
-      "away": "Al Qadsiah",
-      "home_position": 14,
-      "away_position": 3,
-      "scores": [
-        {
-          "date": "2026-05-14",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
-          "result": "W"
-        },
-        {
-          "date": "2026-01-18",
-          "a": 1,
-          "b": 5,
-          "score": "1:5",
-          "result": "W"
-        }
-      ],
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Al Qadsiah",
-          "wins": 2,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-05-14 · 0–2",
-      "last_age_days": 215,
-      "newest": "2026-05-14",
-      "oldest": "2026-01-18",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "sau-pro-league",
       "league": "Saudi Pro League",
@@ -4304,6 +4197,87 @@
       "last_age_days": 6,
       "newest": "2026-12-13",
       "oldest": "2024-06-09",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "slv-primera",
+      "league": "Salvadoran Primera División",
+      "country": "El Salvador",
+      "women": false,
+      "start": "2026-12-20T01:30Z",
+      "home": "CD FAS",
+      "away": "Internacional Santa Tecla",
+      "home_position": 3,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-11-12",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2026-09-17",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2026-04-16",
+          "a": 2,
+          "b": 2,
+          "score": "2:2",
+          "result": "D"
+        },
+        {
+          "date": "2026-02-19",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        },
+        {
+          "date": "2025-11-02",
+          "a": 2,
+          "b": 0,
+          "score": "2:0",
+          "result": "W"
+        },
+        {
+          "date": "2025-08-31",
+          "a": 3,
+          "b": 1,
+          "score": "3:1",
+          "result": "W"
+        }
+      ],
+      "n": 6,
+      "gsis_n": 6,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "CD FAS",
+          "wins": 3,
+          "draws": 3,
+          "losses": 0,
+          "last_nonwin": {
+            "date": "2026-11-12",
+            "score": "2–2",
+            "result": "D"
+          }
+        }
+      ],
+      "last": "2026-11-12 · 2–2",
+      "last_age_days": 38,
+      "newest": "2026-11-12",
+      "oldest": "2025-08-31",
       "competition_only": true,
       "reliable": true
     },
