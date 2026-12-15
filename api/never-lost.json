@@ -1,16 +1,16 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-14T21:28:44.213326+00:00",
+  "generated_at": "2026-12-15T10:23:10.862523+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
     "from": "2023-08-04",
-    "to": "2026-12-14",
+    "to": "2026-12-15",
     "gsis_from": "2024-01-01",
-    "gsis_to": "2026-12-14",
+    "gsis_to": "2026-12-15",
     "archive_from": "2023-08-04",
-    "archive_to": "2026-12-09"
+    "archive_to": "2026-12-14"
   },
   "archive_coverage": {
     "sources": [
@@ -20,89 +20,36 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-14T21:27:46.223735+00:00",
-        "matches": 9034,
+        "updated_at": "2026-12-15T10:22:03.254960+00:00",
+        "matches": 9213,
         "teams": 388,
         "resolved_teams": 388,
         "competitions": 21,
         "seasons": 4,
         "from": "2023-08-04",
-        "to": "2026-12-09"
+        "to": "2026-12-14"
       }
     ],
-    "matches": 9034,
+    "matches": 9213,
     "resolved_entities": 388,
     "from": "2023-08-04",
-    "to": "2026-12-09"
+    "to": "2026-12-14"
   },
   "stats": {
-    "fixtures_total": 262,
-    "fixtures_with_h2h": 196,
+    "fixtures_total": 260,
+    "fixtures_with_h2h": 195,
     "unresolved": 0,
-    "qualifying": 101,
-    "women": 16,
+    "qualifying": 100,
+    "women": 15,
     "both_sides": 9,
-    "thin": 62,
+    "thin": 61,
     "reliable": 39,
     "with_archive": 1,
     "archive_meetings": 1,
-    "countries": 19,
-    "competitions": 31
+    "countries": 18,
+    "competitions": 30
   },
   "rows": [
-    {
-      "code": "mex-liga-mx-femenil",
-      "league": "Liga MX Femenil",
-      "country": "Mexico",
-      "women": true,
-      "start": "2026-12-15T01:00Z",
-      "home": "América",
-      "away": "Pumas UNAM",
-      "home_position": 1,
-      "away_position": 9,
-      "scores": [
-        {
-          "date": "2026-12-12",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2026-09-05",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        }
-      ],
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "América",
-          "wins": 1,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-12-12",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-12-12 · 2–2",
-      "last_age_days": 3,
-      "newest": "2026-12-12",
-      "oldest": "2026-09-05",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "ind-i-league",
       "league": "I-League",
@@ -215,7 +162,7 @@
       "league": "Saudi Pro League",
       "country": "Saudi Arabia",
       "women": false,
-      "start": "2026-12-15T17:30Z",
+      "start": "2026-12-15T17:00Z",
       "home": "Al Ahli",
       "away": "Al Ettifaq",
       "home_position": 4,
@@ -568,6 +515,48 @@
       "reliable": false
     },
     {
+      "code": "sau-pro-league",
+      "league": "Saudi Pro League",
+      "country": "Saudi Arabia",
+      "women": false,
+      "start": "2026-12-16T16:00Z",
+      "home": "Al Fayha",
+      "away": "Al Nassr",
+      "home_position": 12,
+      "away_position": 2,
+      "scores": [
+        {
+          "date": "2026-02-28",
+          "a": 1,
+          "b": 3,
+          "score": "1:3",
+          "result": "W"
+        }
+      ],
+      "n": 1,
+      "gsis_n": 1,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "away",
+          "team": "Al Nassr",
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-02-28 · 1–3",
+      "last_age_days": 291,
+      "newest": "2026-02-28",
+      "oldest": "2026-02-28",
+      "competition_only": true,
+      "reliable": false
+    },
+    {
       "code": "gre-super-league",
       "league": "Greek Super League",
       "country": "Greece",
@@ -640,48 +629,6 @@
       "oldest": "2024-01-21",
       "competition_only": true,
       "reliable": true
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-16T17:30Z",
-      "home": "Al Fayha",
-      "away": "Al Nassr",
-      "home_position": 12,
-      "away_position": 2,
-      "scores": [
-        {
-          "date": "2026-02-28",
-          "a": 1,
-          "b": 3,
-          "score": "1:3",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Al Nassr",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-02-28 · 1–3",
-      "last_age_days": 291,
-      "newest": "2026-02-28",
-      "oldest": "2026-02-28",
-      "competition_only": true,
-      "reliable": false
     },
     {
       "code": "sau-pro-league",
@@ -849,7 +796,7 @@
       "start": "2026-12-18T19:00Z",
       "home": "De Graafschap",
       "away": "Heracles Almelo",
-      "home_position": 9,
+      "home_position": 10,
       "away_position": 1,
       "scores": [
         {
@@ -979,8 +926,8 @@
       "start": "2026-12-18T19:00Z",
       "home": "MVV Maastricht",
       "away": "TOP Oss",
-      "home_position": 11,
-      "away_position": 10,
+      "home_position": 12,
+      "away_position": 11,
       "scores": [
         {
           "date": "2026-10-03",
@@ -1114,7 +1061,7 @@
       "home": "RKC Waalwijk",
       "away": "Jong Ajax",
       "home_position": 6,
-      "away_position": 8,
+      "away_position": 9,
       "scores": [
         {
           "date": "2026-09-11",
@@ -2783,7 +2730,7 @@
       "home": "Valencia",
       "away": "Espanyol",
       "home_position": 15,
-      "away_position": 14,
+      "away_position": 13,
       "scores": [
         {
           "date": "2026-01-24",
@@ -5612,7 +5559,7 @@
       "home": "OFI Crete",
       "away": "Kalamata",
       "home_position": 6,
-      "away_position": 7,
+      "away_position": 8,
       "scores": [
         {
           "date": "2026-10-18",
@@ -5865,7 +5812,7 @@
       "start": "2026-12-20T17:30Z",
       "home": "FC Andorra",
       "away": "Cádiz",
-      "home_position": 18,
+      "home_position": 16,
       "away_position": 21,
       "scores": [
         {
