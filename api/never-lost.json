@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-16T09:06:47.700713+00:00",
+  "generated_at": "2026-12-16T15:40:02.358296+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-16T09:05:44.085975+00:00",
+        "updated_at": "2026-12-16T15:39:05.405693+00:00",
         "matches": 9213,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,157 +36,20 @@
     "to": "2026-12-14"
   },
   "stats": {
-    "fixtures_total": 246,
-    "fixtures_with_h2h": 188,
+    "fixtures_total": 239,
+    "fixtures_with_h2h": 181,
     "unresolved": 0,
-    "qualifying": 95,
+    "qualifying": 92,
     "women": 15,
     "both_sides": 8,
-    "thin": 56,
+    "thin": 53,
     "reliable": 39,
     "with_archive": 1,
     "archive_meetings": 1,
-    "countries": 19,
-    "competitions": 30
+    "countries": 18,
+    "competitions": 29
   },
   "rows": [
-    {
-      "code": "ind-isl",
-      "league": "Indian Super League",
-      "country": "India",
-      "women": false,
-      "start": "2026-12-16T11:30Z",
-      "home": "Chennaiyin FC",
-      "away": "Inter Kashi",
-      "home_position": 4,
-      "away_position": 13,
-      "scores": [
-        {
-          "date": "2026-04-07",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Inter Kashi",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-04-07 · 1–2",
-      "last_age_days": 253,
-      "newest": "2026-04-07",
-      "oldest": "2026-04-07",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "ind-isl",
-      "league": "Indian Super League",
-      "country": "India",
-      "women": false,
-      "start": "2026-12-16T14:00Z",
-      "home": "Odisha FC",
-      "away": "Sporting Club Delhi",
-      "home_position": 11,
-      "away_position": 9,
-      "scores": [
-        {
-          "date": "2026-05-08",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Odisha FC",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-05-08 · 2–1",
-      "last_age_days": 222,
-      "newest": "2026-05-08",
-      "oldest": "2026-05-08",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-16T14:30Z",
-      "home": "Al Fateh",
-      "away": "Al Kholood",
-      "home_position": 17,
-      "away_position": 9,
-      "scores": [
-        {
-          "date": "2026-05-21",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        },
-        {
-          "date": "2026-01-20",
-          "a": 2,
-          "b": 5,
-          "score": "2:5",
-          "result": "W"
-        }
-      ],
-      "n": 2,
-      "gsis_n": 2,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Al Kholood",
-          "wins": 1,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-05-21",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-05-21 · 0–0",
-      "last_age_days": 209,
-      "newest": "2026-05-21",
-      "oldest": "2026-01-20",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "sau-pro-league",
       "league": "Saudi Pro League",
