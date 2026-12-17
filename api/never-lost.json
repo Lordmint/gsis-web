@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T11:15:39.195777+00:00",
+  "generated_at": "2026-12-17T18:07:31.427909+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-17T11:14:52.604616+00:00",
+        "updated_at": "2026-12-17T18:06:40.154216+00:00",
         "matches": 9220,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,62 +36,20 @@
     "to": "2026-12-16"
   },
   "stats": {
-    "fixtures_total": 232,
-    "fixtures_with_h2h": 175,
+    "fixtures_total": 227,
+    "fixtures_with_h2h": 172,
     "unresolved": 0,
-    "qualifying": 91,
+    "qualifying": 90,
     "women": 16,
     "both_sides": 8,
-    "thin": 53,
+    "thin": 52,
     "reliable": 38,
     "with_archive": 1,
     "archive_meetings": 1,
-    "countries": 19,
-    "competitions": 30
+    "countries": 18,
+    "competitions": 29
   },
   "rows": [
-    {
-      "code": "sau-pro-league",
-      "league": "Saudi Pro League",
-      "country": "Saudi Arabia",
-      "women": false,
-      "start": "2026-12-17T14:45Z",
-      "home": "Al Riyadh",
-      "away": "Al Ittihad",
-      "home_position": 15,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-03-13",
-          "a": 3,
-          "b": 1,
-          "score": "3:1",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Al Riyadh",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-03-13 · 3–1",
-      "last_age_days": 279,
-      "newest": "2026-03-13",
-      "oldest": "2026-03-13",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "tur-super-lig",
       "league": "Süper Lig",

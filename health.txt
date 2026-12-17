@@ -312,7 +312,7 @@ Wikipedia data validation (results grid vs standings table):
       RFS: grid(P33 W27 D4 L2 GF83 GA21) vs standings (P35 W28 D5 L2 GF87 GA24)
       Riga: grid(P34 W25 D7 L2 GF92 GA30) vs standings (P35 W25 D8 L2 GF95 GA33)
       Daugavpils: grid(P34 W13 D9 L12 GF40 GA37) vs standings (P36 W14 D10 L12 GF43 GA38)
-  azr-premier-league: OK | teams=12 matches=88 checked=12 issues=0
+  azr-premier-league: OK | teams=12 matches=90 checked=12 issues=0
   arm-premier-league: MISMATCH | teams=12 matches=92 checked=12 issues=10
       Noah: grid(P16 W14 D1 L1 GF38 GA11) vs standings (P17 W15 D1 L1 GF42 GA11)
       Pyunik: grid(P16 W10 D6 L0 GF33 GA12) vs standings (P17 W11 D6 L0 GF38 GA12)
@@ -440,10 +440,10 @@ Wikipedia data validation (results grid vs standings table):
       Zamalek: grid(P5 W4 D1 L0 GF8 GA1) vs standings (P9 W7 D1 L1 GF13 GA5)
       Al Ahly: grid(P5 W4 D1 L0 GF9 GA3) vs standings (P9 W6 D2 L1 GF15 GA8)
   zim-premier-league: no validation data
-  mar-botola: MISMATCH | teams=16 matches=48 checked=16 issues=15
-      Wydad AC: grid(P7 W4 D2 L1 GF9 GA3) vs standings (P8 W5 D2 L1 GF12 GA4)
-      COD Meknes: grid(P7 W4 D2 L1 GF10 GA4) vs standings (P8 W5 D2 L1 GF11 GA4)
-      KAC Marrakech: grid(P5 W5 D0 L0 GF7 GA2) vs standings (P8 W5 D1 L2 GF10 GA8)
+  mar-botola: MISMATCH | teams=16 matches=48 checked=16 issues=16
+      COD Meknes: grid(P7 W4 D2 L1 GF10 GA4) vs standings (P9 W6 D2 L1 GF14 GA6)
+      KAC Marrakech: grid(P5 W5 D0 L0 GF7 GA2) vs standings (P9 W6 D1 L2 GF11 GA8)
+      Wydad AC: grid(P7 W4 D2 L1 GF9 GA3) vs standings (P9 W4 D3 L2 GF10 GA7)
   rsa-premiership: OK | teams=16 matches=88 checked=16 issues=0
   ngr-npfl: MISMATCH | teams=20 matches=161 checked=20 issues=11
       Enugu Rangers: grid(P8 W7 D1 L0 GF13 GA4) vs standings (P17 W10 D5 L2 GF24 GA13)
@@ -467,7 +467,7 @@ Wikipedia data validation (results grid vs standings table):
       Al-Qadsiah: grid(P15 W11 D1 L3 GF40 GA14) vs standings (P16 W12 D1 L3 GF42 GA15)
       Neom: grid(P16 W8 D2 L6 GF22 GA17) vs standings (P16 W7 D2 L7 GF21 GA18)
       Al-Kholood: grid(P15 W6 D5 L4 GF27 GA30) vs standings (P16 W6 D5 L5 GF27 GA32)
-  ind-isl: OK | teams=14 matches=55 checked=13 issues=0
+  ind-isl: OK | teams=14 matches=57 checked=13 issues=0
   mys-super-league: OK | teams=12 matches=54 checked=12 issues=0
   sgp-premier-league: MISMATCH | teams=8 matches=28 checked=8 issues=5
       Tampines Rovers: grid(P6 W5 D1 L0 GF14 GA3) vs standings (P7 W6 D1 L0 GF19 GA3)
@@ -495,9 +495,9 @@ Wikipedia data validation (results grid vs standings table):
       Khonkaen United: grid(P8 W7 D1 L0 GF21 GA10) vs standings (P15 W10 D2 L3 GF28 GA17)
       Muangthong United: grid(P14 W6 D3 L5 GF19 GA17) vs standings (P15 W7 D3 L5 GF21 GA17)
       Phrae United: grid(P14 W6 D5 L3 GF17 GA12) vs standings (P15 W6 D5 L4 GF17 GA15)
-  idn-super-league: MISMATCH | teams=18 matches=112 checked=18 issues=15
+  idn-super-league: MISMATCH | teams=18 matches=114 checked=18 issues=15
+      Dewa United Banten: grid(P14 W9 D3 L2 GF29 GA15) vs standings (P15 W10 D3 L2 GF31 GA15)
       Persija: grid(P14 W10 D1 L3 GF28 GA10) vs standings (P15 W10 D2 L3 GF29 GA11)
-      Dewa United Banten: grid(P13 W8 D3 L2 GF27 GA14) vs standings (P14 W9 D3 L2 GF29 GA14)
       Madura United: grid(P14 W6 D3 L5 GF19 GA16) vs standings (P15 W7 D3 L5 GF21 GA16)
   qat-stars-league: OK | teams=12 matches=72 checked=12 issues=0
   uae-pro-league: MISMATCH | teams=14 matches=98 checked=14 issues=14
@@ -513,9 +513,9 @@ Wikipedia data validation (results grid vs standings table):
   kuw-premier: MISMATCH | teams=12 matches=19 checked=12 issues=12
       Kuwait: grid(P4 W3 D1 L0 GF11 GA3) vs standings (P10 W9 D1 L0 GF36 GA7)
       Qadsia: grid(P3 W2 D0 L1 GF5 GA2) vs standings (P10 W7 D1 L2 GF18 GA8)
-      Kazma: grid(P3 W2 D1 L0 GF6 GA3) vs standings (P10 W6 D2 L2 GF19 GA11)
+      Al-Arabi: grid(P3 W0 D2 L1 GF7 GA8) vs standings (P11 W6 D3 L2 GF22 GA11)
   lbn-premier: no validation data
-  vnm-vleague: OK | teams=14 matches=78 checked=14 issues=0
+  vnm-vleague: OK | teams=14 matches=81 checked=14 issues=0
   vnm-vleague-2: MISMATCH | teams=14 matches=78 checked=14 issues=8
       Hung Yen: grid(P11 W8 D3 L0 GF31 GA8) vs standings (P12 W8 D3 L1 GF32 GA10)
       Becamex Ho Chi Minh City: grid(P11 W7 D3 L1 GF25 GA10) vs standings (P12 W8 D3 L1 GF26 GA10)
