@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-17T01:09:29.907032+00:00",
+  "generated_at": "2026-12-17T11:15:39.195777+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-17T01:08:28.041085+00:00",
+        "updated_at": "2026-12-17T11:14:52.604616+00:00",
         "matches": 9220,
         "teams": 388,
         "resolved_teams": 388,
@@ -3714,62 +3714,6 @@
       "reliable": true
     },
     {
-      "code": "arg-primera-b-metropolitana",
-      "league": "Primera B Metropolitana",
-      "country": "Argentina",
-      "women": false,
-      "start": "2026-12-19T21:00Z",
-      "home": "Arsenal Sarandi",
-      "away": "Camioneros",
-      "home_position": 2,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-12-13",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2026-10-24",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        },
-        {
-          "date": "2026-06-13",
-          "a": 2,
-          "b": 1,
-          "score": "2:1",
-          "result": "W"
-        }
-      ],
-      "n": 3,
-      "gsis_n": 3,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Arsenal Sarandi",
-          "wins": 3,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-12-13 · 1–0",
-      "last_age_days": 6,
-      "newest": "2026-12-13",
-      "oldest": "2026-06-13",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
       "code": "slv-primera",
       "league": "Salvadoran Primera División",
       "country": "El Salvador",
@@ -5485,6 +5429,62 @@
       "last_age_days": 358,
       "newest": "2025-12-27",
       "oldest": "2024-01-27",
+      "competition_only": true,
+      "reliable": true
+    },
+    {
+      "code": "arg-primera-b-metropolitana",
+      "league": "Primera B Metropolitana",
+      "country": "Argentina",
+      "women": false,
+      "start": "2026-12-20T20:00Z",
+      "home": "Arsenal Sarandi",
+      "away": "Camioneros",
+      "home_position": 2,
+      "away_position": 5,
+      "scores": [
+        {
+          "date": "2026-12-13",
+          "a": 1,
+          "b": 0,
+          "score": "1:0",
+          "result": "W"
+        },
+        {
+          "date": "2026-10-24",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        },
+        {
+          "date": "2026-06-13",
+          "a": 2,
+          "b": 1,
+          "score": "2:1",
+          "result": "W"
+        }
+      ],
+      "n": 3,
+      "gsis_n": 3,
+      "archive_n": 0,
+      "archive_sources": [],
+      "archive_from": "",
+      "archive_to": "",
+      "qualifying": [
+        {
+          "side": "home",
+          "team": "Arsenal Sarandi",
+          "wins": 3,
+          "draws": 0,
+          "losses": 0,
+          "last_nonwin": null
+        }
+      ],
+      "last": "2026-12-13 · 1–0",
+      "last_age_days": 7,
+      "newest": "2026-12-13",
+      "oldest": "2026-06-13",
       "competition_only": true,
       "reliable": true
     }
