@@ -92,7 +92,7 @@ Competitions:
   geo-erovnuli-2: ok (resumed: already completed this snapshot) | entities=10 events=13
   ltu-toplyga: ok (resumed: already completed this snapshot) | entities=10 events=72
   ltu-pirma-lyga: ok (resumed: already completed this snapshot) | entities=16 events=2
-  mkd-first-league: ok | entities=10 events=54
+  mkd-first-league: ok | entities=10 events=90
   mkd-second-league: ok (resumed: already completed this snapshot) | entities=14 events=70
   mne-first-league: ok (resumed: already completed this snapshot) | entities=10 events=13
   mne-second-league: ok (resumed: already completed this snapshot) | entities=10 events=14
@@ -187,9 +187,9 @@ Competitions:
 Wikipedia data validation (results grid vs standings table):
   eng-premier-league: OK | teams=20 matches=150 checked=20 issues=0
   eng-championship: OK | teams=24 matches=252 checked=24 issues=0
-  eng-league-one: OK | teams=24 matches=219 checked=24 issues=0
+  eng-league-one: OK | teams=24 matches=220 checked=24 issues=0
   eng-league-two: OK | teams=24 matches=227 checked=24 issues=0
-  eng-national-league: OK | teams=24 matches=255 checked=24 issues=0
+  eng-national-league: OK | teams=24 matches=256 checked=24 issues=0
   eng-wsl: OK | teams=14 matches=84 checked=14 issues=0
   esp-la-liga: MISMATCH | teams=20 matches=138 checked=20 issues=18
       Barcelona: grid(P15 W14 D0 L1 GF57 GA15) vs standings (P17 W16 D0 L1 GF68 GA18)
@@ -199,23 +199,23 @@ Wikipedia data validation (results grid vs standings table):
       Castellón: grid(P17 W12 D4 L1 GF30 GA6) vs standings (P18 W13 D4 L1 GF34 GA6)
       Almería: grid(P17 W11 D3 L3 GF32 GA18) vs standings (P18 W12 D3 L3 GF33 GA18)
       Granada: grid(P17 W8 D5 L4 GF23 GA18) vs standings (P18 W9 D5 L4 GF25 GA18)
-  esp-primera-rfef: MISMATCH | teams=20 matches=134 checked=20 issues=18
+  esp-primera-rfef: MISMATCH | teams=20 matches=135 checked=20 issues=18
       Lugo: grid(P14 W10 D2 L2 GF24 GA13) vs standings (P16 W11 D3 L2 GF26 GA14)
-      UD Logroñés: grid(P15 W8 D4 L3 GF27 GA18) vs standings (P16 W8 D5 L3 GF28 GA19)
+      UD Logroñés: grid(P16 W9 D4 L3 GF30 GA18) vs standings (P17 W9 D5 L3 GF31 GA19)
       Bilbao Athletic: grid(P6 W3 D2 L1 GF10 GA7) vs standings (P16 W8 D4 L4 GF24 GA16)
   esp-liga-f: MISMATCH | teams=16 matches=106 checked=16 issues=7
       Tenerife: grid(P13 W6 D2 L5 GF18 GA19) vs standings (P14 W6 D3 L5 GF18 GA19)
       Madrid CFF: grid(P13 W5 D3 L5 GF20 GA32) vs standings (P14 W6 D3 L5 GF22 GA33)
       Logroño United: grid(P13 W6 D1 L6 GF18 GA17) vs standings (P14 W6 D2 L6 GF20 GA19)
-  ita-serie-a: OK | teams=20 matches=150 checked=20 issues=0
+  ita-serie-a: OK | teams=20 matches=152 checked=20 issues=0
   ita-serie-b: OK | teams=20 matches=160 checked=20 issues=0
   ita-serie-c: grid empty (season not started) | teams=20
-  ger-bundesliga: MISMATCH | teams=18 matches=104 checked=18 issues=12
+  ger-bundesliga: MISMATCH | teams=18 matches=105 checked=18 issues=12
       Borussia Dortmund: grid(P12 W9 D3 L0 GF22 GA9) vs standings (P13 W9 D3 L1 GF23 GA11)
       Bayer Leverkusen: grid(P6 W5 D0 L1 GF17 GA6) vs standings (P13 W9 D1 L3 GF32 GA19)
       SC Freiburg: grid(P12 W8 D2 L2 GF27 GA13) vs standings (P13 W8 D3 L2 GF28 GA14)
-  ger-2-bundesliga: OK | teams=18 matches=135 checked=18 issues=0
-  ger-3-liga: MISMATCH | teams=20 matches=161 checked=20 issues=10
+  ger-2-bundesliga: OK | teams=18 matches=137 checked=18 issues=0
+  ger-3-liga: MISMATCH | teams=20 matches=162 checked=20 issues=10
       Rot-Weiss Essen: grid(P16 W11 D3 L2 GF27 GA14) vs standings (P17 W12 D3 L2 GF29 GA14)
       MSV Duisburg: grid(P16 W11 D2 L3 GF38 GA20) vs standings (P17 W12 D2 L3 GF41 GA22)
       TSG Hoffenheim II: grid(P8 W5 D1 L2 GF18 GA9) vs standings (P17 W8 D1 L8 GF28 GA24)
@@ -228,8 +228,12 @@ Wikipedia data validation (results grid vs standings table):
       Lyon: grid(P10 W10 D0 L0 GF55 GA8) vs standings (P11 W11 D0 L0 GF60 GA8)
       Paris FC: grid(P9 W7 D1 L1 GF23 GA11) vs standings (P10 W8 D1 L1 GF28 GA12)
       Marseille: grid(P5 W3 D1 L1 GF6 GA5) vs standings (P11 W4 D4 L3 GF13 GA20)
-  ned-eredivisie: OK | teams=18 matches=142 checked=18 issues=0
-  ned-eerste-divisie: OK | teams=20 matches=190 checked=20 issues=0
+  ned-eredivisie: MISMATCH | teams=18 matches=143 checked=18 issues=2
+      Telstar: grid(P17 W3 D5 L9 GF23 GA34) vs standings (P17 W3 D5 L9 GF23 GA35)
+      Willem II: grid(P17 W1 D5 L11 GF14 GA45) vs standings (P17 W1 D5 L11 GF15 GA45)
+  ned-eerste-divisie: GRID-LAG (1 round(s) behind) | teams=20 matches=197 checked=20 issues=2
+      Jong PSV: grid(P19 W6 D5 L8 GF28 GA34) vs standings (P20 W6 D5 L9 GF29 GA36)
+      Eindhoven: grid(P19 W6 D2 L11 GF24 GA40) vs standings (P20 W7 D2 L11 GF26 GA41)
   ned-eredivisie-vrouwen: OK | teams=10 matches=55 checked=10 issues=0
   por-primeira-liga: MISMATCH | teams=18 matches=126 checked=18 issues=2
       Estrela da Amadora: grid(P15 W3 D5 L7 GF22 GA28) vs standings (P14 W3 D5 L6 GF21 GA26)
@@ -253,10 +257,10 @@ Wikipedia data validation (results grid vs standings table):
       Lugano: grid(P16 W13 D2 L1 GF41 GA18) vs standings (P17 W13 D3 L1 GF43 GA20)
       Young Boys: grid(P16 W12 D3 L1 GF49 GA26) vs standings (P17 W12 D4 L1 GF51 GA28)
       Sion: grid(P16 W10 D2 L4 GF35 GA22) vs standings (P17 W10 D3 L4 GF36 GA23)
-  sui-challenge-league: MISMATCH | teams=10 matches=82 checked=10 issues=5
-      Winterthur: grid(P16 W9 D4 L3 GF37 GA16) vs standings (P17 W10 D4 L3 GF40 GA16)
+  sui-challenge-league: MISMATCH | teams=10 matches=86 checked=10 issues=5
+      Winterthur: grid(P17 W10 D4 L3 GF39 GA16) vs standings (P18 W11 D4 L3 GF42 GA16)
+      Wil: grid(P16 W5 D7 L4 GF28 GA28) vs standings (P18 W6 D7 L5 GF30 GA31)
       Xamax: grid(P16 W7 D3 L6 GF19 GA21) vs standings (P17 W7 D4 L6 GF20 GA22)
-      Wil: grid(P15 W5 D6 L4 GF27 GA27) vs standings (P17 W6 D6 L5 GF29 GA30)
   isr-premier-league: MISMATCH | teams=14 matches=99 checked=14 issues=3
       Hapoel Tel Aviv: grid(P15 W9 D3 L3 GF26 GA10) vs standings (P14 W9 D2 L3 GF26 GA10)
       Maccabi Netanya: grid(P14 W5 D6 L3 GF22 GA15) vs standings (P14 W6 D5 L3 GF24 GA14)
@@ -327,7 +331,7 @@ Wikipedia data validation (results grid vs standings table):
       Poltava: grid(P17 W7 D4 L6 GF23 GA18) vs standings (P18 W8 D4 L6 GF27 GA18)
   cze-first-league: OK | teams=16 matches=142 checked=16 issues=0
   cze-national-league: no validation data
-  rou-liga-1: MISMATCH | teams=16 matches=110 checked=16 issues=16
+  rou-liga-1: MISMATCH | teams=16 matches=111 checked=16 issues=16
       Universitatea Craiova: grid(P13 W9 D2 L2 GF32 GA9) vs standings (P18 W13 D3 L2 GF44 GA13)
       Rapid București: grid(P13 W8 D3 L2 GF21 GA13) vs standings (P19 W12 D5 L2 GF35 GA17)
       Dinamo București: grid(P14 W9 D3 L2 GF29 GA10) vs standings (P19 W12 D3 L4 GF38 GA15)
@@ -408,10 +412,9 @@ Wikipedia data validation (results grid vs standings table):
       Kauno Žalgiris: grid(P16 W7 D6 L3 GF31 GA14) vs standings (P32 W16 D10 L6 GF62 GA25)
       Sūduva: grid(P16 W5 D8 L3 GF17 GA14) vs standings (P32 W15 D11 L6 GF43 GA32)
       Žalgiris: grid(P16 W6 D3 L7 GF21 GA21) vs standings (P32 W16 D6 L10 GF51 GA36)
-  mkd-first-league: MISMATCH | teams=10 matches=54 checked=10 issues=10
-      Struga: grid(P14 W9 D2 L3 GF24 GA10) vs standings (P18 W13 D2 L3 GF38 GA11)
-      Vardar: grid(P14 W8 D3 L3 GF21 GA11) vs standings (P18 W11 D3 L4 GF27 GA14)
-      Shkëndija/ FK Iskra: grid(P6 W3 D2 L1 GF11 GA6) vs standings (P18 W10 D5 L3 GF33 GA15)
+  mkd-first-league: MISMATCH | teams=10 matches=90 checked=10 issues=2
+      Shkëndija: grid(P27 W14 D6 L7 GF41 GA28) vs standings (P18 W10 D5 L3 GF33 GA15)
+      Shkëndija 77: grid(P9 W1 D4 L4 GF4 GA10) vs standings (P18 W5 D5 L8 GF12 GA23)
   mkd-second-league: MISMATCH | teams=14 matches=70 checked=14 issues=14
       Ohrid: grid(P11 W9 D1 L1 GF23 GA5) vs standings (P13 W11 D1 L1 GF30 GA7)
       Pelister: grid(P12 W8 D4 L0 GF20 GA3) vs standings (P13 W9 D4 L0 GF26 GA4)
@@ -512,7 +515,7 @@ Wikipedia data validation (results grid vs standings table):
   jor-pro-league: OK | teams=10 matches=55 checked=10 issues=0
   jor-first-division: OK | teams=12 matches=66 checked=12 issues=0
   kuw-premier: MISMATCH | teams=12 matches=19 checked=12 issues=12
-      Kuwait: grid(P4 W3 D1 L0 GF11 GA3) vs standings (P11 W10 D1 L0 GF36 GA7)
+      Kuwait: grid(P4 W3 D1 L0 GF11 GA3) vs standings (P11 W10 D1 L0 GF39 GA9)
       Qadsia: grid(P3 W2 D0 L1 GF5 GA2) vs standings (P11 W8 D1 L2 GF22 GA10)
       Al-Arabi: grid(P3 W0 D2 L1 GF7 GA8) vs standings (P11 W6 D3 L2 GF22 GA11)
   lbn-premier: no validation data
