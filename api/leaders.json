@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:04:01+00:00",
+  "generated_at": "2026-12-18T10:50:35+00:00",
   "rows": [
     {
       "code": "can-northern-super-league",
@@ -634,9 +634,20 @@
       "points": "16",
       "form": "WWLDW",
       "second": {
+        "team": "Sydney FC",
+        "entity_id": 487,
+        "position": 2,
+        "played": 8,
+        "wins": 4,
+        "draws": 3,
+        "losses": 1,
+        "points": "15",
+        "form": "WWDDW"
+      },
+      "third": {
         "team": "Macarthur FC",
         "entity_id": 482,
-        "position": 2,
+        "position": 3,
         "played": 7,
         "wins": 4,
         "draws": 2,
@@ -644,22 +655,11 @@
         "points": "14",
         "form": "WWWLD"
       },
-      "third": {
-        "team": "Brisbane Roar FC",
-        "entity_id": 3278,
-        "position": 3,
-        "played": 6,
-        "wins": 4,
-        "draws": 2,
-        "losses": 0,
-        "points": "14",
-        "form": "WWDWD"
-      },
-      "lead": "2nd +2 pts · 3rd +2 pts · 1 in hand",
-      "gap_second": 2.0,
+      "lead": "2nd +1 pts · 3rd +2 pts",
+      "gap_second": 1.0,
       "gap_third": 2.0,
       "gender": "men",
-      "search": "a-league men australia 2026 wellington phoenix macarthur fc brisbane roar fc aus-a-league oceania"
+      "search": "a-league men australia 2026 wellington phoenix sydney fc macarthur fc aus-a-league oceania"
     },
     {
       "code": "aut-2-liga",
@@ -769,12 +769,12 @@
         "team": "Sabah",
         "entity_id": 1980,
         "position": 2,
-        "played": 14,
-        "wins": 9,
+        "played": 15,
+        "wins": 10,
         "draws": 4,
         "losses": 1,
-        "points": "31",
-        "form": "WWLDW"
+        "points": "34",
+        "form": "WWWLD"
       },
       "third": {
         "team": "Turan Tovuz",
@@ -787,8 +787,8 @@
         "points": "31",
         "form": "DWWWW"
       },
-      "lead": "2nd +5 pts · 1 in hand · 3rd +5 pts",
-      "gap_second": 5.0,
+      "lead": "2nd +2 pts · 3rd +5 pts",
+      "gap_second": 2.0,
       "gap_third": 5.0,
       "gender": "men",
       "search": "azerbaijan premier league azerbaijan 2026 neftçi sabah turan tovuz azr-premier-league europe"
@@ -2120,25 +2120,25 @@
       "region": "Europe",
       "level": "",
       "season": "2026",
-      "team": "Barnet",
-      "entity_id": 1404,
+      "team": "Salford City",
+      "entity_id": 1418,
       "position": 1,
-      "played": 18,
-      "wins": 10,
-      "draws": 6,
-      "losses": 2,
-      "points": "36",
-      "form": "WWLDW",
+      "played": 20,
+      "wins": 11,
+      "draws": 4,
+      "losses": 5,
+      "points": "37",
+      "form": "DWLLD",
       "second": {
-        "team": "Salford City",
-        "entity_id": 1418,
+        "team": "Barnet",
+        "entity_id": 1404,
         "position": 2,
-        "played": 19,
-        "wins": 11,
-        "draws": 3,
-        "losses": 5,
+        "played": 18,
+        "wins": 10,
+        "draws": 6,
+        "losses": 2,
         "points": "36",
-        "form": "WLLDD"
+        "form": "WWLDW"
       },
       "third": {
         "team": "Chesterfield",
@@ -2151,11 +2151,11 @@
         "points": "34",
         "form": "WWWWW"
       },
-      "lead": "2nd 0 pts · 3rd +2 pts",
-      "gap_second": 0.0,
-      "gap_third": 2.0,
+      "lead": "2nd +1 pts · 2 in hand · 3rd +3 pts · 1 in hand",
+      "gap_second": 1.0,
+      "gap_third": 3.0,
       "gender": "men",
-      "search": "english league two england 2026 barnet salford city chesterfield eng-league-two europe"
+      "search": "english league two england 2026 salford city barnet chesterfield eng-league-two europe"
     },
     {
       "code": "eng-premier-league",
@@ -2974,7 +2974,7 @@
         "draws": 7,
         "losses": 4,
         "points": "40",
-        "form": "WDWWD"
+        "form": "LWDWW"
       },
       "third": {
         "team": "Deportivo Mixco",
@@ -3096,7 +3096,7 @@
       "draws": 2,
       "losses": 2,
       "points": "38",
-      "form": "WWWLD",
+      "form": "DWWWL",
       "second": {
         "team": "Club Deportivo Marathón",
         "entity_id": 1348,
@@ -3106,7 +3106,7 @@
         "draws": 4,
         "losses": 2,
         "points": "34",
-        "form": "WLWWW"
+        "form": "DWLWW"
       },
       "third": {
         "team": "FC Motagua",
@@ -3311,22 +3311,22 @@
       "team": "Bengaluru FC",
       "entity_id": 413,
       "position": 1,
-      "played": 7,
+      "played": 8,
       "wins": 6,
-      "draws": 1,
+      "draws": 2,
       "losses": 0,
-      "points": "19",
-      "form": "WWWWD",
+      "points": "20",
+      "form": "DWWWW",
       "second": {
         "team": "Mohun Bagan Super Giant",
         "entity_id": 411,
         "position": 2,
-        "played": 9,
+        "played": 10,
         "wins": 6,
-        "draws": 1,
+        "draws": 2,
         "losses": 2,
-        "points": "19",
-        "form": "LDWWW"
+        "points": "20",
+        "form": "DLDWW"
       },
       "third": {
         "team": "NorthEast United FC",
@@ -3339,9 +3339,9 @@
         "points": "18",
         "form": "WLWDL"
       },
-      "lead": "2nd 0 pts · 3rd +1 pts",
+      "lead": "2nd 0 pts · 3rd +2 pts",
       "gap_second": 0.0,
-      "gap_third": 1.0,
+      "gap_third": 2.0,
       "gender": "men",
       "search": "indian super league india 2026 bengaluru fc mohun bagan super giant northeast united fc ind-isl asia"
     },
@@ -4165,21 +4165,21 @@
         "form": "WLW"
       },
       "third": {
-        "team": "Kazma",
-        "entity_id": 1654,
+        "team": "Al-Arabi",
+        "entity_id": 458,
         "position": 3,
-        "played": 10,
+        "played": 11,
         "wins": 6,
-        "draws": 2,
+        "draws": 3,
         "losses": 2,
-        "points": "20",
-        "form": "WWD"
+        "points": "21",
+        "form": "DLD"
       },
-      "lead": "2nd +6 pts · 3rd +8 pts",
+      "lead": "2nd +6 pts · 3rd +7 pts",
       "gap_second": 6.0,
-      "gap_third": 8.0,
+      "gap_third": 7.0,
       "gender": "men",
-      "search": "kuwait premier league kuwait 2026 kuwait qadsia kazma kuw-premier asia"
+      "search": "kuwait premier league kuwait 2026 kuwait qadsia al-arabi kuw-premier asia"
     },
     {
       "code": "lva-virsliga",
@@ -4760,42 +4760,42 @@
       "region": "Africa",
       "level": "",
       "season": "2026",
-      "team": "Wydad AC",
-      "entity_id": 2483,
+      "team": "COD Meknes",
+      "entity_id": 2486,
       "position": 1,
-      "played": 8,
-      "wins": 5,
+      "played": 9,
+      "wins": 6,
       "draws": 2,
       "losses": 1,
-      "points": "17",
-      "form": "WLWWW",
+      "points": "20",
+      "form": "WWWDW",
       "second": {
-        "team": "COD Meknes",
-        "entity_id": 2486,
-        "position": 2,
-        "played": 8,
-        "wins": 5,
-        "draws": 2,
-        "losses": 1,
-        "points": "17",
-        "form": "WWWDW"
-      },
-      "third": {
         "team": "KAC Marrakech",
         "entity_id": 2487,
-        "position": 3,
-        "played": 8,
-        "wins": 5,
+        "position": 2,
+        "played": 9,
+        "wins": 6,
         "draws": 1,
         "losses": 2,
-        "points": "16",
+        "points": "19",
         "form": "WWWWW"
       },
-      "lead": "2nd 0 pts · 3rd +1 pts",
-      "gap_second": 0.0,
-      "gap_third": 1.0,
+      "third": {
+        "team": "Wydad AC",
+        "entity_id": 2483,
+        "position": 3,
+        "played": 9,
+        "wins": 4,
+        "draws": 3,
+        "losses": 2,
+        "points": "15",
+        "form": "WLWWW"
+      },
+      "lead": "2nd +1 pts · 3rd +5 pts",
+      "gap_second": 1.0,
+      "gap_third": 5.0,
       "gender": "men",
-      "search": "botola pro morocco 2026 wydad ac cod meknes kac marrakech mar-botola africa"
+      "search": "botola pro morocco 2026 cod meknes kac marrakech wydad ac mar-botola africa"
     },
     {
       "code": "moz-mocambola",
@@ -5120,7 +5120,7 @@
       "draws": 2,
       "losses": 3,
       "points": "41",
-      "form": "WWWWL",
+      "form": "WWWWW",
       "second": {
         "team": "Vardar",
         "entity_id": 2154,
@@ -5133,21 +5133,21 @@
         "form": "WWLLW"
       },
       "third": {
-        "team": "Shkëndija",
-        "entity_id": 2150,
+        "team": "Shkëndija/ FK Iskra",
+        "entity_id": 3408,
         "position": 3,
         "played": 18,
         "wins": 10,
         "draws": 5,
         "losses": 3,
         "points": "35",
-        "form": "WDLWW"
+        "form": "DLWWD"
       },
       "lead": "2nd +5 pts · 3rd +6 pts",
       "gap_second": 5.0,
       "gap_third": 6.0,
       "gender": "men",
-      "search": "macedonian first football league north macedonia 2026 struga vardar shkëndija mkd-first-league europe"
+      "search": "macedonian first football league north macedonia 2026 struga vardar shkëndija/ fk iskra mkd-first-league europe"
     },
     {
       "code": "mkd-second-league",
@@ -5555,12 +5555,12 @@
       "team": "Lech Poznań",
       "entity_id": 252,
       "position": 1,
-      "played": 17,
+      "played": 18,
       "wins": 12,
-      "draws": 3,
+      "draws": 4,
       "losses": 2,
-      "points": "39",
-      "form": "DWLDW",
+      "points": "40",
+      "form": "DDWLD",
       "second": {
         "team": "Górnik Zabrze",
         "entity_id": 250,
@@ -5583,9 +5583,9 @@
         "points": "32",
         "form": "WDWLL"
       },
-      "lead": "2nd +1 pts · 3rd +7 pts",
-      "gap_second": 1.0,
-      "gap_third": 7.0,
+      "lead": "2nd +2 pts · 3rd +8 pts",
+      "gap_second": 2.0,
+      "gap_third": 8.0,
       "gender": "men",
       "search": "ekstraklasa poland 2026 lech poznań górnik zabrze legia warsaw pol-ekstraklasa europe"
     },
@@ -5992,25 +5992,25 @@
       "region": "Asia",
       "level": "",
       "season": "2026",
-      "team": "Al Nassr",
-      "entity_id": 1484,
+      "team": "Al Hilal",
+      "entity_id": 1482,
       "position": 1,
-      "played": 16,
+      "played": 15,
       "wins": 13,
       "draws": 1,
-      "losses": 2,
+      "losses": 1,
       "points": "40",
-      "form": "WWWWL",
+      "form": "WDWWW",
       "second": {
-        "team": "Al Hilal",
-        "entity_id": 1482,
+        "team": "Al Nassr",
+        "entity_id": 1484,
         "position": 2,
-        "played": 14,
-        "wins": 12,
+        "played": 16,
+        "wins": 13,
         "draws": 1,
-        "losses": 1,
-        "points": "37",
-        "form": "DWWWW"
+        "losses": 2,
+        "points": "40",
+        "form": "WWWWL"
       },
       "third": {
         "team": "Al Qadsiah",
@@ -6023,11 +6023,11 @@
         "points": "37",
         "form": "WWLWW"
       },
-      "lead": "2nd +3 pts · 2 in hand · 3rd +3 pts",
-      "gap_second": 3.0,
+      "lead": "2nd 0 pts · 3rd +3 pts",
+      "gap_second": 0.0,
       "gap_third": 3.0,
       "gender": "men",
-      "search": "saudi pro league saudi arabia 2026 al nassr al hilal al qadsiah sau-pro-league asia"
+      "search": "saudi pro league saudi arabia 2026 al hilal al nassr al qadsiah sau-pro-league asia"
     },
     {
       "code": "sco-championship",
@@ -7809,29 +7809,29 @@
         "team": "Cong An Hanoi",
         "entity_id": 1678,
         "position": 2,
-        "played": 10,
-        "wins": 6,
+        "played": 11,
+        "wins": 7,
         "draws": 3,
         "losses": 1,
-        "points": "21",
+        "points": "24",
         "form": "DWDWW"
       },
       "third": {
-        "team": "Song Lam Nghe An",
-        "entity_id": 1677,
+        "team": "Hanoi FC",
+        "entity_id": 1688,
         "position": 3,
         "played": 12,
-        "wins": 5,
-        "draws": 6,
-        "losses": 1,
-        "points": "21",
-        "form": "LWDDW"
+        "wins": 8,
+        "draws": 0,
+        "losses": 4,
+        "points": "24",
+        "form": "WWWWL"
       },
-      "lead": "2nd +6 pts · 2 in hand · 3rd +6 pts",
-      "gap_second": 6.0,
-      "gap_third": 6.0,
+      "lead": "2nd +3 pts · 1 in hand · 3rd +3 pts",
+      "gap_second": 3.0,
+      "gap_third": 3.0,
       "gender": "men",
-      "search": "v.league 1 vietnam 2026 thep xanh nam dinh cong an hanoi song lam nghe an vnm-vleague asia"
+      "search": "v.league 1 vietnam 2026 thep xanh nam dinh cong an hanoi hanoi fc vnm-vleague asia"
     },
     {
       "code": "vnm-vleague-2",
@@ -8058,10 +8058,10 @@
         "opponent_position": 24,
         "opponent_team_count": 24,
         "opponent_tier": "Unranked",
-        "opponent_strength": 17.7,
+        "opponent_strength": 17.8,
         "leader_is_home": false,
         "strength_gap": 58.9,
-        "reason": "Barnsley is Unranked (17.7 < 50) and #24 of 24 — bottom half",
+        "reason": "Barnsley is Unranked (17.8 < 50) and #24 of 24 — bottom half",
         "h2h": {
           "n": 4,
           "wins": 3,
@@ -8250,16 +8250,16 @@
         "leader": "Gokulam Kerala FC",
         "leader_entity_id": 2614,
         "leader_place": 2,
-        "leader_strength": 65.8,
+        "leader_strength": 66.7,
         "opponent": "Shillong Lajong FC",
         "opponent_entity_id": 1299,
         "opponent_position": 10,
         "opponent_team_count": 11,
         "opponent_tier": "Unranked",
-        "opponent_strength": 19.1,
+        "opponent_strength": 18.9,
         "leader_is_home": true,
-        "strength_gap": 46.8,
-        "reason": "Shillong Lajong FC is Unranked (19.1 < 50) and #10 of 11 — bottom half",
+        "strength_gap": 47.9,
+        "reason": "Shillong Lajong FC is Unranked (18.9 < 50) and #10 of 11 — bottom half",
         "h2h": {
           "n": 4,
           "wins": 1,
@@ -8283,16 +8283,16 @@
         "leader": "Gokulam Kerala FC",
         "leader_entity_id": 2614,
         "leader_place": 2,
-        "leader_strength": 65.8,
+        "leader_strength": 66.7,
         "opponent": "Shillong Lajong FC",
         "opponent_entity_id": 1299,
         "opponent_position": 10,
         "opponent_team_count": 11,
         "opponent_tier": "Unranked",
-        "opponent_strength": 19.1,
+        "opponent_strength": 18.9,
         "leader_is_home": true,
-        "strength_gap": 46.8,
-        "reason": "Shillong Lajong FC is Unranked (19.1 < 50) and #10 of 11 — bottom half",
+        "strength_gap": 47.9,
+        "reason": "Shillong Lajong FC is Unranked (18.9 < 50) and #10 of 11 — bottom half",
         "h2h": {
           "n": 4,
           "wins": 1,
