@@ -1,7 +1,7 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-18T10:51:32.552616+00:00",
+  "generated_at": "2026-12-18T17:54:44.170106+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-18T10:50:35.845344+00:00",
+        "updated_at": "2026-12-18T17:53:56.485390+00:00",
         "matches": 9220,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,136 +36,20 @@
     "to": "2026-12-16"
   },
   "stats": {
-    "fixtures_total": 224,
-    "fixtures_with_h2h": 170,
+    "fixtures_total": 217,
+    "fixtures_with_h2h": 168,
     "unresolved": 0,
-    "qualifying": 90,
+    "qualifying": 88,
     "women": 16,
     "both_sides": 8,
-    "thin": 52,
-    "reliable": 38,
+    "thin": 51,
+    "reliable": 37,
     "with_archive": 1,
     "archive_meetings": 1,
     "countries": 18,
     "competitions": 29
   },
   "rows": [
-    {
-      "code": "tur-super-lig",
-      "league": "Süper Lig",
-      "country": "Turkey",
-      "women": false,
-      "start": "2026-12-18T17:00Z",
-      "home": "Kasimpasa",
-      "away": "Fenerbahce",
-      "home_position": 6,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-02-23",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2025-09-21",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2025-02-16",
-          "a": 1,
-          "b": 3,
-          "score": "1:3",
-          "result": "W"
-        },
-        {
-          "date": "2024-09-15",
-          "a": 0,
-          "b": 2,
-          "score": "0:2",
-          "result": "W"
-        },
-        {
-          "date": "2024-02-24",
-          "a": 1,
-          "b": 2,
-          "score": "1:2",
-          "result": "W"
-        }
-      ],
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Fenerbahce",
-          "wins": 3,
-          "draws": 2,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-02-23",
-            "score": "1–1",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-02-23 · 1–1",
-      "last_age_days": 298,
-      "newest": "2026-02-23",
-      "oldest": "2024-02-24",
-      "competition_only": true,
-      "reliable": true
-    },
-    {
-      "code": "ita-serie-a",
-      "league": "Serie A",
-      "country": "Italy",
-      "women": false,
-      "start": "2026-12-18T17:30Z",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "home_position": 6,
-      "away_position": 1,
-      "scores": [
-        {
-          "date": "2024-03-16",
-          "a": 2,
-          "b": 3,
-          "score": "2:3",
-          "result": "W"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Lazio",
-          "wins": 1,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2024-03-16 · 2–3",
-      "last_age_days": 1007,
-      "newest": "2024-03-16",
-      "oldest": "2024-03-16",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "ned-eerste-divisie",
       "league": "Eerste Divisie",
