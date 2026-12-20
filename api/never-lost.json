@@ -1,14 +1,14 @@
 {
   "week": "2026-12-14",
   "week_end": "2026-12-20",
-  "generated_at": "2026-12-19T22:33:06.491343+00:00",
+  "generated_at": "2026-12-20T10:25:33.279109+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
     "from": "2023-08-04",
-    "to": "2026-12-19",
+    "to": "2026-12-20",
     "gsis_from": "2024-01-01",
-    "gsis_to": "2026-12-19",
+    "gsis_to": "2026-12-20",
     "archive_from": "2023-08-04",
     "archive_to": "2026-12-16"
   },
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-19T22:32:10.593292+00:00",
+        "updated_at": "2026-12-20T10:24:49.212384+00:00",
         "matches": 9220,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,101 +36,20 @@
     "to": "2026-12-16"
   },
   "stats": {
-    "fixtures_total": 74,
-    "fixtures_with_h2h": 57,
+    "fixtures_total": 70,
+    "fixtures_with_h2h": 55,
     "unresolved": 0,
-    "qualifying": 29,
+    "qualifying": 28,
     "women": 6,
     "both_sides": 3,
     "thin": 18,
-    "reliable": 11,
+    "reliable": 10,
     "with_archive": 0,
     "archive_meetings": 0,
-    "countries": 12,
-    "competitions": 17
+    "countries": 11,
+    "competitions": 16
   },
   "rows": [
-    {
-      "code": "slv-primera",
-      "league": "Salvadoran Primera División",
-      "country": "El Salvador",
-      "women": false,
-      "start": "2026-12-20T01:30Z",
-      "home": "CD FAS",
-      "away": "Internacional Santa Tecla",
-      "home_position": 3,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-11-12",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2026-09-17",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2026-04-16",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2026-02-19",
-          "a": 3,
-          "b": 1,
-          "score": "3:1",
-          "result": "W"
-        },
-        {
-          "date": "2025-11-02",
-          "a": 2,
-          "b": 0,
-          "score": "2:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-08-31",
-          "a": 3,
-          "b": 1,
-          "score": "3:1",
-          "result": "W"
-        }
-      ],
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "CD FAS",
-          "wins": 3,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-11-12",
-            "score": "2–2",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-11-12 · 2–2",
-      "last_age_days": 38,
-      "newest": "2026-11-12",
-      "oldest": "2025-08-31",
-      "competition_only": true,
-      "reliable": true
-    },
     {
       "code": "ned-eredivisie-vrouwen",
       "league": "Eredivisie Vrouwen",
@@ -140,7 +59,7 @@
       "home": "FC Twente",
       "away": "AZ Alkmaar",
       "home_position": 1,
-      "away_position": 5,
+      "away_position": 6,
       "scores": [
         {
           "date": "2026-09-27",
@@ -248,7 +167,7 @@
       "start": "2026-12-20T12:00Z",
       "home": "Manchester City",
       "away": "Everton",
-      "home_position": 2,
+      "home_position": 3,
       "away_position": 11,
       "scores": [
         {
@@ -290,7 +209,7 @@
       "start": "2026-12-20T12:00Z",
       "home": "Aberdeen",
       "away": "Celtic",
-      "home_position": 9,
+      "home_position": 10,
       "away_position": 2,
       "scores": [
         {
@@ -462,7 +381,7 @@
       "home": "Richards Bay FC",
       "away": "Siwelele",
       "home_position": 16,
-      "away_position": 10,
+      "away_position": 11,
       "scores": [
         {
           "date": "2026-01-23",
@@ -526,7 +445,7 @@
       "start": "2026-12-20T13:30Z",
       "home": "Stellenbosch",
       "away": "Mamelodi Sundowns",
-      "home_position": 7,
+      "home_position": 8,
       "away_position": 1,
       "scores": [
         {
@@ -600,7 +519,7 @@
       "start": "2026-12-20T14:00Z",
       "home": "Brighton & Hove Albion",
       "away": "Ipswich Town",
-      "home_position": 3,
+      "home_position": 4,
       "away_position": 18,
       "scores": [
         {
@@ -711,7 +630,7 @@
       "home": "Wealdstone",
       "away": "Barrow",
       "home_position": 19,
-      "away_position": 6,
+      "away_position": 8,
       "scores": [
         {
           "date": "2026-10-03",
@@ -754,7 +673,7 @@
       "start": "2026-12-20T14:00Z",
       "home": "Venezia",
       "away": "Monza",
-      "home_position": 19,
+      "home_position": 18,
       "away_position": 14,
       "scores": [
         {
@@ -948,8 +867,8 @@
       "start": "2026-12-20T15:15Z",
       "home": "Tenerife",
       "away": "Real Oviedo",
-      "home_position": 13,
-      "away_position": 11,
+      "home_position": 14,
+      "away_position": 12,
       "scores": [
         {
           "date": "2025-05-25",
@@ -1099,7 +1018,7 @@
       "start": "2026-12-20T15:45Z",
       "home": "Go Ahead Eagles",
       "away": "Ajax Amsterdam",
-      "home_position": 11,
+      "home_position": 10,
       "away_position": 2,
       "scores": [
         {
@@ -1271,8 +1190,8 @@
       "start": "2026-12-20T16:00Z",
       "home": "Carlisle United",
       "away": "Aldershot Town",
-      "home_position": 5,
-      "away_position": 11,
+      "home_position": 7,
+      "away_position": 12,
       "scores": [
         {
           "date": "2026-10-03",
@@ -1329,7 +1248,7 @@
       "start": "2026-12-20T16:15Z",
       "home": "Palermo",
       "away": "Virtus Entella",
-      "home_position": 1,
+      "home_position": 2,
       "away_position": 18,
       "scores": [
         {
@@ -1530,7 +1449,7 @@
       "start": "2026-12-20T17:30Z",
       "home": "Alavés",
       "away": "Elche",
-      "home_position": 9,
+      "home_position": 10,
       "away_position": 19,
       "scores": [
         {
