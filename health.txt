@@ -317,7 +317,7 @@ Wikipedia data validation (results grid vs standings table):
       RFS: grid(P33 W27 D4 L2 GF83 GA21) vs standings (P35 W28 D5 L2 GF87 GA24)
       Riga: grid(P34 W25 D7 L2 GF92 GA30) vs standings (P35 W25 D8 L2 GF95 GA33)
       Daugavpils: grid(P34 W13 D9 L12 GF40 GA37) vs standings (P36 W14 D10 L12 GF43 GA38)
-  azr-premier-league: OK | teams=12 matches=95 checked=12 issues=0
+  azr-premier-league: OK | teams=12 matches=96 checked=12 issues=0
   arm-premier-league: MISMATCH | teams=12 matches=92 checked=12 issues=10
       Noah: grid(P16 W14 D1 L1 GF38 GA11) vs standings (P17 W15 D1 L1 GF42 GA11)
       Pyunik: grid(P16 W10 D6 L0 GF33 GA12) vs standings (P17 W11 D6 L0 GF38 GA12)
@@ -460,21 +460,23 @@ Wikipedia data validation (results grid vs standings table):
       Real Native: grid(P4 W3 D0 L1 GF5 GA3) vs standings (P15 W11 D2 L2 GF24 GA10)
       Lerumo Lions: grid(P4 W2 D1 L1 GF5 GA3) vs standings (P15 W10 D3 L2 GF24 GA9)
       Hope: grid(P2 W1 D0 L1 GF1 GA2) vs standings (P15 W8 D2 L5 GF19 GA12)
-  tun-ligue-1: MISMATCH | teams=16 matches=75 checked=16 issues=10
+  tun-ligue-1: MISMATCH | teams=16 matches=76 checked=16 issues=10
+      Espérance de Tunis: grid(P5 W5 D0 L0 GF10 GA2) vs standings (P11 W7 D3 L1 GF16 GA8)
       Stade Tunisien: grid(P10 W6 D2 L2 GF13 GA8) vs standings (P11 W6 D3 L2 GF14 GA9)
-      Espérance de Tunis: grid(P4 W4 D0 L0 GF7 GA2) vs standings (P10 W6 D3 L1 GF13 GA8)
       US Monastir: grid(P10 W4 D4 L2 GF13 GA10) vs standings (P11 W5 D4 L2 GF15 GA10)
-  tun-ligue-2: MISMATCH | teams=14 matches=48 checked=14 issues=14
-      AS Soliman R: grid(P10 W5 D4 L1 GF17 GA8) vs standings (P12 W7 D4 L1 GF22 GA9)
-      Association Mégrine Sport: grid(P9 W4 D3 L2 GF10 GA9) vs standings (P12 W6 D3 L3 GF16 GA10)
-      EM Mahdia: grid(P4 W3 D1 L0 GF9 GA5) vs standings (P11 W6 D3 L2 GF16 GA11)
+  tun-ligue-2: MISMATCH | teams=14 matches=53 checked=14 issues=14
+      AS Soliman R: grid(P11 W5 D5 L1 GF18 GA9) vs standings (P13 W7 D5 L1 GF23 GA10)
+      EM Mahdia: grid(P4 W3 D1 L0 GF9 GA5) vs standings (P12 W7 D3 L2 GF19 GA12)
+      Association Mégrine Sport: grid(P9 W4 D3 L2 GF10 GA9) vs standings (P13 W6 D4 L3 GF18 GA12)
   jpn-j2-league: OK | teams=20 matches=219 checked=20 issues=0
   jpn-j3-league: OK | teams=20 matches=217 checked=20 issues=0
   sau-pro-league: MISMATCH | teams=18 matches=139 checked=18 issues=11
       Al-Hilal: grid(P15 W13 D1 L1 GF41 GA12) vs standings (P16 W14 D1 L1 GF45 GA12)
       Al-Qadsiah: grid(P15 W11 D1 L3 GF40 GA14) vs standings (P16 W12 D1 L3 GF42 GA15)
       Al-Ittihad: grid(P15 W9 D5 L1 GF27 GA14) vs standings (P16 W9 D6 L1 GF31 GA18)
-  ind-isl: OK | teams=14 matches=59 checked=13 issues=0
+  ind-isl: GRID-LAG (1 round(s) behind) | teams=14 matches=60 checked=13 issues=2
+      Mumbai City: grid(P9 W0 D3 L6 GF6 GA16) vs standings (P10 W1 D3 L6 GF7 GA16)
+      Inter Kashi: grid(P9 W0 D2 L7 GF5 GA22) vs standings (P10 W0 D2 L8 GF5 GA23)
   mys-super-league: OK | teams=12 matches=59 checked=12 issues=0
   sgp-premier-league: MISMATCH | teams=8 matches=28 checked=8 issues=5
       Tampines Rovers: grid(P6 W5 D1 L0 GF14 GA3) vs standings (P7 W6 D1 L0 GF19 GA3)
@@ -497,14 +499,14 @@ Wikipedia data validation (results grid vs standings table):
       Guangdong GZ-Power: grid(P29 W17 D8 L4 GF56 GA31) vs standings (P30 W18 D8 L4 GF58 GA31)
       Nantong Zhiyun: grid(P29 W15 D9 L5 GF39 GA22) vs standings (P30 W16 D9 L5 GF40 GA22)
       Shaanxi Union: grid(P29 W15 D5 L9 GF56 GA29) vs standings (P30 W15 D6 L9 GF57 GA30)
-  tha-league-1: OK | teams=16 matches=98 checked=16 issues=0
+  tha-league-1: OK | teams=16 matches=100 checked=16 issues=0
   tha-league-2: MISMATCH | teams=18 matches=137 checked=18 issues=13
       Khonkaen United: grid(P8 W7 D1 L0 GF21 GA10) vs standings (P16 W10 D2 L4 GF30 GA20)
       Muangthong United: grid(P15 W7 D3 L5 GF22 GA19) vs standings (P16 W8 D3 L5 GF24 GA19)
       Nakhon Pathom United: grid(P15 W6 D5 L4 GF25 GA18) vs standings (P16 W7 D5 L4 GF28 GA20)
-  idn-super-league: MISMATCH | teams=18 matches=122 checked=18 issues=15
+  idn-super-league: MISMATCH | teams=18 matches=124 checked=18 issues=15
+      Persija: grid(P15 W11 D1 L3 GF32 GA11) vs standings (P16 W11 D2 L3 GF33 GA12)
       Dewa United Banten: grid(P15 W9 D4 L2 GF30 GA16) vs standings (P16 W10 D4 L2 GF32 GA16)
-      Persija: grid(P14 W10 D1 L3 GF28 GA10) vs standings (P15 W10 D2 L3 GF29 GA11)
       Bali United: grid(P15 W7 D3 L5 GF30 GA19) vs standings (P16 W8 D3 L5 GF36 GA20)
   qat-stars-league: OK | teams=12 matches=72 checked=12 issues=0
   uae-pro-league: MISMATCH | teams=14 matches=98 checked=14 issues=14
@@ -522,7 +524,7 @@ Wikipedia data validation (results grid vs standings table):
       Qadsia: grid(P3 W2 D0 L1 GF5 GA2) vs standings (P11 W8 D1 L2 GF22 GA10)
       Al-Arabi: grid(P3 W0 D2 L1 GF7 GA8) vs standings (P11 W6 D3 L2 GF22 GA11)
   lbn-premier: no validation data
-  vnm-vleague: OK | teams=14 matches=87 checked=14 issues=0
+  vnm-vleague: OK | teams=14 matches=89 checked=14 issues=0
   vnm-vleague-2: MISMATCH | teams=14 matches=85 checked=14 issues=7
       Becamex Ho Chi Minh City: grid(P12 W8 D3 L1 GF29 GA10) vs standings (P13 W9 D3 L1 GF30 GA10)
       Cong An Nhan Dan: grid(P7 W4 D2 L1 GF8 GA5) vs standings (P13 W7 D3 L3 GF20 GA14)
