@@ -187,7 +187,7 @@ Competitions:
 Wikipedia data validation (results grid vs standings table):
   eng-premier-league: OK | teams=20 matches=160 checked=20 issues=0
   eng-championship: OK | teams=24 matches=264 checked=24 issues=0
-  eng-league-one: OK | teams=24 matches=231 checked=24 issues=0
+  eng-league-one: OK | teams=24 matches=232 checked=24 issues=0
   eng-league-two: OK | teams=24 matches=238 checked=24 issues=0
   eng-national-league: OK | teams=24 matches=267 checked=24 issues=0
   eng-wsl: OK | teams=14 matches=91 checked=14 issues=0
@@ -236,7 +236,8 @@ Wikipedia data validation (results grid vs standings table):
       Jong PSV: grid(P19 W6 D5 L8 GF28 GA34) vs standings (P20 W6 D5 L9 GF29 GA36)
       Eindhoven: grid(P19 W6 D2 L11 GF24 GA40) vs standings (P20 W7 D2 L11 GF26 GA41)
   ned-eredivisie-vrouwen: OK | teams=10 matches=60 checked=10 issues=0
-  por-primeira-liga: MISMATCH | teams=18 matches=133 checked=18 issues=2
+  por-primeira-liga: MISMATCH | teams=18 matches=134 checked=18 issues=3
+      Braga: grid(P15 W7 D3 L5 GF22 GA19) vs standings (P15 W7 D3 L5 GF22 GA20)
       Estrela da Amadora: grid(P16 W3 D6 L7 GF23 GA29) vs standings (P15 W3 D6 L6 GF22 GA27)
       Marítimo: grid(P15 W3 D3 L9 GF16 GA30) vs standings (P14 W2 D3 L9 GF14 GA29)
   bel-pro-league: MISMATCH | teams=18 matches=110 checked=18 issues=18
@@ -474,9 +475,7 @@ Wikipedia data validation (results grid vs standings table):
       Al-Hilal: grid(P15 W13 D1 L1 GF41 GA12) vs standings (P16 W14 D1 L1 GF45 GA12)
       Al-Qadsiah: grid(P15 W11 D1 L3 GF40 GA14) vs standings (P16 W12 D1 L3 GF42 GA15)
       Al-Ittihad: grid(P15 W9 D5 L1 GF27 GA14) vs standings (P16 W9 D6 L1 GF31 GA18)
-  ind-isl: GRID-LAG (1 round(s) behind) | teams=14 matches=60 checked=13 issues=2
-      Mumbai City: grid(P9 W0 D3 L6 GF6 GA16) vs standings (P10 W1 D3 L6 GF7 GA16)
-      Inter Kashi: grid(P9 W0 D2 L7 GF5 GA22) vs standings (P10 W0 D2 L8 GF5 GA23)
+  ind-isl: OK | teams=14 matches=62 checked=13 issues=0
   mys-super-league: OK | teams=12 matches=59 checked=12 issues=0
   sgp-premier-league: MISMATCH | teams=8 matches=28 checked=8 issues=5
       Tampines Rovers: grid(P6 W5 D1 L0 GF14 GA3) vs standings (P7 W6 D1 L0 GF19 GA3)

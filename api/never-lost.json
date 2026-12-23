@@ -1,7 +1,7 @@
 {
   "week": "2026-12-21",
   "week_end": "2026-12-27",
-  "generated_at": "2026-12-22T19:39:17.580727+00:00",
+  "generated_at": "2026-12-23T00:02:23.023540+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2026-12-22T19:38:05.880639+00:00",
+        "updated_at": "2026-12-23T00:01:25.253706+00:00",
         "matches": 9394,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,97 +36,20 @@
     "to": "2026-12-21"
   },
   "stats": {
-    "fixtures_total": 98,
-    "fixtures_with_h2h": 69,
+    "fixtures_total": 95,
+    "fixtures_with_h2h": 66,
     "unresolved": 0,
-    "qualifying": 27,
+    "qualifying": 26,
     "women": 0,
     "both_sides": 2,
     "thin": 14,
-    "reliable": 13,
+    "reliable": 12,
     "with_archive": 2,
     "archive_meetings": 2,
-    "countries": 5,
-    "competitions": 9
+    "countries": 4,
+    "competitions": 8
   },
   "rows": [
-    {
-      "code": "por-primeira-liga",
-      "league": "Primeira Liga",
-      "country": "Portugal",
-      "women": false,
-      "start": "2026-12-22T20:45Z",
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "home_position": 3,
-      "away_position": 18,
-      "scores": [
-        {
-          "date": "2026-02-27",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-09-27",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2025-03-03",
-          "a": 3,
-          "b": 1,
-          "score": "3:1",
-          "result": "W"
-        },
-        {
-          "date": "2024-09-27",
-          "a": 3,
-          "b": 0,
-          "score": "3:0",
-          "result": "W"
-        },
-        {
-          "date": "2024-05-11",
-          "a": 1,
-          "b": 0,
-          "score": "1:0",
-          "result": "W"
-        },
-        {
-          "date": "2024-01-05",
-          "a": 5,
-          "b": 1,
-          "score": "5:1",
-          "result": "W"
-        }
-      ],
-      "n": 6,
-      "gsis_n": 6,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Sporting CP",
-          "wins": 6,
-          "draws": 0,
-          "losses": 0,
-          "last_nonwin": null
-        }
-      ],
-      "last": "2026-02-27 · 3–0",
-      "last_age_days": 298,
-      "newest": "2026-02-27",
-      "oldest": "2024-01-05",
-      "competition_only": true,
-      "reliable": true
-    },
     {
       "code": "sco-championship",
       "league": "Scottish Championship",
