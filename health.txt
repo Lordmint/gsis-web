@@ -185,11 +185,11 @@ Competitions:
   nzl-national-league: ok (resumed: already completed this snapshot) | entities=12 events=142
 
 Wikipedia data validation (results grid vs standings table):
-  eng-premier-league: OK | teams=20 matches=165 checked=20 issues=0
+  eng-premier-league: OK | teams=20 matches=167 checked=20 issues=0
   eng-championship: OK | teams=24 matches=276 checked=24 issues=0
   eng-league-one: OK | teams=24 matches=244 checked=24 issues=0
-  eng-league-two: OK | teams=24 matches=238 checked=24 issues=0
-  eng-national-league: OK | teams=24 matches=267 checked=24 issues=0
+  eng-league-two: OK | teams=24 matches=250 checked=24 issues=0
+  eng-national-league: OK | teams=24 matches=278 checked=24 issues=0
   eng-wsl: OK | teams=14 matches=91 checked=14 issues=0
   esp-la-liga: MISMATCH | teams=20 matches=147 checked=20 issues=19
       Barcelona: grid(P16 W15 D0 L1 GF60 GA15) vs standings (P18 W17 D0 L1 GF71 GA18)
@@ -244,9 +244,11 @@ Wikipedia data validation (results grid vs standings table):
       Union SG: grid(P7 W5 D2 L0 GF19 GA5) vs standings (P15 W12 D3 L0 GF40 GA10)
       Club Brugge: grid(P14 W10 D2 L2 GF36 GA16) vs standings (P16 W11 D3 L2 GF39 GA18)
       Anderlecht: grid(P13 W9 D1 L3 GF19 GA11) vs standings (P15 W10 D2 L3 GF21 GA12)
-  sco-premiership: OK | teams=12 matches=111 checked=12 issues=0
-  sco-championship: OK | teams=10 matches=96 checked=10 issues=0
-  sco-league-one: OK | teams=10 matches=97 checked=10 issues=0
+  sco-premiership: OK | teams=12 matches=116 checked=12 issues=0
+  sco-championship: GRID-LAG (1 round(s) behind) | teams=10 matches=98 checked=10 issues=2
+      Dunfermline Athletic: grid(P19 W10 D8 L1 GF26 GA8) vs standings (P20 W11 D8 L1 GF27 GA8)
+      Raith Rovers: grid(P19 W7 D5 L7 GF25 GA21) vs standings (P20 W7 D5 L8 GF25 GA22)
+  sco-league-one: OK | teams=10 matches=100 checked=10 issues=0
   tur-super-lig: MISMATCH | teams=18 matches=132 checked=18 issues=13
       Galatasaray: grid(P15 W11 D3 L1 GF34 GA17) vs standings (P16 W12 D3 L1 GF38 GA20)
       Beşiktaş: grid(P15 W10 D2 L3 GF37 GA18) vs standings (P16 W11 D2 L3 GF40 GA18)
