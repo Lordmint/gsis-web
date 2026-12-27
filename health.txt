@@ -185,7 +185,7 @@ Competitions:
   nzl-national-league: ok (resumed: already completed this snapshot) | entities=12 events=142
 
 Wikipedia data validation (results grid vs standings table):
-  eng-premier-league: OK | teams=20 matches=168 checked=20 issues=0
+  eng-premier-league: OK | teams=20 matches=170 checked=20 issues=0
   eng-championship: OK | teams=24 matches=276 checked=24 issues=0
   eng-league-one: OK | teams=24 matches=244 checked=24 issues=0
   eng-league-two: OK | teams=24 matches=250 checked=24 issues=0
@@ -236,17 +236,15 @@ Wikipedia data validation (results grid vs standings table):
       Jong PSV: grid(P19 W6 D5 L8 GF28 GA34) vs standings (P20 W6 D5 L9 GF29 GA36)
       Eindhoven: grid(P19 W6 D2 L11 GF24 GA40) vs standings (P20 W7 D2 L11 GF26 GA41)
   ned-eredivisie-vrouwen: OK | teams=10 matches=60 checked=10 issues=0
-  por-primeira-liga: MISMATCH | teams=18 matches=135 checked=18 issues=3
+  por-primeira-liga: MISMATCH | teams=18 matches=136 checked=18 issues=3
       Braga: grid(P15 W7 D3 L5 GF22 GA19) vs standings (P15 W7 D3 L5 GF22 GA20)
-      Estrela da Amadora: grid(P16 W3 D6 L7 GF23 GA29) vs standings (P15 W3 D6 L6 GF22 GA27)
+      Estrela da Amadora: grid(P17 W3 D6 L8 GF23 GA33) vs standings (P16 W3 D6 L7 GF22 GA31)
       Marítimo: grid(P15 W3 D3 L9 GF16 GA30) vs standings (P14 W2 D3 L9 GF14 GA29)
-  bel-pro-league: MISMATCH | teams=18 matches=113 checked=18 issues=18
-      Union SG: grid(P7 W5 D2 L0 GF19 GA5) vs standings (P15 W12 D3 L0 GF40 GA10)
+  bel-pro-league: MISMATCH | teams=18 matches=118 checked=18 issues=18
+      Union SG: grid(P7 W5 D2 L0 GF19 GA5) vs standings (P16 W13 D3 L0 GF43 GA10)
       Club Brugge: grid(P14 W10 D2 L2 GF36 GA16) vs standings (P16 W11 D3 L2 GF39 GA18)
-      Anderlecht: grid(P14 W9 D2 L3 GF21 GA13) vs standings (P16 W10 D3 L3 GF23 GA14)
-  sco-premiership: GRID-LAG (1 round(s) behind) | teams=12 matches=116 checked=12 issues=2
-      Heart of Midlothian: grid(P18 W11 D2 L5 GF50 GA28) vs standings (P19 W12 D2 L5 GF51 GA28)
-      Hibernian: grid(P18 W5 D3 L10 GF22 GA30) vs standings (P19 W5 D3 L11 GF22 GA31)
+      Gent: grid(P11 W8 D1 L2 GF24 GA10) vs standings (P16 W10 D2 L4 GF28 GA15)
+  sco-premiership: OK | teams=12 matches=117 checked=12 issues=0
   sco-championship: GRID-LAG (1 round(s) behind) | teams=10 matches=98 checked=10 issues=2
       Dunfermline Athletic: grid(P19 W10 D8 L1 GF26 GA8) vs standings (P20 W11 D8 L1 GF27 GA8)
       Raith Rovers: grid(P19 W7 D5 L7 GF25 GA21) vs standings (P20 W7 D5 L8 GF25 GA22)
@@ -465,7 +463,7 @@ Wikipedia data validation (results grid vs standings table):
       Real Native: grid(P4 W3 D0 L1 GF5 GA3) vs standings (P15 W11 D2 L2 GF24 GA10)
       Lerumo Lions: grid(P4 W2 D1 L1 GF5 GA3) vs standings (P15 W10 D3 L2 GF24 GA9)
       Hope: grid(P2 W1 D0 L1 GF1 GA2) vs standings (P15 W8 D2 L5 GF19 GA12)
-  tun-ligue-1: MISMATCH | teams=16 matches=81 checked=16 issues=11
+  tun-ligue-1: MISMATCH | teams=16 matches=84 checked=16 issues=12
       US Ben Guerdane: grid(P11 W7 D3 L1 GF17 GA8) vs standings (P12 W7 D4 L1 GF17 GA8)
       Espérance de Tunis: grid(P5 W5 D0 L0 GF10 GA2) vs standings (P12 W7 D4 L1 GF16 GA8)
       Stade Tunisien: grid(P11 W7 D2 L2 GF14 GA8) vs standings (P12 W7 D3 L2 GF15 GA9)
