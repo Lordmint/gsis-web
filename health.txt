@@ -185,7 +185,7 @@ Competitions:
   nzl-national-league: ok (resumed: already completed this snapshot) | entities=12 events=142
 
 Wikipedia data validation (results grid vs standings table):
-  eng-premier-league: OK | teams=20 matches=173 checked=20 issues=0
+  eng-premier-league: OK | teams=20 matches=180 checked=20 issues=0
   eng-championship: OK | teams=24 matches=288 checked=24 issues=0
   eng-league-one: OK | teams=24 matches=256 checked=24 issues=0
   eng-league-two: OK | teams=24 matches=262 checked=24 issues=0
@@ -236,7 +236,7 @@ Wikipedia data validation (results grid vs standings table):
       Jong PSV: grid(P19 W6 D5 L8 GF28 GA34) vs standings (P20 W6 D5 L9 GF29 GA36)
       Eindhoven: grid(P19 W6 D2 L11 GF24 GA40) vs standings (P20 W7 D2 L11 GF26 GA41)
   ned-eredivisie-vrouwen: OK | teams=10 matches=60 checked=10 issues=0
-  por-primeira-liga: MISMATCH | teams=18 matches=141 checked=18 issues=3
+  por-primeira-liga: MISMATCH | teams=18 matches=142 checked=18 issues=3
       Braga: grid(P16 W8 D3 L5 GF24 GA19) vs standings (P16 W8 D3 L5 GF24 GA20)
       Estrela da Amadora: grid(P17 W3 D6 L8 GF23 GA33) vs standings (P16 W3 D6 L7 GF22 GA31)
       Marítimo: grid(P16 W3 D3 L10 GF16 GA32) vs standings (P15 W2 D3 L10 GF14 GA31)
@@ -244,15 +244,15 @@ Wikipedia data validation (results grid vs standings table):
       Union SG: grid(P7 W5 D2 L0 GF19 GA5) vs standings (P16 W13 D3 L0 GF43 GA10)
       Club Brugge: grid(P14 W10 D2 L2 GF36 GA16) vs standings (P16 W11 D3 L2 GF39 GA18)
       Gent: grid(P11 W8 D1 L2 GF24 GA10) vs standings (P16 W10 D2 L4 GF28 GA15)
-  sco-premiership: OK | teams=12 matches=117 checked=12 issues=0
+  sco-premiership: OK | teams=12 matches=123 checked=12 issues=0
   sco-championship: GRID-LAG (1 round(s) behind) | teams=10 matches=98 checked=10 issues=2
       Dunfermline Athletic: grid(P19 W10 D8 L1 GF26 GA8) vs standings (P20 W11 D8 L1 GF27 GA8)
       Raith Rovers: grid(P19 W7 D5 L7 GF25 GA21) vs standings (P20 W7 D5 L8 GF25 GA22)
   sco-league-one: OK | teams=10 matches=100 checked=10 issues=0
-  tur-super-lig: MISMATCH | teams=18 matches=132 checked=18 issues=12
+  tur-super-lig: MISMATCH | teams=18 matches=132 checked=18 issues=13
       Galatasaray: grid(P15 W11 D3 L1 GF34 GA17) vs standings (P16 W12 D3 L1 GF38 GA20)
       Beşiktaş: grid(P15 W10 D2 L3 GF37 GA18) vs standings (P16 W11 D2 L3 GF40 GA18)
-      Amedspor: grid(P9 W7 D1 L1 GF23 GA7) vs standings (P16 W10 D3 L3 GF38 GA19)
+      Trabzonspor: grid(P15 W11 D1 L3 GF32 GA11) vs standings (P16 W11 D1 L4 GF32 GA12)
   tur-1-lig: MISMATCH | teams=20 matches=156 checked=20 issues=17
       Iğdır: grid(P16 W8 D5 L3 GF21 GA16) vs standings (P18 W10 D5 L3 GF24 GA17)
       Kayserispor: grid(P16 W10 D4 L2 GF37 GA13) vs standings (P17 W10 D4 L3 GF39 GA17)
@@ -265,8 +265,8 @@ Wikipedia data validation (results grid vs standings table):
       Winterthur: grid(P17 W10 D4 L3 GF39 GA16) vs standings (P18 W11 D4 L3 GF42 GA16)
       Wil: grid(P16 W5 D7 L4 GF28 GA28) vs standings (P18 W6 D7 L5 GF30 GA31)
       Xamax: grid(P16 W7 D3 L6 GF19 GA21) vs standings (P17 W7 D4 L6 GF20 GA22)
-  isr-premier-league: MISMATCH | teams=14 matches=108 checked=14 issues=3
-      Maccabi Netanya: grid(P15 W6 D6 L3 GF25 GA16) vs standings (P15 W7 D5 L3 GF27 GA15)
+  isr-premier-league: MISMATCH | teams=14 matches=111 checked=14 issues=3
+      Maccabi Netanya: grid(P16 W7 D6 L3 GF26 GA16) vs standings (P16 W8 D5 L3 GF28 GA15)
       Ironi Kiryat Shmona: grid(P15 W3 D2 L10 GF12 GA22) vs standings (P16 W3 D3 L10 GF12 GA22)
       Hapoel Petah Tikva: grid(P15 W3 D3 L9 GF14 GA27) vs standings (P16 W3 D3 L10 GF13 GA29)
   isr-leumit: MISMATCH | teams=16 matches=134 checked=16 issues=8
@@ -438,7 +438,9 @@ Wikipedia data validation (results grid vs standings table):
       Borac Banja Luka: grid(P17 W14 D2 L1 GF38 GA14) vs standings (P18 W15 D2 L1 GF40 GA14)
       Zrinjski Mostar: grid(P17 W13 D3 L1 GF36 GA10) vs standings (P18 W14 D3 L1 GF38 GA10)
       Sarajevo: grid(P17 W8 D5 L4 GF23 GA15) vs standings (P18 W9 D5 L4 GF25 GA15)
-  mda-liga-1: no validation data
+  mda-liga-1: GRID-LAG (1 round(s) behind) | teams=6 matches=44 checked=6 issues=2
+      Iskra Rîbnița: grid(P14 W9 D1 L4 GF28 GA14) vs standings (P15 W10 D1 L4 GF30 GA15)
+      Zimbru-2 Chișinău: grid(P14 W6 D1 L7 GF26 GA28) vs standings (P15 W6 D1 L8 GF27 GA30)
   gha-premier-league: MISMATCH | teams=18 matches=96 checked=18 issues=18
       Medeama: grid(P12 W7 D4 L1 GF18 GA10) vs standings (P16 W11 D4 L1 GF26 GA11)
       Port City FC: grid(P6 W4 D2 L0 GF8 GA3) vs standings (P16 W8 D4 L4 GF17 GA13)
@@ -452,28 +454,61 @@ Wikipedia data validation (results grid vs standings table):
       KAC Marrakech: grid(P5 W5 D0 L0 GF7 GA2) vs standings (P10 W6 D2 L2 GF11 GA8)
       COD Meknes: grid(P7 W4 D2 L1 GF10 GA4) vs standings (P10 W6 D2 L2 GF15 GA8)
       IR Tanger: grid(P7 W3 D1 L3 GF8 GA9) vs standings (P11 W5 D2 L4 GF11 GA12)
-  rsa-premiership: no validation data
-  ngr-npfl: no validation data
-  rsa-national-first-division: no validation data
-  tun-ligue-1: no validation data
-  tun-ligue-2: no validation data
-  jpn-j2-league: no validation data
-  jpn-j3-league: no validation data
+  rsa-premiership: OK | teams=16 matches=100 checked=16 issues=0
+  ngr-npfl: MISMATCH | teams=20 matches=180 checked=20 issues=12
+      Rivers United: grid(P18 W9 D7 L2 GF30 GA11) vs standings (P19 W9 D8 L2 GF31 GA12)
+      Enugu Rangers: grid(P9 W7 D1 L1 GF13 GA5) vs standings (P19 W10 D5 L4 GF24 GA16)
+      Barau: grid(P18 W6 D10 L2 GF21 GA12) vs standings (P19 W6 D11 L2 GF23 GA14)
+  rsa-national-first-division: MISMATCH | teams=16 matches=30 checked=16 issues=16
+      Real Native: grid(P4 W3 D0 L1 GF5 GA3) vs standings (P15 W11 D2 L2 GF24 GA10)
+      Lerumo Lions: grid(P4 W2 D1 L1 GF5 GA3) vs standings (P15 W10 D3 L2 GF24 GA9)
+      Hope: grid(P2 W1 D0 L1 GF1 GA2) vs standings (P15 W8 D2 L5 GF19 GA12)
+  tun-ligue-1: MISMATCH | teams=16 matches=84 checked=16 issues=12
+      US Ben Guerdane: grid(P11 W7 D3 L1 GF17 GA8) vs standings (P12 W7 D4 L1 GF17 GA8)
+      Espérance de Tunis: grid(P5 W5 D0 L0 GF10 GA2) vs standings (P12 W7 D4 L1 GF16 GA8)
+      Stade Tunisien: grid(P11 W7 D2 L2 GF14 GA8) vs standings (P12 W7 D3 L2 GF15 GA9)
+  tun-ligue-2: MISMATCH | teams=14 matches=53 checked=14 issues=14
+      AS Soliman R: grid(P11 W5 D5 L1 GF18 GA9) vs standings (P13 W7 D5 L1 GF23 GA10)
+      EM Mahdia: grid(P4 W3 D1 L0 GF9 GA5) vs standings (P12 W7 D3 L2 GF19 GA12)
+      Association Mégrine Sport: grid(P9 W4 D3 L2 GF10 GA9) vs standings (P13 W6 D4 L3 GF18 GA12)
+  jpn-j2-league: OK | teams=20 matches=219 checked=20 issues=0
+  jpn-j3-league: OK | teams=20 matches=217 checked=20 issues=0
   sau-pro-league: MISMATCH | teams=18 matches=141 checked=18 issues=8
       Al-Qadsiah: grid(P15 W11 D1 L3 GF40 GA14) vs standings (P16 W12 D1 L3 GF42 GA15)
       Neom: grid(P16 W8 D2 L6 GF22 GA17) vs standings (P16 W7 D2 L7 GF21 GA18)
       Al-Kholood: grid(P15 W6 D5 L4 GF27 GA30) vs standings (P16 W6 D5 L5 GF27 GA32)
   ind-isl: OK | teams=14 matches=62 checked=13 issues=0
-  mys-super-league: OK | teams=12 matches=63 checked=12 issues=0
-  sgp-premier-league: no validation data
-  kor-k-league: no validation data
-  kor-k-league-2: no validation data
-  kaz-premier-league: no validation data
-  chn-csl: no validation data
-  chn-league-one: no validation data
-  tha-league-1: no validation data
-  tha-league-2: no validation data
-  idn-super-league: no validation data
+  mys-super-league: OK | teams=12 matches=64 checked=12 issues=0
+  sgp-premier-league: MISMATCH | teams=8 matches=28 checked=8 issues=5
+      Tampines Rovers: grid(P6 W5 D1 L0 GF14 GA3) vs standings (P7 W6 D1 L0 GF19 GA3)
+      Geylang International: grid(P7 W4 D2 L1 GF12 GA7) vs standings (P8 W5 D2 L1 GF17 GA7)
+      Tanjong Pagar United: grid(P6 W2 D1 L3 GF7 GA16) vs standings (P8 W3 D1 L4 GF11 GA23)
+  kor-k-league: MISMATCH | teams=12 matches=222 checked=12 issues=9
+      FC Seoul: grid(P37 W21 D8 L8 GF67 GA34) vs standings (P38 W22 D8 L8 GF68 GA34)
+      Daejeon Hana Citizen: grid(P37 W16 D10 L11 GF62 GA47) vs standings (P38 W16 D11 L11 GF62 GA47)
+      Gangwon FC: grid(P37 W13 D15 L9 GF49 GA38) vs standings (P38 W13 D16 L9 GF50 GA39)
+  kor-k-league-2: OK | teams=17 matches=272 checked=17 issues=0
+  kaz-premier-league: MISMATCH | teams=16 matches=225 checked=16 issues=16
+      Ordabasy: grid(P29 W20 D5 L4 GF57 GA23) vs standings (P30 W21 D5 L4 GF59 GA23)
+      Kairat: grid(P29 W18 D8 L3 GF58 GA23) vs standings (P30 W19 D8 L3 GF60 GA23)
+      Astana: grid(P29 W15 D8 L6 GF46 GA29) vs standings (P30 W15 D9 L6 GF48 GA31)
+  chn-csl: MISMATCH | teams=16 matches=225 checked=16 issues=16
+      Dalian Yingbo: grid(P29 W15 D4 L10 GF46 GA44) vs standings (P30 W16 D4 L10 GF49 GA44)
+      Chengdu Rongcheng: grid(P29 W14 D7 L8 GF49 GA38) vs standings (P30 W15 D7 L8 GF53 GA38)
+      Beijing Guoan: grid(P29 W14 D10 L5 GF56 GA35) vs standings (P30 W15 D10 L5 GF58 GA36)
+  chn-league-one: MISMATCH | teams=16 matches=225 checked=16 issues=16
+      Guangdong GZ-Power: grid(P29 W17 D8 L4 GF56 GA31) vs standings (P30 W18 D8 L4 GF58 GA31)
+      Nantong Zhiyun: grid(P29 W15 D9 L5 GF39 GA22) vs standings (P30 W16 D9 L5 GF40 GA22)
+      Shaanxi Union: grid(P29 W15 D5 L9 GF56 GA29) vs standings (P30 W15 D6 L9 GF57 GA30)
+  tha-league-1: OK | teams=16 matches=115 checked=16 issues=0
+  tha-league-2: MISMATCH | teams=18 matches=146 checked=18 issues=13
+      Khonkaen United: grid(P9 W8 D1 L0 GF24 GA10) vs standings (P17 W11 D2 L4 GF33 GA20)
+      Muangthong United: grid(P16 W7 D4 L5 GF23 GA20) vs standings (P17 W8 D4 L5 GF25 GA20)
+      Nakhon Pathom United: grid(P16 W6 D6 L4 GF25 GA18) vs standings (P17 W7 D6 L4 GF28 GA20)
+  idn-super-league: MISMATCH | teams=18 matches=136 checked=18 issues=15
+      Dewa United Banten: grid(P16 W10 D4 L2 GF35 GA16) vs standings (P17 W11 D4 L2 GF37 GA16)
+      Persija: grid(P16 W11 D2 L3 GF34 GA13) vs standings (P17 W11 D3 L3 GF35 GA14)
+      Bali United: grid(P16 W8 D3 L5 GF34 GA19) vs standings (P17 W9 D3 L5 GF40 GA20)
   qat-stars-league: OK | teams=12 matches=72 checked=12 issues=0
   uae-pro-league: MISMATCH | teams=14 matches=108 checked=14 issues=14
       Al Jazira: grid(P16 W6 D5 L5 GF22 GA21) vs standings (P10 W7 D3 L0 GF19 GA7)
@@ -483,49 +518,76 @@ Wikipedia data validation (results grid vs standings table):
       Al-Zawraa: grid(P18 W10 D4 L4 GF27 GA15) vs standings (P17 W10 D3 L4 GF27 GA15)
       Al-Naft: grid(P15 W7 D4 L4 GF17 GA13) vs standings (P17 W8 D5 L4 GF18 GA12)
       Al-Minaa: grid(P19 W6 D8 L5 GF18 GA18) vs standings (P17 W7 D5 L5 GF19 GA16)
-  jor-pro-league: no validation data
-  jor-first-division: no validation data
+  jor-pro-league: OK | teams=10 matches=64 checked=10 issues=0
+  jor-first-division: OK | teams=12 matches=66 checked=12 issues=0
   kuw-premier: MISMATCH | teams=12 matches=19 checked=12 issues=12
       Kuwait: grid(P4 W3 D1 L0 GF11 GA3) vs standings (P11 W10 D1 L0 GF39 GA9)
       Qadsia: grid(P3 W2 D0 L1 GF5 GA2) vs standings (P11 W8 D1 L2 GF22 GA10)
       Al-Arabi: grid(P3 W0 D2 L1 GF7 GA8) vs standings (P11 W6 D3 L2 GF22 GA11)
   lbn-premier: no validation data
-  vnm-vleague: no validation data
+  vnm-vleague: OK | teams=14 matches=91 checked=14 issues=0
   vnm-vleague-2: MISMATCH | teams=14 matches=85 checked=14 issues=7
       Becamex Ho Chi Minh City: grid(P12 W8 D3 L1 GF29 GA10) vs standings (P13 W9 D3 L1 GF30 GA10)
       Cong An Nhan Dan: grid(P7 W4 D2 L1 GF8 GA5) vs standings (P13 W7 D3 L3 GF20 GA14)
       Aurora Saigon United: grid(P12 W7 D2 L3 GF19 GA13) vs standings (P13 W7 D3 L3 GF20 GA14)
-  hkg-premier: MISMATCH | teams=10 matches=99 checked=10 issues=10
-      Kitchee: grid(P21 W15 D4 L2 GF53 GA28) vs standings (P22 W16 D4 L2 GF54 GA28)
-      Tai Po: grid(P21 W13 D4 L4 GF49 GA31) vs standings (P22 W13 D4 L5 GF49 GA32)
-      Lee Man: grid(P21 W11 D6 L4 GF56 GA26) vs standings (P22 W12 D6 L4 GF57 GA26)
+  hkg-premier: MISMATCH | teams=11 matches=47 checked=11 issues=7
+      Lee Man: grid(P9 W7 D0 L2 GF18 GA8) vs standings (P10 W8 D0 L2 GF20 GA9)
+      Kitchee: grid(P8 W6 D2 L0 GF22 GA8) vs standings (P9 W7 D2 L0 GF26 GA9)
+      North District: grid(P9 W7 D1 L1 GF21 GA6) vs standings (P10 W7 D2 L1 GF24 GA9)
   uzb-super-league: MISMATCH | teams=16 matches=181 checked=14 issues=14
       Neftchi: grid(P26 W18 D4 L4 GF64 GA23) vs standings (P30 W20 D5 L5 GF69 GA29)
       Pakhtakor: grid(P26 W16 D7 L3 GF46 GA27) vs standings (P30 W19 D8 L3 GF54 GA30)
       Navbahor: grid(P26 W17 D6 L3 GF44 GA24) vs standings (P30 W18 D7 L5 GF52 GA30)
-  uzb-pro-league: no validation data
-  irn-premier-league: no validation data
-  aus-a-league: no validation data
+  uzb-pro-league: MISMATCH | teams=14 matches=77 checked=12 issues=12
+      Aral: grid(P17 W14 D2 L1 GF35 GA10) vs standings (P26 W19 D4 L3 GF51 GA16)
+      Shurtan: grid(P7 W4 D1 L2 GF14 GA11) vs standings (P26 W16 D5 L5 GF44 GA23)
+      Metallurg: grid(P17 W10 D6 L1 GF36 GA9) vs standings (P26 W15 D7 L4 GF55 GA20)
+  irn-premier-league: MISMATCH | teams=18 matches=90 checked=18 issues=18
+      Persepolis: grid(P10 W6 D2 L2 GF18 GA5) vs standings (P17 W11 D3 L3 GF29 GA9)
+      Esteghlal: grid(P10 W5 D5 L0 GF12 GA3) vs standings (P17 W9 D7 L1 GF23 GA9)
+      Tractor: grid(P10 W6 D2 L2 GF12 GA5) vs standings (P17 W10 D4 L3 GF17 GA7)
+  aus-a-league: OK | teams=12 matches=52 checked=12 issues=0
   usa-mls: MISMATCH | teams=15 matches=210 checked=15 issues=15
       Nashville SC: grid(P28 W19 D6 L3 GF56 GA20) vs standings (P34 W23 D3 L8 GF71 GA25)
       Inter Miami CF: grid(P28 W13 D10 L5 GF69 GA50) vs standings (P34 W16 D6 L12 GF80 GA59)
       New England Revolution: grid(P28 W17 D4 L7 GF51 GA33) vs standings (P34 W18 D12 L4 GF55 GA47)
   usa-usl: no validation data
-  usa-usl-league-one: no validation data
-  usa-nwsl: no validation data
+  usa-usl-league-one: MISMATCH | teams=17 matches=256 checked=17 issues=17
+      Charlotte Independence: grid(P31 W20 D6 L5 GF72 GA43) vs standings (P32 W20 D6 L6 GF74 GA46)
+      Union Omaha: grid(P31 W18 D5 L8 GF52 GA33) vs standings (P32 W19 D8 L5 GF54 GA34)
+      AC Boise: grid(P31 W16 D7 L8 GF49 GA40) vs standings (P32 W17 D8 L7 GF51 GA41)
+  usa-nwsl: OK | teams=16 matches=240 checked=16 issues=0
   usa-usl-super-league: no validation data
-  mex-liga-mx: no validation data
-  can-cpl: no validation data
-  can-northern-super-league: no validation data
-  mex-expansion: no validation data
-  mex-liga-mx-femenil: no validation data
-  slv-primera: no validation data
+  mex-liga-mx: MISMATCH | teams=18 matches=152 checked=18 issues=3
+      Monterrey: grid(P16 W8 D2 L6 GF29 GA26) vs standings (P17 W8 D3 L6 GF29 GA25)
+      Pumas UNAM: grid(P17 W5 D6 L6 GF25 GA28) vs standings (P17 W5 D6 L6 GF24 GA28)
+      Tigres UANL: grid(P16 W4 D5 L7 GF18 GA25) vs standings (P17 W4 D6 L7 GF18 GA25)
+  can-cpl: MISMATCH | teams=8 matches=55 checked=8 issues=8
+      Cavalry FC: grid(P14 W11 D3 L0 GF29 GA8) vs standings (P28 W18 D6 L4 GF58 GA23)
+      Forge FC: grid(P13 W9 D2 L2 GF21 GA10) vs standings (P28 W17 D7 L4 GF49 GA22)
+      Atlético Ottawa: grid(P14 W6 D3 L5 GF22 GA25) vs standings (P28 W13 D4 L11 GF42 GA45)
+  can-northern-super-league: MISMATCH | teams=6 matches=30 checked=6 issues=6
+      Montreal Roses: grid(P10 W6 D2 L2 GF16 GA9) vs standings (P25 W12 D9 L4 GF43 GA27)
+      Ottawa Rapid: grid(P10 W7 D1 L2 GF23 GA12) vs standings (P25 W12 D4 L9 GF49 GA44)
+      AFC Toronto: grid(P10 W5 D2 L3 GF13 GA9) vs standings (P25 W10 D9 L6 GF38 GA24)
+  mex-expansion: OK | teams=16 matches=120 checked=16 issues=0
+  mex-liga-mx-femenil: MISMATCH | teams=9 matches=36 checked=9 issues=9
+      Monterrey: grid(P8 W6 D1 L1 GF23 GA9) vs standings (P14 W12 D1 L1 GF50 GA16)
+      Tigres UANL: grid(P8 W7 D1 L0 GF24 GA5) vs standings (P14 W11 D2 L1 GF47 GA12)
+      Juárez: grid(P8 W5 D0 L3 GF10 GA8) vs standings (P14 W10 D0 L4 GF21 GA12)
+  slv-primera: MISMATCH | teams=12 matches=100 checked=11 issues=11
+      Luis Ángel Firpo: grid(P10 W8 D2 L0 GF20 GA2) vs standings (P22 W11 D8 L3 GF37 GA19)
+      FAS: grid(P19 W8 D8 L3 GF32 GA22) vs standings (P22 W9 D9 L4 GF35 GA25)
+      Águila: grid(P19 W8 D7 L4 GF33 GA25) vs standings (P22 W9 D8 L5 GF38 GA28)
   bra-serie-a: OK | teams=20 matches=380 checked=20 issues=0
   bra-serie-b: MISMATCH | teams=20 matches=152 checked=20 issues=20
       Novorizontino: grid(P26 W14 D8 L4 GF48 GA22) vs standings (P38 W21 D10 L7 GF67 GA32)
       Juventude: grid(P8 W4 D2 L2 GF11 GA5) vs standings (P38 W20 D11 L7 GF51 GA26)
       Vila Nova: grid(P26 W10 D6 L10 GF34 GA32) vs standings (P38 W19 D9 L10 GF53 GA39)
-  arg-primera: no validation data
+  arg-primera: MISMATCH | teams=15 matches=202 checked=15 issues=15
+      Estudiantes: grid(P31 W11 D6 L14 GF34 GA30) vs standings (P16 W9 D4 L3 GF19 GA7)
+      Boca Juniors: grid(P27 W14 D10 L3 GF41 GA22) vs standings (P16 W8 D6 L2 GF22 GA9)
+      Vélez Sarsfield: grid(P27 W11 D12 L4 GF35 GA24) vs standings (P16 W7 D7 L2 GF18 GA12)
   arg-primera-nacional: GRID-LAG (2 round(s) behind) | teams=18 matches=306 checked=18 issues=18
       Godoy Cruz: grid(P34 W18 D9 L7 GF51 GA31) vs standings (P36 W19 D9 L8 GF53 GA33)
       Ferro Carril Oeste: grid(P34 W17 D9 L8 GF34 GA30) vs standings (P36 W19 D9 L8 GF38 GA31)
@@ -534,11 +596,20 @@ Wikipedia data validation (results grid vs standings table):
       Atlético Nacional: grid(P38 W25 D5 L8 GF73 GA33) vs standings (P19 W13 D1 L5 GF35 GA15)
       Junior: grid(P38 W16 D9 L13 GF57 GA51) vs standings (P19 W11 D2 L6 GF31 GA24)
       Deportivo Pasto: grid(P38 W14 D7 L17 GF42 GA55) vs standings (P19 W10 D4 L5 GF29 GA25)
-  chi-primera-b: no validation data
-  ecu-liga-pro: no validation data
-  per-liga-1: no validation data
+  chi-primera-b: MISMATCH | teams=16 matches=225 checked=16 issues=16
+      Cobreloa: grid(P29 W15 D9 L5 GF53 GA30) vs standings (P30 W16 D9 L5 GF55 GA30)
+      San Luis: grid(P29 W15 D9 L5 GF43 GA29) vs standings (P30 W16 D9 L5 GF45 GA30)
+      Deportes Antofagasta: grid(P15 W9 D4 L2 GF30 GA9) vs standings (P30 W14 D9 L7 GF54 GA28)
+  ecu-liga-pro: OK | teams=16 matches=240 checked=16 issues=0
+  per-liga-1: MISMATCH | teams=18 matches=289 checked=18 issues=18
+      Alianza Lima: grid(P33 W20 D9 L4 GF57 GA24) vs standings (P17 W12 D4 L1 GF30 GA8)
+      Los Chankas: grid(P33 W12 D9 L12 GF41 GA56) vs standings (P17 W10 D4 L3 GF25 GA21)
+      Cienciano: grid(P33 W14 D5 L14 GF52 GA48) vs standings (P17 W10 D3 L4 GF34 GA22)
   per-liga-2: no validation data
-  nzl-national-league: no validation data
+  nzl-national-league: MISMATCH | teams=12 matches=142 checked=12 issues=5
+      Birkenhead United: grid(P26 W19 D5 L2 GF68 GA21) vs standings (P22 W18 D4 L0 GF58 GA13)
+      Eastern Suburbs: grid(P26 W17 D5 L4 GF54 GA15) vs standings (P22 W14 D5 L3 GF41 GA9)
+      Auckland City: grid(P26 W17 D4 L5 GF62 GA23) vs standings (P22 W14 D3 L5 GF51 GA19)
 
 Prediction validation (top-3 vs next-5, mature≥3 matches):
   por-primeira-liga: avg hit=91.7% | mature=12 matches=108 conf=19%
