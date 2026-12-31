@@ -261,10 +261,10 @@ Wikipedia data validation (results grid vs standings table):
       Young Boys: grid(P17 W13 D3 L1 GF51 GA27) vs standings (P18 W13 D4 L1 GF53 GA29)
       Lugano: grid(P17 W13 D3 L1 GF43 GA20) vs standings (P18 W13 D4 L1 GF45 GA22)
       Sion: grid(P17 W11 D2 L4 GF36 GA22) vs standings (P18 W11 D3 L4 GF37 GA23)
-  sui-challenge-league: MISMATCH | teams=10 matches=86 checked=10 issues=5
+  sui-challenge-league: MISMATCH | teams=10 matches=87 checked=10 issues=5
       Winterthur: grid(P17 W10 D4 L3 GF39 GA16) vs standings (P18 W11 D4 L3 GF42 GA16)
       Wil: grid(P16 W5 D7 L4 GF28 GA28) vs standings (P18 W6 D7 L5 GF30 GA31)
-      Xamax: grid(P16 W7 D3 L6 GF19 GA21) vs standings (P17 W7 D4 L6 GF20 GA22)
+      Xamax: grid(P17 W7 D3 L7 GF20 GA23) vs standings (P18 W7 D4 L7 GF21 GA24)
   isr-premier-league: MISMATCH | teams=14 matches=111 checked=14 issues=3
       Maccabi Netanya: grid(P16 W7 D6 L3 GF26 GA16) vs standings (P16 W8 D5 L3 GF28 GA15)
       Ironi Kiryat Shmona: grid(P15 W3 D2 L10 GF12 GA22) vs standings (P16 W3 D3 L10 GF12 GA22)
@@ -335,10 +335,9 @@ Wikipedia data validation (results grid vs standings table):
       Poltava: grid(P17 W7 D4 L6 GF23 GA18) vs standings (P18 W8 D4 L6 GF27 GA18)
   cze-first-league: OK | teams=16 matches=142 checked=16 issues=0
   cze-national-league: no validation data
-  rou-liga-1: MISMATCH | teams=16 matches=116 checked=16 issues=16
-      Universitatea Craiova: grid(P14 W10 D2 L2 GF38 GA9) vs standings (P19 W14 D3 L2 GF50 GA13)
-      Rapid București: grid(P14 W9 D3 L2 GF23 GA14) vs standings (P20 W13 D5 L2 GF37 GA18)
-      Dinamo București: grid(P15 W9 D3 L3 GF30 GA12) vs standings (P20 W12 D3 L5 GF39 GA17)
+  rou-liga-1: MISMATCH | teams=16 matches=159 checked=16 issues=2
+      UTA Arad: grid(P20 W6 D4 L10 GF23 GA32) vs standings (P20 W6 D4 L10 GF23 GA31)
+      Csíkszereda Miercurea Ciuc: grid(P20 W2 D4 L14 GF12 GA39) vs standings (P20 W2 D4 L14 GF11 GA39)
   rou-liga-2: MISMATCH | teams=22 matches=128 checked=22 issues=22
       Chindia Târgoviște: grid(P12 W11 D0 L1 GF34 GA11) vs standings (P17 W14 D0 L3 GF46 GA17)
       Popești-Leordeni: grid(P16 W11 D3 L2 GF36 GA23) vs standings (P17 W12 D3 L2 GF41 GA23)
@@ -371,9 +370,9 @@ Wikipedia data validation (results grid vs standings table):
       APOEL: grid(P14 W8 D3 L3 GF26 GA15) vs standings (P15 W9 D3 L3 GF30 GA16)
       Aris Limassol: grid(P14 W8 D3 L3 GF21 GA19) vs standings (P15 W9 D3 L3 GF22 GA19)
       AEL Limassol: grid(P14 W8 D2 L4 GF21 GA19) vs standings (P15 W9 D2 L4 GF23 GA20)
-  wal-cymru-premier: MISMATCH | teams=16 matches=156 checked=16 issues=12
-      The New Saints: grid(P20 W18 D2 L0 GF69 GA9) vs standings (P21 W19 D2 L0 GF72 GA9)
-      Connah's Quay Nomads: grid(P20 W14 D2 L4 GF37 GA16) vs standings (P21 W15 D2 L4 GF43 GA16)
+  wal-cymru-premier: MISMATCH | teams=16 matches=159 checked=16 issues=13
+      The New Saints: grid(P21 W19 D2 L0 GF73 GA10) vs standings (P22 W20 D2 L0 GF76 GA10)
+      Connah's Quay Nomads: grid(P21 W15 D2 L4 GF40 GA16) vs standings (P22 W16 D2 L4 GF46 GA16)
       Colwyn Bay: grid(P20 W12 D3 L5 GF36 GA26) vs standings (P21 W13 D3 L5 GF38 GA26)
   mlt-premier-league: grid empty (season not started) | teams=12
   irl-premier: MISMATCH | teams=10 matches=90 checked=10 issues=10
@@ -518,7 +517,7 @@ Wikipedia data validation (results grid vs standings table):
       Al-Zawraa: grid(P18 W10 D4 L4 GF27 GA15) vs standings (P17 W10 D3 L4 GF27 GA15)
       Al-Naft: grid(P15 W7 D4 L4 GF17 GA13) vs standings (P17 W8 D5 L4 GF18 GA12)
       Al-Minaa: grid(P19 W6 D8 L5 GF18 GA18) vs standings (P17 W7 D5 L5 GF19 GA16)
-  jor-pro-league: OK | teams=10 matches=64 checked=10 issues=0
+  jor-pro-league: OK | teams=10 matches=65 checked=10 issues=0
   jor-first-division: OK | teams=12 matches=66 checked=12 issues=0
   kuw-premier: MISMATCH | teams=12 matches=19 checked=12 issues=12
       Kuwait: grid(P4 W3 D1 L0 GF11 GA3) vs standings (P11 W10 D1 L0 GF39 GA9)
