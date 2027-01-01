@@ -1,7 +1,7 @@
 {
   "week": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-01T01:00:46.862275+00:00",
+  "generated_at": "2027-01-01T13:10:02.955831+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2027-01-01T00:59:53.175823+00:00",
+        "updated_at": "2027-01-01T13:08:58.869506+00:00",
         "matches": 9561,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,13 +36,13 @@
     "to": "2026-12-30"
   },
   "stats": {
-    "fixtures_total": 131,
-    "fixtures_with_h2h": 102,
+    "fixtures_total": 128,
+    "fixtures_with_h2h": 100,
     "unresolved": 0,
-    "qualifying": 51,
+    "qualifying": 49,
     "women": 0,
-    "both_sides": 6,
-    "thin": 36,
+    "both_sides": 4,
+    "thin": 34,
     "reliable": 15,
     "with_archive": 1,
     "archive_meetings": 1,
@@ -50,124 +50,6 @@
     "competitions": 14
   },
   "rows": [
-    {
-      "code": "aus-a-league",
-      "league": "A-League Men",
-      "country": "Australia",
-      "women": false,
-      "start": "2027-01-01T08:00Z",
-      "home": "Western Sydney Wanderers FC",
-      "away": "Macarthur FC",
-      "home_position": 2,
-      "away_position": 5,
-      "scores": [
-        {
-          "date": "2026-10-31",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Western Sydney Wanderers FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-10-31",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Macarthur FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-10-31",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-10-31 · 0–0",
-      "last_age_days": 62,
-      "newest": "2026-10-31",
-      "oldest": "2026-10-31",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "eng-championship",
-      "league": "EFL Championship",
-      "country": "England",
-      "women": false,
-      "start": "2027-01-01T12:30Z",
-      "home": "Millwall",
-      "away": "Wolverhampton Wanderers",
-      "home_position": 16,
-      "away_position": 3,
-      "scores": [
-        {
-          "date": "2026-12-12",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [
-        "football-data-co-uk"
-      ],
-      "archive_from": "2026-12-12",
-      "archive_to": "2026-12-12",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Millwall",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-12-12",
-            "score": "1–1",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Wolverhampton Wanderers",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-12-12",
-            "score": "1–1",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-12-12 · 1–1",
-      "last_age_days": 20,
-      "newest": "2026-12-12",
-      "oldest": "2026-12-12",
-      "competition_only": true,
-      "reliable": false
-    },
     {
       "code": "sau-pro-league",
       "league": "Saudi Pro League",
