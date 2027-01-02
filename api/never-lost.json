@@ -1,7 +1,7 @@
 {
   "week": "2026-12-28",
   "week_end": "2027-01-03",
-  "generated_at": "2027-01-02T00:58:24.552130+00:00",
+  "generated_at": "2027-01-02T11:47:25.617001+00:00",
   "rule": "never lost ever (all-time recorded H2H, no defeats); draws allowed",
   "scope": "GSIS match_event + free external historical archive; GSIS catalogue incl. divisions and women's leagues",
   "record_range": {
@@ -20,7 +20,7 @@
         "url": "https://www.football-data.co.uk/",
         "licence": "Football-Data.co.uk published CSV; verify redistribution terms before republishing raw data",
         "coverage_note": "Major European league results, 1993-present, stored only where both sides map to current GSIS entities",
-        "updated_at": "2027-01-02T00:57:29.987837+00:00",
+        "updated_at": "2027-01-02T11:46:30.820543+00:00",
         "matches": 9561,
         "teams": 388,
         "resolved_teams": 388,
@@ -36,152 +36,20 @@
     "to": "2026-12-30"
   },
   "stats": {
-    "fixtures_total": 92,
-    "fixtures_with_h2h": 71,
+    "fixtures_total": 90,
+    "fixtures_with_h2h": 69,
     "unresolved": 0,
-    "qualifying": 32,
+    "qualifying": 30,
     "women": 0,
-    "both_sides": 2,
-    "thin": 19,
-    "reliable": 13,
+    "both_sides": 1,
+    "thin": 18,
+    "reliable": 12,
     "with_archive": 1,
     "archive_meetings": 1,
-    "countries": 8,
-    "competitions": 12
+    "countries": 7,
+    "competitions": 11
   },
   "rows": [
-    {
-      "code": "aus-a-league",
-      "league": "A-League Men",
-      "country": "Australia",
-      "women": false,
-      "start": "2027-01-02T08:40Z",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar FC",
-      "home_position": 4,
-      "away_position": 6,
-      "scores": [
-        {
-          "date": "2026-11-21",
-          "a": 0,
-          "b": 0,
-          "score": "0:0",
-          "result": "D"
-        }
-      ],
-      "n": 1,
-      "gsis_n": 1,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "home",
-          "team": "Sydney FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-11-21",
-            "score": "0–0",
-            "result": "D"
-          }
-        },
-        {
-          "side": "away",
-          "team": "Brisbane Roar FC",
-          "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2026-11-21",
-            "score": "0–0",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-11-21 · 0–0",
-      "last_age_days": 42,
-      "newest": "2026-11-21",
-      "oldest": "2026-11-21",
-      "competition_only": true,
-      "reliable": false
-    },
-    {
-      "code": "ita-serie-a",
-      "league": "Serie A",
-      "country": "Italy",
-      "women": false,
-      "start": "2027-01-02T11:30Z",
-      "home": "Cagliari",
-      "away": "Genoa",
-      "home_position": 13,
-      "away_position": 14,
-      "scores": [
-        {
-          "date": "2026-01-12",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
-          "result": "W"
-        },
-        {
-          "date": "2025-11-22",
-          "a": 3,
-          "b": 3,
-          "score": "3:3",
-          "result": "D"
-        },
-        {
-          "date": "2025-03-07",
-          "a": 1,
-          "b": 1,
-          "score": "1:1",
-          "result": "D"
-        },
-        {
-          "date": "2024-11-24",
-          "a": 2,
-          "b": 2,
-          "score": "2:2",
-          "result": "D"
-        },
-        {
-          "date": "2024-04-29",
-          "a": 0,
-          "b": 3,
-          "score": "0:3",
-          "result": "W"
-        }
-      ],
-      "n": 5,
-      "gsis_n": 5,
-      "archive_n": 0,
-      "archive_sources": [],
-      "archive_from": "",
-      "archive_to": "",
-      "qualifying": [
-        {
-          "side": "away",
-          "team": "Genoa",
-          "wins": 2,
-          "draws": 3,
-          "losses": 0,
-          "last_nonwin": {
-            "date": "2025-11-22",
-            "score": "3–3",
-            "result": "D"
-          }
-        }
-      ],
-      "last": "2026-01-12 · 0–3",
-      "last_age_days": 355,
-      "newest": "2026-01-12",
-      "oldest": "2024-04-29",
-      "competition_only": true,
-      "reliable": true
-    },
     {
       "code": "ind-i-league",
       "league": "I-League",
